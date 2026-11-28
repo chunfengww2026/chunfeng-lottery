@@ -1,7 +1,13 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/11/28 11:47:33） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/11/28 20:28:47） */
 const MINGJIA_DATA = {
- "updated": "2026-11-28 11:47:33",
+ "updated": "2026-11-28 20:28:47",
  "list": [
+  {
+   "name": "桃子姐",
+   "cat": "双色球",
+   "kw": "桃子姐 双色球 字谜 参考图",
+   "imgs": []
+  },
   {
    "name": "迟丽颖",
    "cat": "双色球",
@@ -54,12 +60,6 @@ const MINGJIA_DATA = {
    "name": "鸭梨红",
    "cat": "双色球",
    "kw": "鸭梨红 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "蓝号迷",
-   "cat": "双色球",
-   "kw": "蓝号迷 双色球 字谜 参考图",
    "imgs": []
   },
   {
@@ -207,27 +207,6 @@ const MINGJIA_DATA = {
    "stale": true
   },
   {
-   "name": "3D字谜",
-   "cat": "3D",
-   "kw": "3D字谜 3D 字谜 参考图",
-   "imgs": [],
-   "stale": true
-  },
-  {
-   "name": "迟丽颖",
-   "cat": "大乐透",
-   "kw": "迟丽颖 大乐透 字谜 参考图",
-   "imgs": [],
-   "stale": true
-  },
-  {
-   "name": "太湖字谜",
-   "cat": "3D",
-   "kw": "太湖字谜 3D 字谜 参考图",
-   "imgs": [],
-   "stale": true
-  },
-  {
    "name": "太湖字谜",
    "cat": "双色球",
    "kw": "太湖字谜 双色球 字谜 参考图",
@@ -240,9 +219,9 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "桃子姐",
+   "name": "蓝号迷",
    "cat": "双色球",
-   "kw": "桃子姐 双色球 字谜 参考图",
+   "kw": "蓝号迷 双色球 字谜 参考图",
    "imgs": []
   },
   {
@@ -372,6 +351,12 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
+   "name": "3D字谜",
+   "cat": "3D",
+   "kw": "3D字谜 3D 字谜 参考图",
+   "imgs": []
+  },
+  {
    "name": "太湖字谜",
    "cat": "大乐透",
    "kw": "太湖字谜 大乐透 字谜 参考图",
@@ -390,6 +375,12 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
+   "name": "迟丽颖",
+   "cat": "大乐透",
+   "kw": "迟丽颖 大乐透 字谜 参考图",
+   "imgs": []
+  },
+  {
    "name": "九头鸟",
    "cat": "大乐透",
    "kw": "九头鸟 大乐透 字谜 参考图",
@@ -399,6 +390,12 @@ const MINGJIA_DATA = {
    "name": "金手指",
    "cat": "大乐透",
    "kw": "金手指 大乐透 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "太湖字谜",
+   "cat": "3D",
+   "kw": "太湖字谜 3D 字谜 参考图",
    "imgs": []
   },
   {
@@ -530,11 +527,6 @@ const MINGJIA_DATA = {
  ],
  "history": [
   {
-   "at": "2026-11-25 10:27:23",
-   "names": 71,
-   "imgs": 9
-  },
-  {
    "at": "2026-11-25 19:16:40",
    "names": 71,
    "imgs": 10
@@ -646,6 +638,11 @@ const MINGJIA_DATA = {
   },
   {
    "at": "2026-11-28 11:47:33",
+   "names": 71,
+   "imgs": 8
+  },
+  {
+   "at": "2026-11-28 20:28:47",
    "names": 71,
    "imgs": 8
   }
