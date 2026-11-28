@@ -1,7 +1,19 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/11/28 20:28:47） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/11/29 02:01:00） */
 const MINGJIA_DATA = {
- "updated": "2026-11-28 20:28:47",
+ "updated": "2026-11-29 02:01:00",
  "list": [
+  {
+   "name": "太湖字谜",
+   "cat": "双色球",
+   "kw": "太湖字谜 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "迷公",
+   "cat": "双色球",
+   "kw": "迷公 双色球 字谜 参考图",
+   "imgs": []
+  },
   {
    "name": "桃子姐",
    "cat": "双色球",
@@ -205,18 +217,6 @@ const MINGJIA_DATA = {
     }
    ],
    "stale": true
-  },
-  {
-   "name": "太湖字谜",
-   "cat": "双色球",
-   "kw": "太湖字谜 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "迷公",
-   "cat": "双色球",
-   "kw": "迷公 双色球 字谜 参考图",
-   "imgs": []
   },
   {
    "name": "蓝号迷",
@@ -527,11 +527,6 @@ const MINGJIA_DATA = {
  ],
  "history": [
   {
-   "at": "2026-11-25 19:16:40",
-   "names": 71,
-   "imgs": 10
-  },
-  {
    "at": "2026-11-26 03:49:40",
    "names": 71,
    "imgs": 10
@@ -643,6 +638,11 @@ const MINGJIA_DATA = {
   },
   {
    "at": "2026-11-28 20:28:47",
+   "names": 71,
+   "imgs": 8
+  },
+  {
+   "at": "2026-11-29 02:01:00",
    "names": 71,
    "imgs": 8
   }
