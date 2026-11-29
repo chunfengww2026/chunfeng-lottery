@@ -1,19 +1,19 @@
-/* 自动生成，请勿手动编辑 · 2026-11-30 01:12 */
+/* 自动生成，请勿手动编辑 · 2026-11-30 02:34 */
 const JC_DATA = {
- "updated": "2026-11-30 01:12",
+ "updated": "2026-11-30 02:34",
  "stat": {
-  "total": 14,
+  "total": 15,
   "upcoming": 0,
   "live": 0,
-  "finished": 14,
-  "withScore": 14,
-  "droppedNotOnSale": 9,
+  "finished": 15,
+  "withScore": 15,
+  "droppedNotOnSale": 8,
   "droppedOldFinished": 0
  },
  "filter": {
   "officialGate": true,
   "officialCodes": 6,
-  "droppedNotOnSale": 9,
+  "droppedNotOnSale": 8,
   "droppedOldFinished": 0,
   "finishedKeepHours": 24,
   "matchLenHours": 2
@@ -1528,13 +1528,122 @@ const JC_DATA = {
     "home": 2,
     "away": 2
    }
+  },
+  {
+   "gid": "1428247",
+   "fid": "1428247",
+   "sid": "19947",
+   "code": "周日015",
+   "league": "西甲",
+   "round": "第14轮",
+   "time": "2026-11-29 23:15",
+   "handicap": null,
+   "home": {
+    "name": "拉科",
+    "rank": 12
+   },
+   "away": {
+    "name": "巴萨",
+    "rank": 1
+   },
+   "score": {
+    "home": 1,
+    "away": 5
+   },
+   "statusText": "1 - 2 ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 0.85,
+      "line": "受两球",
+      "away": 1
+     },
+     "live": {
+      "home": 1.05,
+      "line": "受球半/两球",
+      "away": 0.75
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 11,
+      "draw": 6.25,
+      "away": 1.22
+     },
+     "live": {
+      "home": 11,
+      "draw": 7,
+      "away": 1.22
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.85,
+      "over": 3.5,
+      "under": 1
+     },
+     "live": {
+      "line": 0.72,
+      "over": 3.5,
+      "under": 1.07
+     }
+    }
+   },
+   "reco": {
+    "pick": "away",
+    "label": "客胜",
+    "confidence": 77.8,
+    "prob": {
+     "home": 8.6,
+     "draw": 13.6,
+     "away": 77.8
+    },
+    "clear": true,
+    "margin": 5.3,
+    "rqLine": "受球半/两球",
+    "type": "three"
+   },
+   "asianIndex": {
+    "line": "受球半/两球",
+    "from": "live",
+    "handicap": 1.75,
+    "upSide": "away",
+    "upWater": 0.75,
+    "downWater": 1.05,
+    "openHandicap": 2,
+    "openUpWater": 1,
+    "openDownWater": 0.85,
+    "totalWater": 1.8,
+    "theoryUpPercent": "58.33",
+    "theoryDownPercent": "41.67",
+    "canWater": true,
+    "handicapChange": {
+     "type": "降盘降水",
+     "initHandicap": 2,
+     "nowHandicap": 1.75,
+     "initUpWater": 1,
+     "nowUpWater": 0.75,
+     "initLine": "受两球",
+     "nowLine": "受球半/两球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "finished",
+   "minute": 0,
+   "liveScore": {
+    "home": 1,
+    "away": 5
+   }
   }
  ],
  "sp": {
   "source": "official-mirror",
   "from": "公开竞彩奖金页同步的SP原值",
   "sourceUrl": "https://trade.500.com/jczq/?playid=269&g=2",
-  "updated": "2026-11-30 01:12",
+  "updated": "2026-11-30 02:34",
   "officialUpdate": "",
   "inSale": 6,
   "list": [
