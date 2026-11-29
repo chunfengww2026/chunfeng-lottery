@@ -1,68 +1,8 @@
 {
- "updated": "2026-11-29 17:12",
+ "updated": "2026-11-30 01:37",
  "red": 0,
  "black": 0,
  "rate": "—",
- "unfinished": 1,
- "history": [
-  {
-   "dateStr": "2026-11-29 17:12",
-   "finishTime": 1795943520000,
-   "verdict": "",
-   "matches": [
-    {
-     "matchNo": "周日015",
-     "teams": "拉科 vs 巴萨",
-     "pick": "客胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 78.1,
-     "status": "pending",
-     "finishTime": 1795943520000,
-     "league": "西甲",
-     "odds": 1.17,
-     "time": "2026-11-29 23:15"
-    },
-    {
-     "matchNo": "周一002",
-     "teams": "利勒斯特 vs 汉坎",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 58,
-     "status": "pending",
-     "finishTime": 1795943520000,
-     "league": "挪超",
-     "odds": 1.6,
-     "time": "2026-12-01 02:00"
-    },
-    {
-     "matchNo": "周一006",
-     "teams": "本菲卡 vs 法马利康",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 78.6,
-     "status": "pending",
-     "finishTime": 1795943520000,
-     "league": "葡超",
-     "odds": 1.15,
-     "time": "2026-12-01 04:15"
-    },
-    {
-     "matchNo": "周一005",
-     "teams": "卡萨皮亚 vs 布拉加",
-     "pick": "客胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 64.8,
-     "status": "pending",
-     "finishTime": 1795943520000,
-     "league": "葡超",
-     "odds": 1.45,
-     "time": "2026-12-01 04:15"
-    }
-   ]
-  }
- ]
+ "unfinished": 0,
+ "history": []
 }
