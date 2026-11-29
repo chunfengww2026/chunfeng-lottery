@@ -2,7 +2,7 @@
    为什么需要：体彩「在售」列表只含还能买的比赛，一开完就消失，
    所以必须自己把打完的比赛存下来，已完场才不会永远是 0。 */
 const JC_HISTORY = {
- "updated": "2026-11-29 09:13",
+ "updated": "2026-11-29 16:48",
  "note": "竞彩已完场累积记录 —— 由 build-jc.mjs 自动维护，勿手改",
  "list": [
   {
@@ -1378,36 +1378,9 @@ const JC_HISTORY = {
    "home": "仁川联",
    "away": "江原FC",
    "time": "2026-11-29 15:30",
-   "score": "",
-   "hc": "-1",
-   "asianIndex": {
-    "line": "平手",
-    "from": "live",
-    "handicap": 0,
-    "upSide": "home",
-    "upWater": 0.75,
-    "downWater": 1.05,
-    "openHandicap": 0,
-    "openUpWater": 0.75,
-    "openDownWater": 1.05,
-    "totalWater": 1.8,
-    "theoryUpPercent": "58.33",
-    "theoryDownPercent": "41.67",
-    "canWater": true,
-    "handicapChange": {
-     "type": "盘口水位无明显变化",
-     "initHandicap": 0,
-     "nowHandicap": 0,
-     "initUpWater": 0.75,
-     "nowUpWater": 0.75,
-     "initLine": "平手",
-     "nowLine": "平手"
-    },
-    "handicapChangeWhy": "",
-    "fundUp": null,
-    "fundUpSource": null,
-    "analysis": null
-   },
+   "score": "0:2",
+   "hc": null,
+   "asianIndex": null,
    "odds": {
     "home": 2.4,
     "draw": 3.1,
@@ -1421,10 +1394,10 @@ const JC_HISTORY = {
    "pick": "home",
    "pickLabel": "主胜",
    "conf": 38,
-   "type": "three",
-   "result": "",
+   "type": "unbeaten",
+   "result": "lose",
    "hit": false,
-   "matched": false,
+   "matched": true,
    "at": "2026-11-29 01:59"
   },
   {
@@ -1488,21 +1461,21 @@ const JC_HISTORY = {
    "home": "湘南海洋",
    "away": "富山胜利",
    "time": "2026-11-29 13:00",
-   "score": "",
+   "score": "0:1",
    "hc": null,
    "asianIndex": {
-    "line": "平手",
+    "line": "平手/半球",
     "from": "live",
-    "handicap": 0,
+    "handicap": -0.25,
     "upSide": "home",
-    "upWater": 0.9,
-    "downWater": 0.9,
+    "upWater": 0.85,
+    "downWater": 0.95,
     "openHandicap": 0.25,
     "openUpWater": 1.03,
     "openDownWater": 0.78,
-    "totalWater": 1.8,
-    "theoryUpPercent": "50.00",
-    "theoryDownPercent": "50.00",
+    "totalWater": 1.7999999999999998,
+    "theoryUpPercent": "52.78",
+    "theoryDownPercent": "47.22",
     "canWater": true,
     "handicapChange": null,
     "handicapChangeWhy": "初盘与即时的上盘方不是同一支球队（盘口跨了平手），升降不适用",
@@ -1511,23 +1484,23 @@ const JC_HISTORY = {
     "analysis": null
    },
    "odds": {
-    "home": 2.45,
-    "draw": 3.6,
-    "away": 2.45
+    "home": 2.05,
+    "draw": 3.75,
+    "away": 2.9
    },
    "prob": {
-    "home": 35.2,
-    "draw": 25.2,
-    "away": 39.7
+    "home": 44.4,
+    "draw": 24.3,
+    "away": 31.4
    },
-   "pick": "away",
-   "pickLabel": "客胜",
-   "conf": 39.7,
-   "type": "three",
-   "result": "",
+   "pick": "home",
+   "pickLabel": "主胜",
+   "conf": 44.4,
+   "type": "unbeaten",
+   "result": "lose",
    "hit": false,
    "matched": false,
-   "at": "2026-11-29 01:59"
+   "at": "2026-11-29 16:48"
   },
   {
    "code": "周日002",
@@ -1535,28 +1508,28 @@ const JC_HISTORY = {
    "home": "蔚山现代",
    "away": "全北现代",
    "time": "2026-11-29 13:00",
-   "score": "",
+   "score": "1:2",
    "hc": "-1",
    "asianIndex": {
     "line": "平手/半球",
     "from": "live",
     "handicap": -0.25,
     "upSide": "home",
-    "upWater": 0.8,
-    "downWater": 1,
+    "upWater": 0.95,
+    "downWater": 0.85,
     "openHandicap": -0.25,
     "openUpWater": 0.8,
     "openDownWater": 1,
-    "totalWater": 1.8,
-    "theoryUpPercent": "55.56",
-    "theoryDownPercent": "44.44",
+    "totalWater": 1.7999999999999998,
+    "theoryUpPercent": "47.22",
+    "theoryDownPercent": "52.78",
     "canWater": true,
     "handicapChange": {
      "type": "盘口水位无明显变化",
      "initHandicap": -0.25,
      "nowHandicap": -0.25,
      "initUpWater": 0.8,
-     "nowUpWater": 0.8,
+     "nowUpWater": 0.95,
      "initLine": "平手/半球",
      "nowLine": "平手/半球"
     },
@@ -1566,22 +1539,22 @@ const JC_HISTORY = {
     "analysis": null
    },
    "odds": {
-    "home": 2.05,
+    "home": 2.2,
     "draw": 3.5,
-    "away": 3.1
+    "away": 2.9
    },
    "prob": {
-    "home": 44.5,
-    "draw": 26.1,
-    "away": 29.4
+    "home": 41.9,
+    "draw": 26.3,
+    "away": 31.8
    },
    "pick": "home",
    "pickLabel": "主胜",
-   "conf": 44.5,
-   "type": "three",
-   "result": "",
+   "conf": 41.9,
+   "type": "unbeaten",
+   "result": "lose",
    "hit": false,
-   "matched": false,
+   "matched": true,
    "at": "2026-11-28 03:22"
   },
   {
@@ -1738,7 +1711,7 @@ const JC_HISTORY = {
    "type": "three",
    "result": "win",
    "hit": true,
-   "matched": true,
+   "matched": false,
    "at": "2026-11-28 03:22"
   },
   {
@@ -1793,7 +1766,7 @@ const JC_HISTORY = {
    "type": "unbeaten",
    "result": "lose",
    "hit": false,
-   "matched": true,
+   "matched": false,
    "at": "2026-11-28 03:22"
   },
   {
