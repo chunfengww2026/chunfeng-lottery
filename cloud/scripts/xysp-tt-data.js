@@ -300,7 +300,7 @@ const XYSP_TT_DATA = {
    "issue": "26137",
    "seen": "2026-11-29T21:31:55.363Z",
    "whenMs": 1795948907000,
-   "seenMs": 1795977509622,
+   "seenMs": 1795987939295,
    "drawMs": 1795958100000,
    "nextMs": 1795958100000,
    "atMs": 1795973642437,
@@ -858,8 +858,8 @@ const XYSP_TT_DATA = {
    "px": 132300
   },
   {
-   "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/bbb8b7bc8a6b425684c941b6362c6897~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1804636800&x-signature=KXuZ1NUCfyDo2gI33VI4OY1UT5o%3D",
-   "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/bbb8b7bc8a6b425684c941b6362c6897~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1804636800&x-signature=KXuZ1NUCfyDo2gI33VI4OY1UT5o%3D",
+   "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/bbb8b7bc8a6b425684c941b6362c6897~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1804636800&x-signature=%2Folq1bS2mlyRywZdasfIZ3Ph4tc%3D",
+   "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/bbb8b7bc8a6b425684c941b6362c6897~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1804636800&x-signature=%2Folq1bS2mlyRywZdasfIZ3Ph4tc%3D",
    "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/9de24678e3fc4d3e9a8cf0187abe8a95~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1804636800&x-signature=oEYTEHXTc3YLXFNPaO4RmOayGqE%3D",
    "title": "2026137期双色球多张实票亮相，复式票各有思路，平常心看待好运",
    "url": "https://toutiao.com/group/7713499390031233586/",
@@ -873,7 +873,7 @@ const XYSP_TT_DATA = {
    "issue": "2026137",
    "seen": "2026-11-29T21:31:55.363Z",
    "whenMs": 1795939135000,
-   "seenMs": 1795977509622,
+   "seenMs": 1795987939295,
    "drawMs": 1795958100000,
    "nextMs": 1795958100000,
    "atMs": 1795943417560,
