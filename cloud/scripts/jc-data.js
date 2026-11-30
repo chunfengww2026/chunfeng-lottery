@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 · 2026-11-30 07:09 */
+/* 自动生成，请勿手动编辑 · 2026-11-30 07:58 */
 const JC_DATA = {
- "updated": "2026-11-30 07:09",
+ "updated": "2026-11-30 07:58",
  "stat": {
   "total": 22,
   "upcoming": 0,
@@ -2406,7 +2406,7 @@ const JC_DATA = {
   "source": "official-mirror",
   "from": "公开竞彩奖金页同步的SP原值",
   "sourceUrl": "https://trade.500.com/jczq/?playid=269&g=2",
-  "updated": "2026-11-30 07:09",
+  "updated": "2026-11-30 07:58",
   "officialUpdate": "",
   "inSale": 6,
   "list": [
