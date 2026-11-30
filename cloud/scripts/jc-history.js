@@ -2,7 +2,7 @@
    为什么需要：体彩「在售」列表只含还能买的比赛，一开完就消失，
    所以必须自己把打完的比赛存下来，已完场才不会永远是 0。 */
 const JC_HISTORY = {
- "updated": "2026-11-30 12:10",
+ "updated": "2026-11-30 23:29",
  "note": "竞彩已完场累积记录 —— 由 build-jc.mjs 自动维护，勿手改",
  "list": [
   {
@@ -3358,53 +3358,6 @@ const JC_HISTORY = {
    "hit": true,
    "matched": false,
    "at": "2026-11-28 09:23"
-  },
-  {
-   "code": "周五001",
-   "league": "澳超",
-   "home": "麦克阿瑟FC",
-   "away": "墨尔本城",
-   "time": "2026-11-27 16:40",
-   "score": "2:0",
-   "hc": null,
-   "asianIndex": {
-    "line": "平手",
-    "from": "live",
-    "handicap": 0,
-    "upSide": "home",
-    "upWater": 0.98,
-    "downWater": 0.83,
-    "openHandicap": 0.25,
-    "openUpWater": 0.8,
-    "openDownWater": 1,
-    "totalWater": 1.81,
-    "theoryUpPercent": "45.86",
-    "theoryDownPercent": "54.14",
-    "canWater": true,
-    "handicapChange": null,
-    "handicapChangeWhy": "初盘与即时的上盘方不是同一支球队（盘口跨了平手），升降不适用",
-    "fundUp": null,
-    "fundUpSource": null,
-    "analysis": null
-   },
-   "odds": {
-    "home": 2.63,
-    "draw": 3.6,
-    "away": 2.45
-   },
-   "prob": {
-    "home": 35.7,
-    "draw": 26.1,
-    "away": 38.3
-   },
-   "pick": "away",
-   "pickLabel": "客胜",
-   "conf": 38.3,
-   "type": "unbeaten",
-   "result": "lose",
-   "hit": false,
-   "matched": false,
-   "at": "2026-11-27 03:26"
   }
  ]
 };
