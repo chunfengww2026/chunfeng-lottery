@@ -1625,7 +1625,7 @@
    "gid": "ssq",
    "issue": "2026138",
    "status": 200,
-   "count": 4,
+   "count": 3,
    "available": true
   },
   {
@@ -1660,7 +1660,7 @@
    "gid": "fc3d",
    "issue": "2026321",
    "status": 200,
-   "count": 0,
+   "count": 1,
    "available": true
   },
   {
