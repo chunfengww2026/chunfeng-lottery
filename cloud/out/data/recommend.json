@@ -1,8 +1,107 @@
 {
- "updated": "2026-12-01 13:38",
+ "updated": "2026-12-01 14:25",
  "red": 0,
  "black": 0,
  "rate": "—",
- "unfinished": 0,
- "history": []
+ "unfinished": 1,
+ "history": [
+  {
+   "dateStr": "2026-12-01 14:25",
+   "finishTime": 1796106300000,
+   "verdict": "",
+   "matches": [
+    {
+     "matchNo": "周二002",
+     "teams": "柔佛 vs 大田市民",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 61.9,
+     "status": "pending",
+     "finishTime": 1796106300000,
+     "league": "亚冠杯",
+     "odds": 1.48,
+     "time": "2026-12-01 20:15"
+    },
+    {
+     "matchNo": "周二003",
+     "teams": "北京国安 vs 叻武里",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 61.7,
+     "status": "pending",
+     "finishTime": 1796106300000,
+     "league": "亚冠杯",
+     "odds": 1.5,
+     "time": "2026-12-01 20:15"
+    },
+    {
+     "matchNo": "周二007",
+     "teams": "国际米兰 vs 热那亚",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 75.4,
+     "status": "pending",
+     "finishTime": 1796106300000,
+     "league": "意杯",
+     "odds": 1.22,
+     "time": "2026-12-02 04:00"
+    },
+    {
+     "matchNo": "周三003",
+     "teams": "利物浦 vs 桑德兰",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 69.8,
+     "status": "pending",
+     "finishTime": 1796106300000,
+     "league": "英超",
+     "odds": 1.33,
+     "time": "2026-12-03 03:30"
+    },
+    {
+     "matchNo": "周三005",
+     "teams": "切尔西 vs 水晶宫",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 60,
+     "status": "pending",
+     "finishTime": 1796106300000,
+     "league": "英超",
+     "odds": 1.57,
+     "time": "2026-12-03 03:30"
+    },
+    {
+     "matchNo": "周三006",
+     "teams": "曼城 vs 利兹联",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 60,
+     "status": "pending",
+     "finishTime": 1796106300000,
+     "league": "英超",
+     "odds": 1.62,
+     "time": "2026-12-03 03:30"
+    },
+    {
+     "matchNo": "周三011",
+     "teams": "巴萨 vs 马竞",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 66.6,
+     "status": "pending",
+     "finishTime": 1796106300000,
+     "league": "西甲",
+     "odds": 1.4,
+     "time": "2026-12-03 04:30"
+    }
+   ]
+  }
+ ]
 }

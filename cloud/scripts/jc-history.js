@@ -2,7 +2,7 @@
    为什么需要：体彩「在售」列表只含还能买的比赛，一开完就消失，
    所以必须自己把打完的比赛存下来，已完场才不会永远是 0。 */
 const JC_HISTORY = {
- "updated": "2026-12-01 07:10",
+ "updated": "2026-12-01 14:00",
  "note": "竞彩已完场累积记录 —— 由 build-jc.mjs 自动维护，勿手改",
  "list": [
   {
@@ -112,7 +112,7 @@ const JC_HISTORY = {
    "type": "three",
    "result": "lose",
    "hit": false,
-   "matched": true,
+   "matched": false,
    "at": "2026-11-29 01:59"
   },
   {
@@ -222,7 +222,7 @@ const JC_HISTORY = {
    "type": "three",
    "result": "win",
    "hit": true,
-   "matched": true,
+   "matched": false,
    "at": "2026-11-29 01:59"
   },
   {
@@ -277,7 +277,7 @@ const JC_HISTORY = {
    "type": "three",
    "result": "win",
    "hit": true,
-   "matched": true,
+   "matched": false,
    "at": "2026-11-29 01:59"
   },
   {
@@ -332,7 +332,7 @@ const JC_HISTORY = {
    "type": "three",
    "result": "win",
    "hit": true,
-   "matched": true,
+   "matched": false,
    "at": "2026-11-29 01:59"
   },
   {
@@ -2769,116 +2769,6 @@ const JC_HISTORY = {
    "hit": false,
    "matched": false,
    "at": "2026-11-28 03:22"
-  },
-  {
-   "code": "周六001",
-   "league": "日职",
-   "home": "京都",
-   "away": "大阪樱花",
-   "time": "2026-11-28 13:00",
-   "score": "4:1",
-   "hc": "-1",
-   "asianIndex": {
-    "line": "平手",
-    "from": "live",
-    "handicap": 0,
-    "upSide": "home",
-    "upWater": 0.8,
-    "downWater": 1,
-    "openHandicap": 0,
-    "openUpWater": 0.83,
-    "openDownWater": 0.98,
-    "totalWater": 1.8,
-    "theoryUpPercent": "55.56",
-    "theoryDownPercent": "44.44",
-    "canWater": true,
-    "handicapChange": {
-     "type": "盘口水位无明显变化",
-     "initHandicap": 0,
-     "nowHandicap": 0,
-     "initUpWater": 0.83,
-     "nowUpWater": 0.8,
-     "initLine": "平手",
-     "nowLine": "平手"
-    },
-    "handicapChangeWhy": "",
-    "fundUp": null,
-    "fundUpSource": null,
-    "analysis": null
-   },
-   "odds": {
-    "home": 2.4,
-    "draw": 3.5,
-    "away": 2.65
-   },
-   "prob": {
-    "home": 38.6,
-    "draw": 26.5,
-    "away": 34.9
-   },
-   "pick": "home",
-   "pickLabel": "主胜",
-   "conf": 38.6,
-   "type": "unbeaten",
-   "result": "win",
-   "hit": true,
-   "matched": false,
-   "at": "2026-11-28 20:10"
-  },
-  {
-   "code": "周五011",
-   "league": "美职联",
-   "home": "哥伦布",
-   "away": "迈阿密国际",
-   "time": "2026-11-28 09:00",
-   "score": "1:0",
-   "hc": null,
-   "asianIndex": {
-    "line": "平手",
-    "from": "live",
-    "handicap": 0,
-    "upSide": "home",
-    "upWater": 0.98,
-    "downWater": 0.83,
-    "openHandicap": 0,
-    "openUpWater": 0.85,
-    "openDownWater": 0.95,
-    "totalWater": 1.81,
-    "theoryUpPercent": "45.86",
-    "theoryDownPercent": "54.14",
-    "canWater": true,
-    "handicapChange": {
-     "type": "盘口水位无明显变化",
-     "initHandicap": 0,
-     "nowHandicap": 0,
-     "initUpWater": 0.85,
-     "nowUpWater": 0.98,
-     "initLine": "平手",
-     "nowLine": "平手"
-    },
-    "handicapChangeWhy": "",
-    "fundUp": null,
-    "fundUpSource": null,
-    "analysis": null
-   },
-   "odds": {
-    "home": 2.5,
-    "draw": 4.1,
-    "away": 2.35
-   },
-   "prob": {
-    "home": 38.4,
-    "draw": 23.1,
-    "away": 38.5
-   },
-   "pick": "away",
-   "pickLabel": "客胜",
-   "conf": 38.5,
-   "type": "three",
-   "result": "lose",
-   "hit": false,
-   "matched": true,
-   "at": "2026-11-27 03:26"
   }
  ]
 };
