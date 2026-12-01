@@ -1,164 +1,164 @@
 /* materials-data.js —— 资料存档（build-jc-articles.mjs 自动写入，勿手改） */
 const MATERIALS_DATA = {
- "updated": "2026-12-1 14:17:37",
+ "updated": "2026-12-1 16:32:25",
  "list": [
   {
    "id": "m1",
-   "text": "红单推荐 HOT",
-   "time": "2026-12-1 14:17:37",
-   "url": "https://dstd.500.com/?from=500pchome",
+   "text": "专家「苦加」 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_332.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m2",
-   "text": "冲29连中！早场亚冠+晚场三串出击！！附赠007比分推荐！",
-   "time": "2026-12-1 14:17:37",
-   "url": "https://dstd.500.com/article/10942552?extendchannel=10002&from=500pchome",
+   "text": "专家「我自己」 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_682.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m3",
-   "text": "002+006两场推荐",
-   "time": "2026-12-1 14:17:37",
-   "url": "https://dstd.500.com/article/10942445?extendchannel=10002&from=500pchome",
+   "text": "专家「小帽兄」 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_967.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m4",
-   "text": "大乐透 北京单场",
-   "time": "2026-12-1 14:17:37",
-   "url": "https://www.500.com//zx.500.com/dlt/",
+   "text": "专家「双色球专家 苦加 2026137期 命中5码！」 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_332.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m5",
-   "text": "双色球 彩种信息： 排列3走势图",
-   "time": "2026-12-1 14:17:37",
-   "url": "https://www.500.com//zx.500.com/ssq/",
+   "text": "专家「超级大乐透专家 龙腾虎跃 2026137期 命中5码！」 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/dltex/tjsy_39_1941.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m6",
-   "text": "竞彩足球比分直播",
-   "time": "2026-12-1 14:17:37",
-   "url": "https://www.500.com//live.500.com/jczq.php",
+   "text": "专家「福彩3D专家 刘芳华 2026320期 命中3码！」 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/fc3dex/tjsy_6_1741.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m7",
-   "text": "竞彩篮球比分直播",
-   "time": "2026-12-1 14:17:37",
-   "url": "https://www.500.com//live.500.com/lq.php",
+   "text": "专家「快乐8专家 明曜 2026320期 命中10码！」 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/klbex/tjsy_8_260.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m8",
-   "text": "竞彩篮球混合过关",
-   "time": "2026-12-1 14:17:37",
-   "url": "https://www.500.com//trade.500.com/jclq/index.php?playid=313&g=2",
+   "text": "专家「排列3专家 绅士杰 2026320期 命中3码！」 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/pl3ex/tjsy_63_1472.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m9",
-   "text": "竞彩篮球让分胜负",
-   "time": "2026-12-1 14:17:37",
-   "url": "https://www.500.com//trade.500.com/jclq/index.php?playid=275",
+   "text": "专家「排列5专家 开水 2026320期 命中3码！」 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/pl5ex/tjsy_64_1806.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m10",
-   "text": "竞彩足球混合过关",
-   "time": "2026-12-1 14:17:37",
-   "url": "https://www.500.com//trade.500.com/jczq/?playid=312&g=2",
+   "text": "专家「七星彩专家 有为青年 2026137期 命中3码！」 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/xqxcex/tjsy_7_1906.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m11",
-   "text": "138期彩鱼双色球预测奖号:012路分析-新浪彩票",
-   "time": "2026-12-1 14:17:37",
-   "url": "",
+   "text": "专家「七乐彩专家 我要成家立业 2026138期 命中6码！」 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/qlcex/tjsy_13_79.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m12",
-   "text": "138 期 彩鱼 双色球 预测 奖号 : 012 路 分析 _ 新浪 彩票",
-   "time": "2026-12-1 14:17:37",
-   "url": "",
+   "text": "专家「苦加 红球25码 近10中6 连红期 最高4连红」 · 近10中 6 期 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_332.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m13",
-   "text": "138期江宏双色球预测奖号:大小走势分析-新浪彩票",
-   "time": "2026-12-1 14:17:37",
-   "url": "",
+   "text": "专家「红叶 红球独胆 近10中7 连红1期 最高4连红」 · 近10中 7 期 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_928.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m14",
-   "text": "138 期 江宏 双色球 预测 奖号 : 大小 走势 分析 _ 新浪 彩票",
-   "time": "2026-12-1 14:17:37",
-   "url": "",
+   "text": "专家「我自己 红球25码 近10中5 连红3期 最高3连红」 · 近10中 5 期 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_682.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m15",
-   "text": "138 期 苏树鹏 双色球 预测 奖号 : 和值 分析 _ 新浪 彩票",
-   "time": "2026-12-1 14:17:37",
-   "url": "",
+   "text": "专家「浪子 红球独胆 近10中7 连红期 最高6连红」 · 近10中 7 期 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_1944.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m16",
-   "text": "138期苏树鹏双色球预测奖号:和值分析-新浪彩票",
-   "time": "2026-12-1 14:17:37",
-   "url": "",
+   "text": "专家「小帽兄 红球25码 近10中5 连红2期 最高8连红」 · 近10中 5 期 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_967.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m17",
-   "text": "138 期 石浩 双色球 预测 奖号 : 6 + 1 推荐 _ 新浪 彩票",
-   "time": "2026-12-1 14:17:37",
-   "url": "",
+   "text": "专家「押金换飞机 红球独胆 近10中6 连红2期 最高5连红」 · 近10中 6 期 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_1534.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m18",
-   "text": "138期石浩双色球预测奖号:6+1推荐-新浪彩票",
-   "time": "2026-12-1 14:17:37",
-   "url": "",
+   "text": "专家「查无此人 红球25码 近10中5 连红2期 最高4连红」 · 近10中 5 期 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_1285.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m19",
-   "text": "138 期 牛顿 双色球 预测 奖号 : 红球 走势 分析 _ 新浪 彩票",
-   "time": "2026-12-1 14:17:37",
-   "url": "",
+   "text": "专家「库粉 红球独胆 近10中6 连红1期 最高4连红」 · 近10中 6 期 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_131.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m20",
-   "text": "138期牛顿双色球预测奖号:红球走势分析-新浪彩票",
-   "time": "2026-12-1 14:17:37",
-   "url": "",
+   "text": "专家「梦醉 红球25码 近10中5 连红2期 最高4连红」 · 近10中 5 期 · 免费推荐",
+   "time": "2026-12-1 16:32:25",
+   "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_1461.html",
    "games": [],
    "author": ""
   }

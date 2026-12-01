@@ -2,7 +2,7 @@
    为什么需要：体彩「在售」列表只含还能买的比赛，一开完就消失，
    所以必须自己把打完的比赛存下来，已完场才不会永远是 0。 */
 const JC_HISTORY = {
- "updated": "2026-12-01 14:00",
+ "updated": "2026-12-01 16:35",
  "note": "竞彩已完场累积记录 —— 由 build-jc.mjs 自动维护，勿手改",
  "list": [
   {
@@ -2722,53 +2722,6 @@ const JC_HISTORY = {
    "hit": true,
    "matched": false,
    "at": "2026-11-28 20:10"
-  },
-  {
-   "code": "周六002",
-   "league": "日职",
-   "home": "柏太阳神",
-   "away": "广岛三箭",
-   "time": "2026-11-28 15:00",
-   "score": "3:1",
-   "hc": null,
-   "asianIndex": {
-    "line": "平手/半球",
-    "from": "live",
-    "handicap": -0.25,
-    "upSide": "home",
-    "upWater": 0.9,
-    "downWater": 0.9,
-    "openHandicap": 0.25,
-    "openUpWater": 0.95,
-    "openDownWater": 0.85,
-    "totalWater": 1.8,
-    "theoryUpPercent": "50.00",
-    "theoryDownPercent": "50.00",
-    "canWater": true,
-    "handicapChange": null,
-    "handicapChangeWhy": "初盘与即时的上盘方不是同一支球队（盘口跨了平手），升降不适用",
-    "fundUp": null,
-    "fundUpSource": null,
-    "analysis": null
-   },
-   "odds": {
-    "home": 2.1,
-    "draw": 3.7,
-    "away": 3.1
-   },
-   "prob": {
-    "home": 44.5,
-    "draw": 25.3,
-    "away": 30.2
-   },
-   "pick": "home",
-   "pickLabel": "主胜",
-   "conf": 44.5,
-   "type": "unbeaten",
-   "result": "lose",
-   "hit": false,
-   "matched": false,
-   "at": "2026-11-28 03:22"
   }
  ]
 };
