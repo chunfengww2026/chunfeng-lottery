@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-03 20:37",
+ "updated": "2026-12-04 00:14",
  "red": 0,
  "black": 0,
  "rate": "—",
  "unfinished": 1,
  "history": [
   {
-   "dateStr": "2026-12-03 20:37",
-   "finishTime": 1796301420000,
+   "dateStr": "2026-12-04 00:14",
+   "finishTime": 1796314440000,
    "verdict": "",
    "matches": [
     {
@@ -18,7 +18,7 @@
      "result": "pending",
      "confidence": 86.1,
      "status": "pending",
-     "finishTime": 1796301420000,
+     "finishTime": 1796314440000,
      "league": "荷杯",
      "odds": 1.09,
      "time": "2026-12-04 04:00"
@@ -31,7 +31,7 @@
      "result": "pending",
      "confidence": 69.1,
      "status": "pending",
-     "finishTime": 1796301420000,
+     "finishTime": 1796314440000,
      "league": "意杯",
      "odds": 1.36,
      "time": "2026-12-04 04:00"
@@ -44,7 +44,7 @@
      "result": "pending",
      "confidence": 87.3,
      "status": "pending",
-     "finishTime": 1796301420000,
+     "finishTime": 1796314440000,
      "league": "德甲",
      "odds": 1.17,
      "time": "2026-12-05 03:30"
@@ -57,7 +57,7 @@
      "result": "pending",
      "confidence": 67,
      "status": "pending",
-     "finishTime": 1796301420000,
+     "finishTime": 1796314440000,
      "league": "法甲",
      "odds": 1.45,
      "time": "2026-12-05 03:45"
