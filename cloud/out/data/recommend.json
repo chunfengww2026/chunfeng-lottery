@@ -1,8 +1,68 @@
 {
- "updated": "2026-12-03 08:41",
+ "updated": "2026-12-03 20:37",
  "red": 0,
  "black": 0,
  "rate": "—",
- "unfinished": 0,
- "history": []
+ "unfinished": 1,
+ "history": [
+  {
+   "dateStr": "2026-12-03 20:37",
+   "finishTime": 1796301420000,
+   "verdict": "",
+   "matches": [
+    {
+     "matchNo": "周四004",
+     "teams": "阿贾克斯 vs 登博思",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 86.1,
+     "status": "pending",
+     "finishTime": 1796301420000,
+     "league": "荷杯",
+     "odds": 1.09,
+     "time": "2026-12-04 04:00"
+    },
+    {
+     "matchNo": "周四003",
+     "teams": "尤文图斯 vs 萨索洛",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 69.1,
+     "status": "pending",
+     "finishTime": 1796301420000,
+     "league": "意杯",
+     "odds": 1.36,
+     "time": "2026-12-04 04:00"
+    },
+    {
+     "matchNo": "周五006",
+     "teams": "拜仁 vs 帕德博恩",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 87.3,
+     "status": "pending",
+     "finishTime": 1796301420000,
+     "league": "德甲",
+     "odds": 1.17,
+     "time": "2026-12-05 03:30"
+    },
+    {
+     "matchNo": "周五008",
+     "teams": "图卢兹 vs 巴黎圣曼",
+     "pick": "客胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 67,
+     "status": "pending",
+     "finishTime": 1796301420000,
+     "league": "法甲",
+     "odds": 1.45,
+     "time": "2026-12-05 03:45"
+    }
+   ]
+  }
+ ]
 }

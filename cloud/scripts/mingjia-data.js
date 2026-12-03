@@ -1,29 +1,12 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/3 08:35:46） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/3 20:21:55） */
 const MINGJIA_DATA = {
- "updated": "2026-12-3 08:35:46",
+ "updated": "2026-12-3 20:21:55",
  "list": [
   {
    "name": "武汉华哥",
    "cat": "双色球",
    "kw": "武汉华哥 双色球 字谜 参考图",
    "imgs": []
-  },
-  {
-   "name": "貂蝉杀",
-   "cat": "双色球",
-   "kw": "貂蝉杀 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/貂蝉杀/1.webp",
-     "size": 85820,
-     "src": "https://pic1.800820.net/tumi/20260424/bc06b5f4c4ab4ca8aa9c79f0c45fb0f6.webp",
-     "page": "https://www.800820.cn/tuku/tkpic_402651.html",
-     "title": "貂蝉杀三蓝预测图 _双色球图库_天齐图库_天齐网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-02T12:00:18.901Z"
-    }
-   ]
   },
   {
    "name": "名家精",
@@ -38,44 +21,10 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "峨眉道姑",
-   "cat": "双色球",
-   "kw": "峨眉道姑 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/峨眉道姑/1.webp",
-     "size": 47312,
-     "src": "https://pic2.800820.net/tumi/20260506/20e35275c30c44d7921979d43539a58f.webp",
-     "page": "https://www.800820.cn/p/11020340.html",
-     "title": "双色球2026051期峨眉道姑杀蓝图迷_天齐网",
-     "issue": "2026051",
-     "verified": false,
-     "fetchedAt": "2026-12-03T00:35:05.686Z"
-    }
-   ]
-  },
-  {
    "name": "蓝号迷",
    "cat": "双色球",
    "kw": "蓝号迷 双色球 字谜 参考图",
    "imgs": []
-  },
-  {
-   "name": "林黛玉",
-   "cat": "双色球",
-   "kw": "林黛玉 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/林黛玉/1.webp",
-     "size": 49646,
-     "src": "https://pic2.800820.net/tumi/20260410/1117c278dbb647a585110bf681fe34e1.webp",
-     "page": "https://www.800820.net/p/10942112.html",
-     "title": "林黛玉26年040期双色球杀蓝号图迷_天齐网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-02T12:00:53.542Z"
-    }
-   ]
   },
   {
    "name": "一品红",
@@ -94,6 +43,60 @@ const MINGJIA_DATA = {
    "cat": "双色球",
    "kw": "夏天 双色球 字谜 参考图",
    "imgs": []
+  },
+  {
+   "name": "貂蝉杀",
+   "cat": "双色球",
+   "kw": "貂蝉杀 双色球 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/双色球/貂蝉杀/1.webp",
+     "size": 85820,
+     "src": "https://pic1.800820.net/tumi/20260424/bc06b5f4c4ab4ca8aa9c79f0c45fb0f6.webp",
+     "page": "https://www.800820.cn/tuku/tkpic_402651.html",
+     "title": "貂蝉杀三蓝预测图 _双色球图库_天齐图库_天齐网",
+     "issue": "",
+     "verified": false,
+     "fetchedAt": "2026-12-02T12:00:18.901Z"
+    }
+   ],
+   "stale": true
+  },
+  {
+   "name": "峨眉道姑",
+   "cat": "双色球",
+   "kw": "峨眉道姑 双色球 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/双色球/峨眉道姑/1.webp",
+     "size": 47312,
+     "src": "https://pic2.800820.net/tumi/20260506/20e35275c30c44d7921979d43539a58f.webp",
+     "page": "https://www.800820.cn/p/11020340.html",
+     "title": "双色球2026051期峨眉道姑杀蓝图迷_天齐网",
+     "issue": "2026051",
+     "verified": false,
+     "fetchedAt": "2026-12-03T00:35:05.686Z"
+    }
+   ],
+   "stale": true
+  },
+  {
+   "name": "林黛玉",
+   "cat": "双色球",
+   "kw": "林黛玉 双色球 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/双色球/林黛玉/1.webp",
+     "size": 49646,
+     "src": "https://pic2.800820.net/tumi/20260410/1117c278dbb647a585110bf681fe34e1.webp",
+     "page": "https://www.800820.net/p/10942112.html",
+     "title": "林黛玉26年040期双色球杀蓝号图迷_天齐网",
+     "issue": "",
+     "verified": false,
+     "fetchedAt": "2026-12-02T12:00:53.542Z"
+    }
+   ],
+   "stale": true
   },
   {
    "name": "枣庄红人",
@@ -207,90 +210,35 @@ const MINGJIA_DATA = {
    "name": "南山大师",
    "cat": "双色球",
    "kw": "南山大师 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/南山大师/1.webp",
-     "size": 35162,
-     "src": "https://pic1.800820.net/tumi/20260508/d9e6d39a00914655a89f84130b77c9d9.webp",
-     "page": "https://www.800820.cn/p/11026866.html",
-     "title": "双色球26年052期南山大师杀两红图谜_天齐网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-01T06:18:31.485Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
    "name": "牛魔王",
    "cat": "双色球",
    "kw": "牛魔王 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/牛魔王/1.jpg",
-     "size": 113487,
-     "src": "https://pic.cz89.com/upload/20221214/cfbff33f709b44a1abfc7fc855856015.jpg",
-     "page": "https://www.cz89.com/read_7355500.htm",
-     "title": "牛魔王杀两码红球144期双色球图谜_牛彩网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-01T06:18:57.502Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
    "name": "排三字谜",
    "cat": "排列三",
    "kw": "排三字谜 排列三 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/排列三/排三字谜/1.jpg",
-     "size": 45736,
-     "src": "http://www.aliqq.cn/uploadfile/999/241056017601.jpg",
-     "page": "https://www.mochatietie.net/article/202211251302.html",
-     "title": "找今日排三字谜(今天排三字谜图谜)_汽车行情网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-01T06:19:13.193Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
    "name": "3D字谜",
    "cat": "3D",
    "kw": "3D字谜 3D 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/3D/3D字谜/1.png",
-     "size": 34799,
-     "src": "https://img.3d178.cn/remote/2026-03-08/2026030820451803902233.png",
-     "page": "https://www.3d178.cn/zimi/zmzh/217751.shtml",
-     "title": "今日3d太湖字谜总汇_2026058期解太湖字谜_3D字谜总汇_3D字谜_3D之家",
-     "issue": "2026058",
-     "verified": false,
-     "fetchedAt": "2026-12-01T06:19:18.306Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
    "name": "迟丽颖",
    "cat": "大乐透",
    "kw": "迟丽颖 大乐透 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/大乐透/迟丽颖/1.jpg",
-     "size": 48640,
-     "src": "http://n.sinaimg.cn/sports/crawl/14/w480h334/20180415/3qn8-fzcyxmu9125618.jpg",
-     "page": "https://sports.sina.com.cn/l/2018-04-15/doc-ifzcyxmu9127672.shtml",
-     "title": "迟丽颖大乐透第18043期预测：前区胆码05 09_彩票_新浪竞技风暴_新浪网",
-     "issue": "18043",
-     "verified": false,
-     "fetchedAt": "2026-12-01T06:19:38.693Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
@@ -596,11 +544,6 @@ const MINGJIA_DATA = {
  ],
  "history": [
   {
-   "at": "2026-11-29 06:01:40",
-   "names": 71,
-   "imgs": 8
-  },
-  {
    "at": "2026-11-29 07:54:49",
    "names": 71,
    "imgs": 5
@@ -714,6 +657,11 @@ const MINGJIA_DATA = {
    "at": "2026-12-3 08:35:46",
    "names": 71,
    "imgs": 14
+  },
+  {
+   "at": "2026-12-3 20:21:55",
+   "names": 71,
+   "imgs": 9
   }
  ],
  "bootstrapExpiresAt": null,
