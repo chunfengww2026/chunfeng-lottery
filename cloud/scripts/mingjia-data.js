@@ -1,7 +1,19 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/4 16:24:56） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/4 21:51:30） */
 const MINGJIA_DATA = {
- "updated": "2026-12-4 16:24:56",
+ "updated": "2026-12-4 21:51:30",
  "list": [
+  {
+   "name": "金枪鱼",
+   "cat": "双色球",
+   "kw": "金枪鱼 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "青云万里",
+   "cat": "双色球",
+   "kw": "青云万里 双色球 字谜 参考图",
+   "imgs": []
+  },
   {
    "name": "鲤鱼得财",
    "cat": "双色球",
@@ -72,12 +84,6 @@ const MINGJIA_DATA = {
    "name": "九头鸟",
    "cat": "大乐透",
    "kw": "九头鸟 大乐透 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "金手指",
-   "cat": "大乐透",
-   "kw": "金手指 大乐透 字谜 参考图",
    "imgs": []
   },
   {
@@ -246,54 +252,21 @@ const MINGJIA_DATA = {
    "name": "枣庄红人",
    "cat": "双色球",
    "kw": "枣庄红人 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/枣庄红人/1.png",
-     "size": 151164,
-     "src": "https://pic.cz89.com/upload/20260712/536460da24dd4fb7acf1541e644159b8.png",
-     "page": "https://www.cz89.com/read_10575614.htm",
-     "title": "双色球080期 枣庄红人杀蓝球图迷 10中7_牛彩网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-02T12:03:39.846Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
    "name": "贾宝玉",
    "cat": "双色球",
    "kw": "贾宝玉 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/贾宝玉/1.webp",
-     "size": 57182,
-     "src": "https://pic2.800820.net/tumi/20260324/06ba5613f46940a0af0da23c9105178d.webp",
-     "page": "https://www.800820.net/p/10891949.html",
-     "title": "贾宝玉26年033期双色球杀蓝号图迷_天齐网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-02T12:00:57.385Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
    "name": "司马迁",
    "cat": "双色球",
    "kw": "司马迁 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/司马迁/1.webp",
-     "size": 51216,
-     "src": "https://pic1.800820.net/tumi/20260121/af92e6ac1c3a4aa1b63e85ee24eace1d.webp",
-     "page": "https://www.800820.net/p/10732793.html",
-     "title": "司马迁26年010期双色球杀蓝球图谜_天齐网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-02T12:01:02.542Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
@@ -441,15 +414,9 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "金枪鱼",
-   "cat": "双色球",
-   "kw": "金枪鱼 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "青云万里",
-   "cat": "双色球",
-   "kw": "青云万里 双色球 字谜 参考图",
+   "name": "金手指",
+   "cat": "大乐透",
+   "kw": "金手指 大乐透 字谜 参考图",
    "imgs": []
   },
   {
@@ -575,11 +542,6 @@ const MINGJIA_DATA = {
  ],
  "history": [
   {
-   "at": "2026-11-30 05:31:33",
-   "names": 71,
-   "imgs": 1
-  },
-  {
    "at": "2026-11-30 06:01:56",
    "names": 71,
    "imgs": 1
@@ -693,6 +655,11 @@ const MINGJIA_DATA = {
    "at": "2026-12-4 16:24:56",
    "names": 71,
    "imgs": 12
+  },
+  {
+   "at": "2026-12-4 21:51:30",
+   "names": 71,
+   "imgs": 9
   }
  ],
  "bootstrapExpiresAt": null,

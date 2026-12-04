@@ -1,8 +1,146 @@
 {
- "updated": "2026-12-04 16:33",
+ "updated": "2026-12-04 21:57",
  "red": 0,
  "black": 0,
  "rate": "—",
- "unfinished": 0,
- "history": []
+ "unfinished": 1,
+ "history": [
+  {
+   "dateStr": "2026-12-04 21:57",
+   "finishTime": 1796392620000,
+   "verdict": "",
+   "matches": [
+    {
+     "matchNo": "周五006",
+     "teams": "拜仁 vs 帕德博恩",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 87.8,
+     "status": "pending",
+     "finishTime": 1796392620000,
+     "league": "德甲",
+     "odds": 1.14,
+     "time": "2026-12-05 03:30"
+    },
+    {
+     "matchNo": "周五008",
+     "teams": "图卢兹 vs 巴黎圣曼",
+     "pick": "客胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 67.3,
+     "status": "pending",
+     "finishTime": 1796392620000,
+     "league": "法甲",
+     "odds": 1.42,
+     "time": "2026-12-05 03:45"
+    },
+    {
+     "matchNo": "周六007",
+     "teams": "蒙扎 vs 科莫",
+     "pick": "客胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 62.1,
+     "status": "pending",
+     "finishTime": 1796392620000,
+     "league": "意甲",
+     "odds": 1.4,
+     "time": "2026-12-05 22:00"
+    },
+    {
+     "matchNo": "周六008",
+     "teams": "莱红牛 vs 美因茨",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 60.4,
+     "status": "pending",
+     "finishTime": 1796392620000,
+     "league": "德甲",
+     "odds": 1.53,
+     "time": "2026-12-05 22:30"
+    },
+    {
+     "matchNo": "周六017",
+     "teams": "弗洛西诺 vs 国际米兰",
+     "pick": "客胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 62.2,
+     "status": "pending",
+     "finishTime": 1796392620000,
+     "league": "意甲",
+     "odds": 1.5,
+     "time": "2026-12-06 01:00"
+    },
+    {
+     "matchNo": "周六019",
+     "teams": "圣克拉拉 vs 波尔图",
+     "pick": "客胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 65.2,
+     "status": "pending",
+     "finishTime": 1796392620000,
+     "league": "葡超",
+     "odds": 1.42,
+     "time": "2026-12-06 02:00"
+    },
+    {
+     "matchNo": "周六022",
+     "teams": "巴黎FC vs 勒芒",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 65.7,
+     "status": "pending",
+     "finishTime": 1796392620000,
+     "league": "法甲",
+     "odds": 1.45,
+     "time": "2026-12-06 03:45"
+    },
+    {
+     "matchNo": "周日005",
+     "teams": "海伦芬 vs 坎布尔",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 62,
+     "status": "pending",
+     "finishTime": 1796392620000,
+     "league": "荷甲",
+     "odds": 1.6,
+     "time": "2026-12-06 19:15"
+    },
+    {
+     "matchNo": "周日009",
+     "teams": "前进之鹰 vs 特温特",
+     "pick": "客胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 59.1,
+     "status": "pending",
+     "finishTime": 1796392620000,
+     "league": "荷甲",
+     "odds": 1.6,
+     "time": "2026-12-06 21:30"
+    },
+    {
+     "matchNo": "周日020",
+     "teams": "AC米兰 vs 帕尔马",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 78.3,
+     "status": "pending",
+     "finishTime": 1796392620000,
+     "league": "意甲",
+     "odds": 1.22,
+     "time": "2026-12-07 03:45"
+    }
+   ]
+  }
+ ]
 }
