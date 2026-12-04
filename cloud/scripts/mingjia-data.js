@@ -1,24 +1,7 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/5 02:48:15） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/5 05:54:18） */
 const MINGJIA_DATA = {
- "updated": "2026-12-5 02:48:15",
+ "updated": "2026-12-5 05:54:18",
  "list": [
-  {
-   "name": "3D字谜",
-   "cat": "3D",
-   "kw": "3D字谜 3D 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/3D/3D字谜/1.png",
-     "size": 34799,
-     "src": "https://img.3d178.cn/remote/2026-03-08/2026030820451803902233.png",
-     "page": "https://www.3d178.cn/zimi/zmzh/217751.shtml",
-     "title": "今日3d太湖字谜总汇_2026058期解太湖字谜_3D字谜总汇_3D字谜_3D之家",
-     "issue": "2026058",
-     "verified": false,
-     "fetchedAt": "2026-12-04T18:47:00.580Z"
-    }
-   ]
-  },
   {
    "name": "太湖字谜",
    "cat": "大乐透",
@@ -72,14 +55,14 @@ const MINGJIA_DATA = {
    "kw": "太湖字谜 3D 字谜 参考图",
    "imgs": [
     {
-     "file": "imgs/mingjia/3D/太湖字谜/1.png",
-     "size": 425419,
-     "src": "https://www.17500.cn/Public/Upload/art/202303/1677933668931255.png",
-     "page": "https://www.17500.cn/arts/detail-1262024.html",
-     "title": "福彩3D第2023054期太湖钓叟三字诀_太湖字谜|乐彩网",
-     "issue": "2023054",
+     "file": "imgs/mingjia/3D/太湖字谜/1.jpg",
+     "size": 48945,
+     "src": "https://www.17500.cn/Public/Upload/art/202604/1775392135579008.jpg",
+     "page": "https://www.17500.cn/arts/detail-3240370.html",
+     "title": "福彩3D第2026086期太湖钓叟三字诀_太湖字谜|乐彩网",
+     "issue": "2026086",
      "verified": false,
-     "fetchedAt": "2026-12-04T18:47:36.418Z"
+     "fetchedAt": "2026-12-04T21:53:34.709Z"
     }
    ]
   },
@@ -126,15 +109,39 @@ const MINGJIA_DATA = {
    "imgs": [
     {
      "file": "imgs/mingjia/排列三/太湖字谜/1.jpg",
-     "size": 38511,
-     "src": "https://www.17500.cn/Public/Upload/art/202403/1710912998237971.jpg",
-     "page": "https://www.17500.cn/arts/detail-1380535.html",
-     "title": "排列3第2024071期太湖钓叟三字诀_太湖字谜|乐彩网",
-     "issue": "2024071",
+     "size": 38079,
+     "src": "https://www.17500.cn/Public/Upload/art/202403/1710141022668953.jpg",
+     "page": "https://www.17500.cn/arts/detail-1377492.html",
+     "title": "排列3第2024062期太湖钓叟三字诀_太湖字谜|乐彩网",
+     "issue": "2024062",
      "verified": false,
-     "fetchedAt": "2026-12-04T01:29:01.220Z"
+     "fetchedAt": "2026-12-04T21:54:10.511Z"
     }
    ]
+  },
+  {
+   "name": "迷公",
+   "cat": "排列三",
+   "kw": "迷公 排列三 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "3D字谜",
+   "cat": "3D",
+   "kw": "3D字谜 3D 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/3D/3D字谜/1.png",
+     "size": 34799,
+     "src": "https://img.3d178.cn/remote/2026-03-08/2026030820451803902233.png",
+     "page": "https://www.3d178.cn/zimi/zmzh/217751.shtml",
+     "title": "今日3d太湖字谜总汇_2026058期解太湖字谜_3D字谜总汇_3D字谜_3D之家",
+     "issue": "2026058",
+     "verified": false,
+     "fetchedAt": "2026-12-04T18:47:00.580Z"
+    }
+   ],
+   "stale": true
   },
   {
    "name": "金手指",
@@ -461,12 +468,6 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "迷公",
-   "cat": "排列三",
-   "kw": "迷公 排列三 字谜 参考图",
-   "imgs": []
-  },
-  {
    "name": "桃子姐",
    "cat": "排列三",
    "kw": "桃子姐 排列三 字谜 参考图",
@@ -546,11 +547,6 @@ const MINGJIA_DATA = {
   }
  ],
  "history": [
-  {
-   "at": "2026-11-30 07:27:25",
-   "names": 71,
-   "imgs": 0
-  },
   {
    "at": "2026-11-30 08:15:08",
    "names": 71,
@@ -663,6 +659,11 @@ const MINGJIA_DATA = {
   },
   {
    "at": "2026-12-5 02:48:15",
+   "names": 71,
+   "imgs": 10
+  },
+  {
+   "at": "2026-12-5 05:54:18",
    "names": 71,
    "imgs": 10
   }
