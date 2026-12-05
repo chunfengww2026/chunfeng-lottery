@@ -2,7 +2,7 @@
    为什么需要：体彩「在售」列表只含还能买的比赛，一开完就消失，
    所以必须自己把打完的比赛存下来，已完场才不会永远是 0。 */
 const JC_HISTORY = {
- "updated": "2026-12-05 11:01",
+ "updated": "2026-12-05 19:45",
  "note": "竞彩已完场累积记录 —— 由 build-jc.mjs 自动维护，勿手改",
  "list": [
   {
@@ -1488,28 +1488,28 @@ const JC_HISTORY = {
    "home": "西悉尼",
    "away": "珀斯",
    "time": "2026-12-05 16:40",
-   "score": "",
+   "score": "1:0",
    "hc": "-1",
    "asianIndex": {
     "line": "一球",
     "from": "live",
     "handicap": -1,
     "upSide": "home",
-    "upWater": 0.88,
-    "downWater": 0.93,
+    "upWater": 0.85,
+    "downWater": 0.95,
     "openHandicap": -0.5,
     "openUpWater": 0.8,
     "openDownWater": 1,
-    "totalWater": 1.81,
-    "theoryUpPercent": "51.38",
-    "theoryDownPercent": "48.62",
+    "totalWater": 1.7999999999999998,
+    "theoryUpPercent": "52.78",
+    "theoryDownPercent": "47.22",
     "canWater": true,
     "handicapChange": {
      "type": "降盘升水",
      "initHandicap": -0.5,
      "nowHandicap": -1,
      "initUpWater": 0.8,
-     "nowUpWater": 0.88,
+     "nowUpWater": 0.85,
      "initLine": "半球",
      "nowLine": "一球"
     },
@@ -1524,18 +1524,18 @@ const JC_HISTORY = {
     "away": 5
    },
    "prob": {
-    "home": 54.9,
-    "draw": 22.5,
-    "away": 22.6
+    "home": 60.4,
+    "draw": 20.8,
+    "away": 18.7
    },
    "pick": "home",
    "pickLabel": "主胜",
-   "conf": 54.9,
+   "conf": 60.4,
    "type": "three",
-   "result": "",
-   "hit": false,
+   "result": "win",
+   "hit": true,
    "matched": false,
-   "at": "2026-12-05 02:46"
+   "at": "2026-12-05 19:45"
   },
   {
    "code": "周六003",
@@ -1543,67 +1543,12 @@ const JC_HISTORY = {
    "home": "大阪樱花",
    "away": "水户蜀葵",
    "time": "2026-12-05 14:00",
-   "score": "",
+   "score": "1:1",
    "hc": "-1",
    "asianIndex": {
     "line": "半球",
     "from": "live",
     "handicap": -0.5,
-    "upSide": "home",
-    "upWater": 0.83,
-    "downWater": 0.98,
-    "openHandicap": -0.5,
-    "openUpWater": 1.03,
-    "openDownWater": 0.78,
-    "totalWater": 1.81,
-    "theoryUpPercent": "54.14",
-    "theoryDownPercent": "45.86",
-    "canWater": false,
-    "handicapChange": {
-     "type": "盘口水位无明显变化",
-     "initHandicap": -0.5,
-     "nowHandicap": -0.5,
-     "initUpWater": 1.03,
-     "nowUpWater": 0.83,
-     "initLine": "半球",
-     "nowLine": "半球"
-    },
-    "handicapChangeWhy": "",
-    "fundUp": null,
-    "fundUpSource": null,
-    "analysis": null
-   },
-   "odds": {
-    "home": 1.83,
-    "draw": 3.7,
-    "away": 4
-   },
-   "prob": {
-    "home": 51.8,
-    "draw": 24.8,
-    "away": 23.5
-   },
-   "pick": "home",
-   "pickLabel": "主胜",
-   "conf": 51.8,
-   "type": "three",
-   "result": "",
-   "hit": false,
-   "matched": false,
-   "at": "2026-12-05 02:46"
-  },
-  {
-   "code": "周六001",
-   "league": "日职",
-   "home": "浦和红钻",
-   "away": "名古屋鲸",
-   "time": "2026-12-05 13:00",
-   "score": "",
-   "hc": "-1",
-   "asianIndex": {
-    "line": "平手/半球",
-    "from": "live",
-    "handicap": -0.25,
     "upSide": "home",
     "upWater": 0.9,
     "downWater": 0.9,
@@ -1613,13 +1558,68 @@ const JC_HISTORY = {
     "totalWater": 1.8,
     "theoryUpPercent": "50.00",
     "theoryDownPercent": "50.00",
+    "canWater": false,
+    "handicapChange": {
+     "type": "盘口水位无明显变化",
+     "initHandicap": -0.5,
+     "nowHandicap": -0.5,
+     "initUpWater": 1.03,
+     "nowUpWater": 0.9,
+     "initLine": "半球",
+     "nowLine": "半球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "odds": {
+    "home": 1.91,
+    "draw": 3.6,
+    "away": 3.75
+   },
+   "prob": {
+    "home": 49,
+    "draw": 26,
+    "away": 25
+   },
+   "pick": "home",
+   "pickLabel": "主胜",
+   "conf": 49,
+   "type": "unbeaten",
+   "result": "lose",
+   "hit": false,
+   "matched": true,
+   "at": "2026-12-05 02:46"
+  },
+  {
+   "code": "周六001",
+   "league": "日职",
+   "home": "浦和红钻",
+   "away": "名古屋鲸",
+   "time": "2026-12-05 13:00",
+   "score": "0:0",
+   "hc": "-1",
+   "asianIndex": {
+    "line": "平手/半球",
+    "from": "live",
+    "handicap": -0.25,
+    "upSide": "home",
+    "upWater": 0.95,
+    "downWater": 0.85,
+    "openHandicap": -0.5,
+    "openUpWater": 1.03,
+    "openDownWater": 0.78,
+    "totalWater": 1.7999999999999998,
+    "theoryUpPercent": "47.22",
+    "theoryDownPercent": "52.78",
     "canWater": true,
     "handicapChange": {
      "type": "升盘降水",
      "initHandicap": -0.5,
      "nowHandicap": -0.25,
      "initUpWater": 1.03,
-     "nowUpWater": 0.9,
+     "nowUpWater": 0.95,
      "initLine": "半球",
      "nowLine": "平手/半球"
     },
@@ -1631,21 +1631,21 @@ const JC_HISTORY = {
    "odds": {
     "home": 2.15,
     "draw": 3.6,
-    "away": 3.1
+    "away": 3
    },
    "prob": {
-    "home": 45.5,
-    "draw": 25.6,
-    "away": 28.9
+    "home": 43.2,
+    "draw": 25.8,
+    "away": 31
    },
    "pick": "home",
    "pickLabel": "主胜",
-   "conf": 45.5,
-   "type": "three",
-   "result": "",
-   "hit": false,
+   "conf": 43.2,
+   "type": "unbeaten",
+   "result": "win",
+   "hit": true,
    "matched": false,
-   "at": "2026-12-05 02:46"
+   "at": "2026-12-05 19:45"
   },
   {
    "code": "周六002",
@@ -1653,30 +1653,30 @@ const JC_HISTORY = {
    "home": "札幌冈萨",
    "away": "新潟天鹅",
    "time": "2026-12-05 13:00",
-   "score": "",
+   "score": "0:1",
    "hc": "-1",
    "asianIndex": {
-    "line": "平手/半球",
+    "line": "平手",
     "from": "live",
-    "handicap": -0.25,
+    "handicap": 0,
     "upSide": "home",
-    "upWater": 0.95,
-    "downWater": 0.85,
+    "upWater": 0.88,
+    "downWater": 0.93,
     "openHandicap": -0.25,
     "openUpWater": 0.95,
     "openDownWater": 0.85,
-    "totalWater": 1.7999999999999998,
-    "theoryUpPercent": "47.22",
-    "theoryDownPercent": "52.78",
+    "totalWater": 1.81,
+    "theoryUpPercent": "51.38",
+    "theoryDownPercent": "48.62",
     "canWater": true,
     "handicapChange": {
-     "type": "盘口水位无明显变化",
+     "type": "升盘降水",
      "initHandicap": -0.25,
-     "nowHandicap": -0.25,
+     "nowHandicap": 0,
      "initUpWater": 0.95,
-     "nowUpWater": 0.95,
+     "nowUpWater": 0.88,
      "initLine": "平手/半球",
-     "nowLine": "平手/半球"
+     "nowLine": "平手"
     },
     "handicapChangeWhy": "",
     "fundUp": null,
@@ -1684,23 +1684,23 @@ const JC_HISTORY = {
     "analysis": null
    },
    "odds": {
-    "home": 2.2,
+    "home": 2.3,
     "draw": 3.5,
-    "away": 3
+    "away": 2.88
    },
    "prob": {
-    "home": 42.1,
-    "draw": 26.6,
-    "away": 31.3
+    "home": 40.7,
+    "draw": 26.8,
+    "away": 32.5
    },
    "pick": "home",
    "pickLabel": "主胜",
-   "conf": 42.1,
-   "type": "three",
-   "result": "",
+   "conf": 40.7,
+   "type": "unbeaten",
+   "result": "lose",
    "hit": false,
    "matched": false,
-   "at": "2026-12-05 02:46"
+   "at": "2026-12-05 19:45"
   },
   {
    "code": "周五009",
@@ -3005,61 +3005,6 @@ const JC_HISTORY = {
    "hit": true,
    "matched": false,
    "at": "2026-12-03 08:18"
-  },
-  {
-   "code": "周三001",
-   "league": "亚冠杯",
-   "home": "全北现代",
-   "away": "大阪钢巴",
-   "time": "2026-12-02 18:00",
-   "score": "1:0",
-   "hc": "-1",
-   "asianIndex": {
-    "line": "平手/半球",
-    "from": "live",
-    "handicap": -0.25,
-    "upSide": "home",
-    "upWater": 0.85,
-    "downWater": 0.95,
-    "openHandicap": 0,
-    "openUpWater": 0.8,
-    "openDownWater": 1,
-    "totalWater": 1.7999999999999998,
-    "theoryUpPercent": "52.78",
-    "theoryDownPercent": "47.22",
-    "canWater": true,
-    "handicapChange": {
-     "type": "降盘升水",
-     "initHandicap": 0,
-     "nowHandicap": -0.25,
-     "initUpWater": 0.8,
-     "nowUpWater": 0.85,
-     "initLine": "平手",
-     "nowLine": "平手/半球"
-    },
-    "handicapChangeWhy": "",
-    "fundUp": null,
-    "fundUpSource": null,
-    "analysis": null
-   },
-   "odds": {
-    "home": 2.05,
-    "draw": 3.7,
-    "away": 3
-   },
-   "prob": {
-    "home": 44.7,
-    "draw": 24.8,
-    "away": 30.5
-   },
-   "pick": "home",
-   "pickLabel": "主胜",
-   "conf": 44.7,
-   "type": "unbeaten",
-   "result": "win",
-   "hit": true,
-   "matched": false,
-   "at": "2026-12-02 23:07"
   }
  ]
 };
