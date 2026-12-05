@@ -1,19 +1,19 @@
-/* 自动生成，请勿手动编辑 · 2026-12-06 02:39 */
+/* 自动生成，请勿手动编辑 · 2026-12-06 03:31 */
 const JC_DATA = {
- "updated": "2026-12-06 02:39",
+ "updated": "2026-12-06 03:31",
  "stat": {
-  "total": 16,
+  "total": 17,
   "upcoming": 0,
   "live": 0,
-  "finished": 16,
-  "withScore": 16,
-  "droppedNotOnSale": 7,
+  "finished": 17,
+  "withScore": 17,
+  "droppedNotOnSale": 6,
   "droppedOldFinished": 0
  },
  "filter": {
   "officialGate": true,
   "officialCodes": 27,
-  "droppedNotOnSale": 7,
+  "droppedNotOnSale": 6,
   "droppedOldFinished": 0,
   "finishedKeepHours": 24,
   "matchLenHours": 2
@@ -1762,13 +1762,122 @@ const JC_DATA = {
     "home": 1,
     "away": 4
    }
+  },
+  {
+   "gid": "1414307",
+   "fid": "1414307",
+   "sid": "19826",
+   "code": "周六017",
+   "league": "意甲",
+   "round": "第14轮",
+   "time": "2026-12-06 01:00",
+   "handicap": null,
+   "home": {
+    "name": "弗洛西诺",
+    "rank": 6
+   },
+   "away": {
+    "name": "国际米兰",
+    "rank": 3
+   },
+   "score": {
+    "home": 4,
+    "away": 4
+   },
+   "statusText": "4 - 1 ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 1,
+      "line": "受一球/球半",
+      "away": 0.85
+     },
+     "live": {
+      "home": 1.1,
+      "line": "受一球",
+      "away": 0.7
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 5.25,
+      "draw": 4.5,
+      "away": 1.5
+     },
+     "live": {
+      "home": 5.75,
+      "draw": 5,
+      "away": 1.45
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 1,
+      "over": 4,
+      "under": 0.85
+     },
+     "live": {
+      "line": 0.85,
+      "over": 3.5,
+      "under": 1
+     }
+    }
+   },
+   "reco": {
+    "pick": "away",
+    "label": "客胜",
+    "confidence": 64.8,
+    "prob": {
+     "home": 16.4,
+     "draw": 18.8,
+     "away": 64.8
+    },
+    "clear": true,
+    "margin": 6.4,
+    "rqLine": "受一球",
+    "type": "three"
+   },
+   "asianIndex": {
+    "line": "受一球",
+    "from": "live",
+    "handicap": 1,
+    "upSide": "away",
+    "upWater": 0.7,
+    "downWater": 1.1,
+    "openHandicap": 1.25,
+    "openUpWater": 0.85,
+    "openDownWater": 1,
+    "totalWater": 1.8,
+    "theoryUpPercent": "61.11",
+    "theoryDownPercent": "38.89",
+    "canWater": true,
+    "handicapChange": {
+     "type": "降盘降水",
+     "initHandicap": 1.25,
+     "nowHandicap": 1,
+     "initUpWater": 0.85,
+     "nowUpWater": 0.7,
+     "initLine": "受一球/球半",
+     "nowLine": "受一球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "finished",
+   "minute": 0,
+   "liveScore": {
+    "home": 4,
+    "away": 4
+   }
   }
  ],
  "sp": {
   "source": "official-mirror",
   "from": "公开竞彩奖金页同步的SP原值",
   "sourceUrl": "https://trade.500.com/jczq/?playid=269&g=2",
-  "updated": "2026-12-06 02:39",
+  "updated": "2026-12-06 03:31",
   "officialUpdate": "",
   "inSale": 27,
   "list": [
