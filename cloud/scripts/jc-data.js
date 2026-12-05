@@ -1,19 +1,19 @@
-/* 自动生成，请勿手动编辑 · 2026-12-05 05:36 */
+/* 自动生成，请勿手动编辑 · 2026-12-05 08:54 */
 const JC_DATA = {
- "updated": "2026-12-05 05:36",
+ "updated": "2026-12-05 08:54",
  "stat": {
-  "total": 5,
+  "total": 10,
   "upcoming": 0,
   "live": 0,
-  "finished": 5,
-  "withScore": 5,
-  "droppedNotOnSale": 5,
+  "finished": 10,
+  "withScore": 10,
+  "droppedNotOnSale": 0,
   "droppedOldFinished": 0
  },
  "filter": {
   "officialGate": true,
   "officialCodes": 31,
-  "droppedNotOnSale": 5,
+  "droppedNotOnSale": 0,
   "droppedOldFinished": 0,
   "finishedKeepHours": 24,
   "matchLenHours": 2
@@ -563,13 +563,550 @@ const JC_DATA = {
     "home": 2,
     "away": 0
    }
+  },
+  {
+   "gid": "1428695",
+   "fid": "1428695",
+   "sid": "19951",
+   "code": "周五006",
+   "league": "德甲",
+   "round": "第12轮",
+   "time": "2026-12-05 03:30",
+   "handicap": "-2",
+   "home": {
+    "name": "拜仁",
+    "rank": 2
+   },
+   "away": {
+    "name": "帕德博恩",
+    "rank": 11
+   },
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "statusText": "1 - 0 ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 1,
+      "line": "三球半",
+      "away": 0.85
+     },
+     "live": {
+      "home": 0.98,
+      "line": "两球/两球半",
+      "away": 0.88
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 1.05,
+      "draw": 17,
+      "away": 26
+     },
+     "live": {
+      "home": 1.18,
+      "draw": 8,
+      "away": 11
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.98,
+      "over": 4.5,
+      "under": 0.88
+     },
+     "live": {
+      "line": 1,
+      "over": 4,
+      "under": 0.85
+     }
+    }
+   },
+   "reco": {
+    "pick": "home",
+    "label": "主胜",
+    "confidence": 79.7,
+    "prob": {
+     "home": 79.7,
+     "draw": 11.8,
+     "away": 8.5
+    },
+    "clear": true,
+    "margin": 6.3,
+    "rqLine": "两球/两球半",
+    "type": "three"
+   },
+   "asianIndex": {
+    "line": "两球/两球半",
+    "from": "live",
+    "handicap": -2.25,
+    "upSide": "home",
+    "upWater": 0.98,
+    "downWater": 0.88,
+    "openHandicap": -3.5,
+    "openUpWater": 1,
+    "openDownWater": 0.85,
+    "totalWater": 1.8599999999999999,
+    "theoryUpPercent": "47.31",
+    "theoryDownPercent": "52.69",
+    "canWater": false,
+    "handicapChange": {
+     "type": "升盘降水",
+     "initHandicap": -3.5,
+     "nowHandicap": -2.25,
+     "initUpWater": 1,
+     "nowUpWater": 0.98,
+     "initLine": "三球半",
+     "nowLine": "两球/两球半"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "finished",
+   "minute": 0,
+   "liveScore": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "gid": "1414273",
+   "fid": "1414273",
+   "sid": "19826",
+   "code": "周五007",
+   "league": "意甲",
+   "round": "第14轮",
+   "time": "2026-12-05 03:45",
+   "handicap": null,
+   "home": {
+    "name": "博洛尼亚",
+    "rank": 9
+   },
+   "away": {
+    "name": "罗马",
+    "rank": 2
+   },
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "statusText": "1 - 0 ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 0.97,
+      "line": "受半球",
+      "away": 0.87
+     },
+     "live": {
+      "home": 0.93,
+      "line": "受半球",
+      "away": 0.93
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 3.5,
+      "draw": 3.6,
+      "away": 1.95
+     },
+     "live": {
+      "home": 4,
+      "draw": 3.5,
+      "away": 1.95
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.97,
+      "over": 2.5,
+      "under": 0.87
+     },
+     "live": {
+      "line": 1.1,
+      "over": 2.5,
+      "under": 0.7
+     }
+    }
+   },
+   "reco": {
+    "pick": "away",
+    "label": "客胜",
+    "confidence": 48.9,
+    "prob": {
+     "home": 23.8,
+     "draw": 27.2,
+     "away": 48.9
+    },
+    "clear": true,
+    "margin": 4.9,
+    "rqLine": "受半球",
+    "type": "unbeaten"
+   },
+   "asianIndex": {
+    "line": "受半球",
+    "from": "live",
+    "handicap": 0.5,
+    "upSide": "away",
+    "upWater": 0.93,
+    "downWater": 0.93,
+    "openHandicap": 0.5,
+    "openUpWater": 0.87,
+    "openDownWater": 0.97,
+    "totalWater": 1.86,
+    "theoryUpPercent": "50.00",
+    "theoryDownPercent": "50.00",
+    "canWater": false,
+    "handicapChange": {
+     "type": "盘口水位无明显变化",
+     "initHandicap": 0.5,
+     "nowHandicap": 0.5,
+     "initUpWater": 0.87,
+     "nowUpWater": 0.93,
+     "initLine": "受半球",
+     "nowLine": "受半球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "finished",
+   "minute": 0,
+   "liveScore": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "gid": "1415193",
+   "fid": "1415193",
+   "sid": "19835",
+   "code": "周五008",
+   "league": "法甲",
+   "round": "第13轮",
+   "time": "2026-12-05 03:45",
+   "handicap": null,
+   "home": {
+    "name": "图卢兹",
+    "rank": 10
+   },
+   "away": {
+    "name": "巴黎圣曼",
+    "rank": 1
+   },
+   "score": {
+    "home": 0,
+    "away": 2
+   },
+   "statusText": "0 - 2 ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 0.85,
+      "line": "受球半",
+      "away": 1
+     },
+     "live": {
+      "home": 0.93,
+      "line": "受球半",
+      "away": 0.93
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 7,
+      "draw": 5,
+      "away": 1.38
+     },
+     "live": {
+      "home": 6.5,
+      "draw": 5.5,
+      "away": 1.38
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.97,
+      "over": 3.5,
+      "under": 0.87
+     },
+     "live": {
+      "line": 0.8,
+      "over": 3.5,
+      "under": 1
+     }
+    }
+   },
+   "reco": {
+    "pick": "away",
+    "label": "客胜",
+    "confidence": 68.3,
+    "prob": {
+     "home": 14.5,
+     "draw": 17.1,
+     "away": 68.3
+    },
+    "clear": true,
+    "margin": 6,
+    "rqLine": "受球半",
+    "type": "three"
+   },
+   "asianIndex": {
+    "line": "受球半",
+    "from": "live",
+    "handicap": 1.5,
+    "upSide": "away",
+    "upWater": 0.93,
+    "downWater": 0.93,
+    "openHandicap": 1.5,
+    "openUpWater": 1,
+    "openDownWater": 0.85,
+    "totalWater": 1.86,
+    "theoryUpPercent": "50.00",
+    "theoryDownPercent": "50.00",
+    "canWater": false,
+    "handicapChange": {
+     "type": "盘口水位无明显变化",
+     "initHandicap": 1.5,
+     "nowHandicap": 1.5,
+     "initUpWater": 1,
+     "nowUpWater": 0.93,
+     "initLine": "受球半",
+     "nowLine": "受球半"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "finished",
+   "minute": 0,
+   "liveScore": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  {
+   "gid": "1426105",
+   "fid": "1426105",
+   "sid": "19935",
+   "code": "周五009",
+   "league": "英冠",
+   "round": "第19轮",
+   "time": "2026-12-05 04:00",
+   "handicap": null,
+   "home": {
+    "name": "谢菲联",
+    "rank": 11
+   },
+   "away": {
+    "name": "西汉姆联",
+    "rank": 10
+   },
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "statusText": "1 - 0 ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 1.05,
+      "line": "受平手/半球",
+      "away": 0.8
+     },
+     "live": {
+      "home": 1.1,
+      "line": "平手",
+      "away": 0.78
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 3.25,
+      "draw": 3.6,
+      "away": 2
+     },
+     "live": {
+      "home": 2.88,
+      "draw": 3.25,
+      "away": 2.45
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.98,
+      "over": 3,
+      "under": 0.88
+     },
+     "live": {
+      "line": 1,
+      "over": 2.5,
+      "under": 0.85
+     }
+    }
+   },
+   "reco": {
+    "pick": "away",
+    "label": "客胜",
+    "confidence": 38.4,
+    "prob": {
+     "home": 32.7,
+     "draw": 28.9,
+     "away": 38.4
+    },
+    "clear": false,
+    "margin": 6.3,
+    "rqLine": "平手",
+    "type": "unbeaten"
+   },
+   "asianIndex": {
+    "line": "平手",
+    "from": "live",
+    "handicap": 0,
+    "upSide": "home",
+    "upWater": 1.1,
+    "downWater": 0.78,
+    "openHandicap": 0.25,
+    "openUpWater": 0.8,
+    "openDownWater": 1.05,
+    "totalWater": 1.8800000000000001,
+    "theoryUpPercent": "41.49",
+    "theoryDownPercent": "58.51",
+    "canWater": true,
+    "handicapChange": null,
+    "handicapChangeWhy": "初盘与即时的上盘方不是同一支球队（盘口跨了平手），升降不适用",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "finished",
+   "minute": 0,
+   "liveScore": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "gid": "1428270",
+   "fid": "1428270",
+   "sid": "19947",
+   "code": "周五010",
+   "league": "西甲",
+   "round": "第15轮",
+   "time": "2026-12-05 04:00",
+   "handicap": "-1",
+   "home": {
+    "name": "阿拉维斯",
+    "rank": 9
+   },
+   "away": {
+    "name": "西班牙人",
+    "rank": 11
+   },
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "statusText": "1 - 1 ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 0.8,
+      "line": "平手/半球",
+      "away": 1.05
+     },
+     "live": {
+      "home": 0.8,
+      "line": "半球",
+      "away": 1.05
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 2.05,
+      "draw": 3.4,
+      "away": 3.4
+     },
+     "live": {
+      "home": 1.8,
+      "draw": 3.5,
+      "away": 4.75
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 1,
+      "over": 2.5,
+      "under": 0.85
+     },
+     "live": {
+      "line": 0.75,
+      "over": 2,
+      "under": 1.05
+     }
+    }
+   },
+   "reco": {
+    "pick": "home",
+    "label": "主胜",
+    "confidence": 52.8,
+    "prob": {
+     "home": 52.8,
+     "draw": 27.2,
+     "away": 20
+    },
+    "clear": true,
+    "margin": 5.2,
+    "rqLine": "半球",
+    "type": "three"
+   },
+   "asianIndex": {
+    "line": "半球",
+    "from": "live",
+    "handicap": -0.5,
+    "upSide": "home",
+    "upWater": 0.8,
+    "downWater": 1.05,
+    "openHandicap": -0.25,
+    "openUpWater": 0.8,
+    "openDownWater": 1.05,
+    "totalWater": 1.85,
+    "theoryUpPercent": "56.76",
+    "theoryDownPercent": "43.24",
+    "canWater": false,
+    "handicapChange": {
+     "type": "盘口水位无明显变化",
+     "initHandicap": -0.25,
+     "nowHandicap": -0.5,
+     "initUpWater": 0.8,
+     "nowUpWater": 0.8,
+     "initLine": "平手/半球",
+     "nowLine": "半球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "finished",
+   "minute": 0,
+   "liveScore": {
+    "home": 2,
+    "away": 2
+   }
   }
  ],
  "sp": {
   "source": "official-mirror",
   "from": "公开竞彩奖金页同步的SP原值",
   "sourceUrl": "https://trade.500.com/jczq/?playid=269&g=2",
-  "updated": "2026-12-05 05:36",
+  "updated": "2026-12-05 08:54",
   "officialUpdate": "",
   "inSale": 31,
   "list": [
