@@ -2,7 +2,7 @@
    为什么需要：体彩「在售」列表只含还能买的比赛，一开完就消失，
    所以必须自己把打完的比赛存下来，已完场才不会永远是 0。 */
 const JC_HISTORY = {
- "updated": "2026-12-06 16:53",
+ "updated": "2026-12-07 01:33",
  "note": "竞彩已完场累积记录 —— 由 build-jc.mjs 自动维护，勿手改",
  "list": [
   {
@@ -498,36 +498,9 @@ const JC_HISTORY = {
    "home": "尤文图斯",
    "away": "乌迪内斯",
    "time": "2026-12-07 01:00",
-   "score": "",
-   "hc": "-1",
-   "asianIndex": {
-    "line": "一球/球半",
-    "from": "live",
-    "handicap": -1.25,
-    "upSide": "home",
-    "upWater": 1,
-    "downWater": 0.85,
-    "openHandicap": -1.25,
-    "openUpWater": 0.82,
-    "openDownWater": 1.02,
-    "totalWater": 1.85,
-    "theoryUpPercent": "45.95",
-    "theoryDownPercent": "54.05",
-    "canWater": true,
-    "handicapChange": {
-     "type": "盘口水位无明显变化",
-     "initHandicap": -1.25,
-     "nowHandicap": -1.25,
-     "initUpWater": 0.82,
-     "nowUpWater": 1,
-     "initLine": "一球/球半",
-     "nowLine": "一球/球半"
-    },
-    "handicapChangeWhy": "",
-    "fundUp": null,
-    "fundUpSource": null,
-    "analysis": null
-   },
+   "score": "1:0",
+   "hc": null,
+   "asianIndex": null,
    "odds": {
     "home": 1.42,
     "draw": 4.5,
@@ -542,9 +515,9 @@ const JC_HISTORY = {
    "pickLabel": "主胜",
    "conf": 66.5,
    "type": "three",
-   "result": "",
-   "hit": false,
-   "matched": false,
+   "result": "win",
+   "hit": true,
+   "matched": true,
    "at": "2026-12-06 02:39"
   },
   {
@@ -663,7 +636,7 @@ const JC_HISTORY = {
    "home": "阿马多拉",
    "away": "吉维森特",
    "time": "2026-12-06 23:30",
-   "score": "",
+   "score": "1:0",
    "hc": null,
    "asianIndex": {
     "line": "平手",
@@ -699,9 +672,9 @@ const JC_HISTORY = {
    "pickLabel": "客胜",
    "conf": 38.9,
    "type": "three",
-   "result": "",
+   "result": "lose",
    "hit": false,
-   "matched": false,
+   "matched": true,
    "at": "2026-12-05 02:46"
   },
   {
@@ -710,30 +683,30 @@ const JC_HISTORY = {
    "home": "沙尔克04",
    "away": "多特蒙德",
    "time": "2026-12-06 22:30",
-   "score": "",
+   "score": "0:1",
    "hc": null,
    "asianIndex": {
-    "line": "受一球",
+    "line": "受半球/一球",
     "from": "live",
-    "handicap": 1,
+    "handicap": 0.75,
     "upSide": "away",
-    "upWater": 1.05,
-    "downWater": 0.8,
+    "upWater": 0.85,
+    "downWater": 1,
     "openHandicap": 0.75,
     "openUpWater": 0.95,
     "openDownWater": 0.9,
     "totalWater": 1.85,
-    "theoryUpPercent": "43.24",
-    "theoryDownPercent": "56.76",
+    "theoryUpPercent": "54.05",
+    "theoryDownPercent": "45.95",
     "canWater": true,
     "handicapChange": {
-     "type": "升盘升水",
+     "type": "盘口水位无明显变化",
      "initHandicap": 0.75,
-     "nowHandicap": 1,
+     "nowHandicap": 0.75,
      "initUpWater": 0.95,
-     "nowUpWater": 1.05,
+     "nowUpWater": 0.85,
      "initLine": "受半球/一球",
-     "nowLine": "受一球"
+     "nowLine": "受半球/一球"
     },
     "handicapChangeWhy": "",
     "fundUp": null,
@@ -741,22 +714,22 @@ const JC_HISTORY = {
     "analysis": null
    },
    "odds": {
-    "home": 5,
-    "draw": 4.33,
-    "away": 1.62
+    "home": 4.75,
+    "draw": 4.1,
+    "away": 1.67
    },
    "prob": {
-    "home": 21.5,
-    "draw": 22.9,
-    "away": 55.7
+    "home": 20,
+    "draw": 23.2,
+    "away": 56.9
    },
    "pick": "away",
    "pickLabel": "客胜",
-   "conf": 55.7,
+   "conf": 56.9,
    "type": "three",
-   "result": "",
-   "hit": false,
-   "matched": false,
+   "result": "win",
+   "hit": true,
+   "matched": true,
    "at": "2026-12-05 02:46"
   },
   {
@@ -765,28 +738,28 @@ const JC_HISTORY = {
    "home": "埃弗顿",
    "away": "富勒姆",
    "time": "2026-12-06 22:00",
-   "score": "",
+   "score": "2:2",
    "hc": "-1",
    "asianIndex": {
     "line": "平手/半球",
     "from": "live",
     "handicap": -0.25,
     "upSide": "home",
-    "upWater": 1,
-    "downWater": 0.85,
+    "upWater": 0.93,
+    "downWater": 0.93,
     "openHandicap": -0.25,
     "openUpWater": 0.98,
     "openDownWater": 0.88,
-    "totalWater": 1.85,
-    "theoryUpPercent": "45.95",
-    "theoryDownPercent": "54.05",
+    "totalWater": 1.86,
+    "theoryUpPercent": "50.00",
+    "theoryDownPercent": "50.00",
     "canWater": true,
     "handicapChange": {
      "type": "盘口水位无明显变化",
      "initHandicap": -0.25,
      "nowHandicap": -0.25,
      "initUpWater": 0.98,
-     "nowUpWater": 1,
+     "nowUpWater": 0.93,
      "initLine": "平手/半球",
      "nowLine": "平手/半球"
     },
@@ -796,22 +769,22 @@ const JC_HISTORY = {
     "analysis": null
    },
    "odds": {
-    "home": 2.35,
-    "draw": 3.3,
-    "away": 3.1
+    "home": 2.25,
+    "draw": 3.25,
+    "away": 3.3
    },
    "prob": {
-    "home": 41.4,
-    "draw": 28.1,
-    "away": 30.5
+    "home": 42.1,
+    "draw": 29.2,
+    "away": 28.7
    },
    "pick": "home",
    "pickLabel": "主胜",
-   "conf": 41.4,
-   "type": "three",
-   "result": "",
-   "hit": false,
-   "matched": false,
+   "conf": 42.1,
+   "type": "unbeaten",
+   "result": "win",
+   "hit": true,
+   "matched": true,
    "at": "2026-12-06 02:39"
   },
   {
@@ -820,28 +793,28 @@ const JC_HISTORY = {
    "home": "纽卡斯尔",
    "away": "桑德兰",
    "time": "2026-12-06 22:00",
-   "score": "",
+   "score": "0:1",
    "hc": "-1",
    "asianIndex": {
     "line": "半球/一球",
     "from": "live",
     "handicap": -0.75,
     "upSide": "home",
-    "upWater": 1.05,
-    "downWater": 0.8,
+    "upWater": 0.93,
+    "downWater": 0.93,
     "openHandicap": -0.5,
     "openUpWater": 1.03,
     "openDownWater": 0.83,
-    "totalWater": 1.85,
-    "theoryUpPercent": "43.24",
-    "theoryDownPercent": "56.76",
+    "totalWater": 1.86,
+    "theoryUpPercent": "50.00",
+    "theoryDownPercent": "50.00",
     "canWater": true,
     "handicapChange": {
-     "type": "降盘升水",
+     "type": "降盘降水",
      "initHandicap": -0.5,
      "nowHandicap": -0.75,
      "initUpWater": 1.03,
-     "nowUpWater": 1.05,
+     "nowUpWater": 0.93,
      "initLine": "半球",
      "nowLine": "半球/一球"
     },
@@ -851,22 +824,22 @@ const JC_HISTORY = {
     "analysis": null
    },
    "odds": {
-    "home": 1.8,
-    "draw": 3.8,
-    "away": 4.2
+    "home": 1.7,
+    "draw": 3.7,
+    "away": 4.75
    },
    "prob": {
-    "home": 48.7,
-    "draw": 26,
-    "away": 25.2
+    "home": 55,
+    "draw": 25.3,
+    "away": 19.7
    },
    "pick": "home",
    "pickLabel": "主胜",
-   "conf": 48.7,
+   "conf": 55,
    "type": "three",
-   "result": "",
+   "result": "lose",
    "hit": false,
-   "matched": false,
+   "matched": true,
    "at": "2026-12-06 02:39"
   },
   {
@@ -875,30 +848,30 @@ const JC_HISTORY = {
    "home": "拉齐奥",
    "away": "亚特兰大",
    "time": "2026-12-06 22:00",
-   "score": "",
+   "score": "2:2",
    "hc": "-1",
    "asianIndex": {
-    "line": "半球",
+    "line": "半球/一球",
     "from": "live",
-    "handicap": -0.5,
+    "handicap": -0.75,
     "upSide": "home",
-    "upWater": 0.98,
-    "downWater": 0.88,
+    "upWater": 1.15,
+    "downWater": 0.67,
     "openHandicap": -0.25,
     "openUpWater": 0.85,
     "openDownWater": 1,
-    "totalWater": 1.8599999999999999,
-    "theoryUpPercent": "47.31",
-    "theoryDownPercent": "52.69",
-    "canWater": false,
+    "totalWater": 1.8199999999999998,
+    "theoryUpPercent": "36.81",
+    "theoryDownPercent": "63.19",
+    "canWater": true,
     "handicapChange": {
      "type": "降盘升水",
      "initHandicap": -0.25,
-     "nowHandicap": -0.5,
+     "nowHandicap": -0.75,
      "initUpWater": 0.85,
-     "nowUpWater": 0.98,
+     "nowUpWater": 1.15,
      "initLine": "平手/半球",
-     "nowLine": "半球"
+     "nowLine": "半球/一球"
     },
     "handicapChangeWhy": "",
     "fundUp": null,
@@ -911,17 +884,17 @@ const JC_HISTORY = {
     "away": 3.6
    },
    "prob": {
-    "home": 46.2,
-    "draw": 25.8,
-    "away": 27.9
+    "home": 48.7,
+    "draw": 25,
+    "away": 26.4
    },
    "pick": "home",
    "pickLabel": "主胜",
-   "conf": 46.2,
-   "type": "three",
-   "result": "",
-   "hit": false,
-   "matched": false,
+   "conf": 48.7,
+   "type": "unbeaten",
+   "result": "win",
+   "hit": true,
+   "matched": true,
    "at": "2026-12-05 02:46"
   },
   {
@@ -930,28 +903,28 @@ const JC_HISTORY = {
    "home": "特鲁瓦",
    "away": "里昂",
    "time": "2026-12-06 22:00",
-   "score": "",
+   "score": "1:2",
    "hc": null,
    "asianIndex": {
     "line": "受半球",
     "from": "live",
     "handicap": 0.5,
     "upSide": "away",
-    "upWater": 0.93,
-    "downWater": 0.93,
+    "upWater": 1,
+    "downWater": 0.85,
     "openHandicap": 0.5,
     "openUpWater": 1,
     "openDownWater": 0.85,
-    "totalWater": 1.86,
-    "theoryUpPercent": "50.00",
-    "theoryDownPercent": "50.00",
+    "totalWater": 1.85,
+    "theoryUpPercent": "45.95",
+    "theoryDownPercent": "54.05",
     "canWater": false,
     "handicapChange": {
      "type": "盘口水位无明显变化",
      "initHandicap": 0.5,
      "nowHandicap": 0.5,
      "initUpWater": 1,
-     "nowUpWater": 0.93,
+     "nowUpWater": 1,
      "initLine": "受半球",
      "nowLine": "受半球"
     },
@@ -961,22 +934,22 @@ const JC_HISTORY = {
     "analysis": null
    },
    "odds": {
-    "home": 3.8,
-    "draw": 3.6,
-    "away": 1.9
+    "home": 3.75,
+    "draw": 3.5,
+    "away": 1.95
    },
    "prob": {
-    "home": 23,
-    "draw": 25.4,
-    "away": 51.7
+    "home": 25,
+    "draw": 26.8,
+    "away": 48.1
    },
    "pick": "away",
    "pickLabel": "客胜",
-   "conf": 51.7,
-   "type": "three",
-   "result": "",
-   "hit": false,
-   "matched": false,
+   "conf": 48.1,
+   "type": "unbeaten",
+   "result": "win",
+   "hit": true,
+   "matched": true,
    "at": "2026-12-05 02:46"
   },
   {
@@ -985,28 +958,28 @@ const JC_HISTORY = {
    "home": "前进之鹰",
    "away": "特温特",
    "time": "2026-12-06 21:30",
-   "score": "",
+   "score": "3:2",
    "hc": null,
    "asianIndex": {
     "line": "受一球",
     "from": "live",
     "handicap": 1,
     "upSide": "away",
-    "upWater": 0.95,
-    "downWater": 0.85,
+    "upWater": 0.98,
+    "downWater": 0.83,
     "openHandicap": 1,
     "openUpWater": 0.95,
     "openDownWater": 0.85,
-    "totalWater": 1.7999999999999998,
-    "theoryUpPercent": "47.22",
-    "theoryDownPercent": "52.78",
+    "totalWater": 1.81,
+    "theoryUpPercent": "45.86",
+    "theoryDownPercent": "54.14",
     "canWater": true,
     "handicapChange": {
      "type": "盘口水位无明显变化",
      "initHandicap": 1,
      "nowHandicap": 1,
      "initUpWater": 0.95,
-     "nowUpWater": 0.95,
+     "nowUpWater": 0.98,
      "initLine": "受一球",
      "nowLine": "受一球"
     },
@@ -1029,9 +1002,9 @@ const JC_HISTORY = {
    "pickLabel": "客胜",
    "conf": 59.1,
    "type": "three",
-   "result": "",
+   "result": "lose",
    "hit": false,
-   "matched": false,
+   "matched": true,
    "at": "2026-12-05 02:46"
   },
   {
@@ -1040,30 +1013,30 @@ const JC_HISTORY = {
    "home": "奥萨苏纳",
    "away": "埃尔切",
    "time": "2026-12-06 21:00",
-   "score": "",
+   "score": "2:0",
    "hc": "-1",
    "asianIndex": {
-    "line": "半球",
+    "line": "半球/一球",
     "from": "live",
-    "handicap": -0.5,
+    "handicap": -0.75,
     "upSide": "home",
-    "upWater": 1.03,
-    "downWater": 0.83,
+    "upWater": 1.02,
+    "downWater": 0.77,
     "openHandicap": -0.25,
     "openUpWater": 0.8,
     "openDownWater": 1.05,
-    "totalWater": 1.8599999999999999,
-    "theoryUpPercent": "44.62",
-    "theoryDownPercent": "55.38",
-    "canWater": false,
+    "totalWater": 1.79,
+    "theoryUpPercent": "43.02",
+    "theoryDownPercent": "56.98",
+    "canWater": true,
     "handicapChange": {
      "type": "降盘升水",
      "initHandicap": -0.25,
-     "nowHandicap": -0.5,
+     "nowHandicap": -0.75,
      "initUpWater": 0.8,
-     "nowUpWater": 1.03,
+     "nowUpWater": 1.02,
      "initLine": "平手/半球",
-     "nowLine": "半球"
+     "nowLine": "半球/一球"
     },
     "handicapChangeWhy": "",
     "fundUp": null,
@@ -1071,23 +1044,23 @@ const JC_HISTORY = {
     "analysis": null
    },
    "odds": {
-    "home": 2.05,
-    "draw": 3.4,
-    "away": 3.5
+    "home": 1.91,
+    "draw": 3.5,
+    "away": 4
    },
    "prob": {
-    "home": 48.2,
-    "draw": 26.7,
-    "away": 25.1
+    "home": 49.4,
+    "draw": 27,
+    "away": 23.6
    },
    "pick": "home",
    "pickLabel": "主胜",
-   "conf": 48.2,
-   "type": "three",
-   "result": "",
-   "hit": false,
+   "conf": 49.4,
+   "type": "unbeaten",
+   "result": "win",
+   "hit": true,
    "matched": false,
-   "at": "2026-12-05 02:46"
+   "at": "2026-12-07 01:33"
   },
   {
    "code": "周日007",
@@ -1095,30 +1068,30 @@ const JC_HISTORY = {
    "home": "伯恩利",
    "away": "普雷斯顿",
    "time": "2026-12-06 20:00",
-   "score": "",
+   "score": "1:1",
    "hc": "-1",
    "asianIndex": {
-    "line": "半球/一球",
+    "line": "半球",
     "from": "live",
-    "handicap": -0.75,
+    "handicap": -0.5,
     "upSide": "home",
-    "upWater": 0.9,
-    "downWater": 0.95,
+    "upWater": 0.7,
+    "downWater": 1.1,
     "openHandicap": -0.75,
     "openUpWater": 0.93,
     "openDownWater": 0.93,
-    "totalWater": 1.85,
-    "theoryUpPercent": "51.35",
-    "theoryDownPercent": "48.65",
-    "canWater": true,
+    "totalWater": 1.8,
+    "theoryUpPercent": "61.11",
+    "theoryDownPercent": "38.89",
+    "canWater": false,
     "handicapChange": {
-     "type": "盘口水位无明显变化",
+     "type": "升盘降水",
      "initHandicap": -0.75,
-     "nowHandicap": -0.75,
+     "nowHandicap": -0.5,
      "initUpWater": 0.93,
-     "nowUpWater": 0.9,
+     "nowUpWater": 0.7,
      "initLine": "半球/一球",
-     "nowLine": "半球/一球"
+     "nowLine": "半球"
     },
     "handicapChangeWhy": "",
     "fundUp": null,
@@ -1131,17 +1104,17 @@ const JC_HISTORY = {
     "away": 4.5
    },
    "prob": {
-    "home": 54.6,
-    "draw": 24.2,
-    "away": 21.2
+    "home": 55.1,
+    "draw": 24,
+    "away": 20.8
    },
    "pick": "home",
    "pickLabel": "主胜",
-   "conf": 54.6,
+   "conf": 55.1,
    "type": "three",
-   "result": "",
+   "result": "lose",
    "hit": false,
-   "matched": false,
+   "matched": true,
    "at": "2026-12-06 02:39"
   },
   {
@@ -1150,28 +1123,28 @@ const JC_HISTORY = {
    "home": "热那亚",
    "away": "都灵",
    "time": "2026-12-06 19:30",
-   "score": "",
+   "score": "2:2",
    "hc": "-1",
    "asianIndex": {
     "line": "平手/半球",
     "from": "live",
     "handicap": -0.25,
     "upSide": "home",
-    "upWater": 0.9,
-    "downWater": 0.95,
+    "upWater": 0.95,
+    "downWater": 0.9,
     "openHandicap": -0.25,
     "openUpWater": 0.9,
     "openDownWater": 0.95,
     "totalWater": 1.85,
-    "theoryUpPercent": "51.35",
-    "theoryDownPercent": "48.65",
+    "theoryUpPercent": "48.65",
+    "theoryDownPercent": "51.35",
     "canWater": true,
     "handicapChange": {
      "type": "盘口水位无明显变化",
      "initHandicap": -0.25,
      "nowHandicap": -0.25,
      "initUpWater": 0.9,
-     "nowUpWater": 0.9,
+     "nowUpWater": 0.95,
      "initLine": "平手/半球",
      "nowLine": "平手/半球"
     },
@@ -1181,23 +1154,23 @@ const JC_HISTORY = {
     "analysis": null
    },
    "odds": {
-    "home": 2.2,
-    "draw": 3.1,
-    "away": 3.6
+    "home": 2.25,
+    "draw": 3,
+    "away": 3.5
    },
    "prob": {
-    "home": 43.1,
-    "draw": 29.5,
-    "away": 27.4
+    "home": 41.8,
+    "draw": 31.3,
+    "away": 26.9
    },
    "pick": "home",
    "pickLabel": "主胜",
-   "conf": 43.1,
-   "type": "three",
-   "result": "",
-   "hit": false,
+   "conf": 41.8,
+   "type": "unbeaten",
+   "result": "win",
+   "hit": true,
    "matched": false,
-   "at": "2026-12-05 02:46"
+   "at": "2026-12-07 01:33"
   },
   {
    "code": "周日005",
@@ -1205,30 +1178,30 @@ const JC_HISTORY = {
    "home": "海伦芬",
    "away": "坎布尔",
    "time": "2026-12-06 19:15",
-   "score": "",
+   "score": "2:1",
    "hc": "-1",
    "asianIndex": {
-    "line": "一球",
+    "line": "半球/一球",
     "from": "live",
-    "handicap": -1,
+    "handicap": -0.75,
     "upSide": "home",
-    "upWater": 0.9,
-    "downWater": 0.9,
+    "upWater": 0.78,
+    "downWater": 1.03,
     "openHandicap": -1.25,
     "openUpWater": 0.93,
     "openDownWater": 0.88,
-    "totalWater": 1.8,
-    "theoryUpPercent": "50.00",
-    "theoryDownPercent": "50.00",
+    "totalWater": 1.81,
+    "theoryUpPercent": "56.91",
+    "theoryDownPercent": "43.09",
     "canWater": true,
     "handicapChange": {
      "type": "升盘降水",
      "initHandicap": -1.25,
-     "nowHandicap": -1,
+     "nowHandicap": -0.75,
      "initUpWater": 0.93,
-     "nowUpWater": 0.9,
+     "nowUpWater": 0.78,
      "initLine": "一球/球半",
-     "nowLine": "一球"
+     "nowLine": "半球/一球"
     },
     "handicapChangeWhy": "",
     "fundUp": null,
@@ -1238,21 +1211,21 @@ const JC_HISTORY = {
    "odds": {
     "home": 1.6,
     "draw": 4.5,
-    "away": 5
+    "away": 4.75
    },
    "prob": {
-    "home": 62,
-    "draw": 20.2,
-    "away": 17.7
+    "home": 59.1,
+    "draw": 21,
+    "away": 19.9
    },
    "pick": "home",
    "pickLabel": "主胜",
-   "conf": 62,
+   "conf": 59.1,
    "type": "three",
-   "result": "",
-   "hit": false,
+   "result": "win",
+   "hit": true,
    "matched": false,
-   "at": "2026-12-05 02:46"
+   "at": "2026-12-07 01:33"
   },
   {
    "code": "周日004",
@@ -1261,25 +1234,52 @@ const JC_HISTORY = {
    "away": "冈山绿雉",
    "time": "2026-12-06 15:00",
    "score": "1:1",
-   "hc": null,
-   "asianIndex": null,
+   "hc": "-1",
+   "asianIndex": {
+    "line": "半球/一球",
+    "from": "live",
+    "handicap": -0.75,
+    "upSide": "home",
+    "upWater": 0.8,
+    "downWater": 1,
+    "openHandicap": -0.5,
+    "openUpWater": 0.8,
+    "openDownWater": 1,
+    "totalWater": 1.8,
+    "theoryUpPercent": "55.56",
+    "theoryDownPercent": "44.44",
+    "canWater": true,
+    "handicapChange": {
+     "type": "盘口水位无明显变化",
+     "initHandicap": -0.5,
+     "nowHandicap": -0.75,
+     "initUpWater": 0.8,
+     "nowUpWater": 0.8,
+     "initLine": "半球",
+     "nowLine": "半球/一球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
    "odds": {
-    "home": 1.83,
-    "draw": 3.7,
-    "away": 4
+    "home": 1.67,
+    "draw": 3.75,
+    "away": 5
    },
    "prob": {
-    "home": 51.2,
-    "draw": 25.4,
-    "away": 23.5
+    "home": 56.2,
+    "draw": 25,
+    "away": 18.8
    },
    "pick": "home",
    "pickLabel": "主胜",
-   "conf": 51.2,
+   "conf": 56.2,
    "type": "three",
    "result": "lose",
    "hit": false,
-   "matched": true,
+   "matched": false,
    "at": "2026-12-06 02:39"
   },
   {
@@ -1389,7 +1389,7 @@ const JC_HISTORY = {
    "type": "unbeaten",
    "result": "lose",
    "hit": false,
-   "matched": true,
+   "matched": false,
    "at": "2026-12-05 02:46"
   },
   {
@@ -1444,7 +1444,7 @@ const JC_HISTORY = {
    "type": "unbeaten",
    "result": "win",
    "hit": true,
-   "matched": true,
+   "matched": false,
    "at": "2026-12-05 02:46"
   },
   {
@@ -3418,61 +3418,6 @@ const JC_HISTORY = {
    "hit": true,
    "matched": false,
    "at": "2026-12-04 09:11"
-  },
-  {
-   "code": "周四001",
-   "league": "亚冠联2",
-   "home": "阿德莱德",
-   "away": "巴吞联",
-   "time": "2026-12-03 18:00",
-   "score": "1:2",
-   "hc": "-1",
-   "asianIndex": {
-    "line": "半球",
-    "from": "live",
-    "handicap": -0.5,
-    "upSide": "home",
-    "upWater": 0.83,
-    "downWater": 0.98,
-    "openHandicap": -0.75,
-    "openUpWater": 0.95,
-    "openDownWater": 0.85,
-    "totalWater": 1.81,
-    "theoryUpPercent": "54.14",
-    "theoryDownPercent": "45.86",
-    "canWater": false,
-    "handicapChange": {
-     "type": "升盘降水",
-     "initHandicap": -0.75,
-     "nowHandicap": -0.5,
-     "initUpWater": 0.95,
-     "nowUpWater": 0.83,
-     "initLine": "半球/一球",
-     "nowLine": "半球"
-    },
-    "handicapChangeWhy": "",
-    "fundUp": null,
-    "fundUpSource": null,
-    "analysis": null
-   },
-   "odds": {
-    "home": 1.8,
-    "draw": 3.5,
-    "away": 3.6
-   },
-   "prob": {
-    "home": 49.6,
-    "draw": 25.5,
-    "away": 24.8
-   },
-   "pick": "home",
-   "pickLabel": "主胜",
-   "conf": 49.6,
-   "type": "unbeaten",
-   "result": "lose",
-   "hit": false,
-   "matched": false,
-   "at": "2026-12-04 03:28"
   }
  ]
 };
