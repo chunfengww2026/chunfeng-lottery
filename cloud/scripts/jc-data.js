@@ -1,19 +1,19 @@
-/* 自动生成，请勿手动编辑 · 2026-12-07 01:33 */
+/* 自动生成，请勿手动编辑 · 2026-12-07 02:34 */
 const JC_DATA = {
- "updated": "2026-12-07 01:33",
+ "updated": "2026-12-07 02:34",
  "stat": {
-  "total": 14,
+  "total": 15,
   "upcoming": 0,
   "live": 0,
-  "finished": 14,
-  "withScore": 14,
-  "droppedNotOnSale": 8,
+  "finished": 15,
+  "withScore": 15,
+  "droppedNotOnSale": 7,
   "droppedOldFinished": 0
  },
  "filter": {
   "officialGate": true,
   "officialCodes": 5,
-  "droppedNotOnSale": 8,
+  "droppedNotOnSale": 7,
   "droppedOldFinished": 0,
   "finishedKeepHours": 24,
   "matchLenHours": 2
@@ -1544,13 +1544,122 @@ const JC_DATA = {
     "home": 0,
     "away": 1
    }
+  },
+  {
+   "gid": "1438220",
+   "fid": "1438220",
+   "sid": "19987",
+   "code": "周日015",
+   "league": "葡超",
+   "round": "第13轮",
+   "time": "2026-12-06 23:30",
+   "handicap": null,
+   "home": {
+    "name": "阿马多拉",
+    "rank": 13
+   },
+   "away": {
+    "name": "吉维森特",
+    "rank": 5
+   },
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "statusText": "1 - 0 ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 0.78,
+      "line": "受平手/半球",
+      "away": 1.1
+     },
+     "live": {
+      "home": 0.8,
+      "line": "受平手/半球",
+      "away": 1.05
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 2.87,
+      "draw": 3.25,
+      "away": 2.33
+     },
+     "live": {
+      "home": 3.1,
+      "draw": 3.25,
+      "away": 2.25
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.8,
+      "over": 2,
+      "under": 1.05
+     },
+     "live": {
+      "line": 1.05,
+      "over": 2.5,
+      "under": 0.75
+     }
+    }
+   },
+   "reco": {
+    "pick": "away",
+    "label": "客胜",
+    "confidence": 41.4,
+    "prob": {
+     "home": 30,
+     "draw": 28.6,
+     "away": 41.4
+    },
+    "clear": false,
+    "margin": 7.5,
+    "rqLine": "受平手/半球",
+    "type": "unbeaten"
+   },
+   "asianIndex": {
+    "line": "受平手/半球",
+    "from": "live",
+    "handicap": 0.25,
+    "upSide": "away",
+    "upWater": 1.05,
+    "downWater": 0.8,
+    "openHandicap": 0.25,
+    "openUpWater": 1.1,
+    "openDownWater": 0.78,
+    "totalWater": 1.85,
+    "theoryUpPercent": "43.24",
+    "theoryDownPercent": "56.76",
+    "canWater": true,
+    "handicapChange": {
+     "type": "盘口水位无明显变化",
+     "initHandicap": 0.25,
+     "nowHandicap": 0.25,
+     "initUpWater": 1.1,
+     "nowUpWater": 1.05,
+     "initLine": "受平手/半球",
+     "nowLine": "受平手/半球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "finished",
+   "minute": 0,
+   "liveScore": {
+    "home": 1,
+    "away": 0
+   }
   }
  ],
  "sp": {
   "source": "official-mirror",
   "from": "公开竞彩奖金页同步的SP原值",
   "sourceUrl": "https://trade.500.com/jczq/?playid=269&g=2",
-  "updated": "2026-12-07 01:33",
+  "updated": "2026-12-07 02:34",
   "officialUpdate": "",
   "inSale": 5,
   "list": [

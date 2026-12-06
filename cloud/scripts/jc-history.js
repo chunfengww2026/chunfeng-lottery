@@ -2,7 +2,7 @@
    为什么需要：体彩「在售」列表只含还能买的比赛，一开完就消失，
    所以必须自己把打完的比赛存下来，已完场才不会永远是 0。 */
 const JC_HISTORY = {
- "updated": "2026-12-07 01:33",
+ "updated": "2026-12-07 02:35",
  "note": "竞彩已完场累积记录 —— 由 build-jc.mjs 自动维护，勿手改",
  "list": [
   {
@@ -581,7 +581,7 @@ const JC_HISTORY = {
    "home": "埃沃斯堡",
    "away": "斯图加特",
    "time": "2026-12-07 00:30",
-   "score": "",
+   "score": "5:2",
    "hc": null,
    "asianIndex": {
     "line": "受半球",
@@ -625,9 +625,9 @@ const JC_HISTORY = {
    "pickLabel": "客胜",
    "conf": 51.1,
    "type": "three",
-   "result": "",
+   "result": "lose",
    "hit": false,
-   "matched": false,
+   "matched": true,
    "at": "2026-12-05 02:46"
   },
   {
@@ -639,42 +639,50 @@ const JC_HISTORY = {
    "score": "1:0",
    "hc": null,
    "asianIndex": {
-    "line": "平手",
+    "line": "受平手/半球",
     "from": "live",
-    "handicap": 0,
-    "upSide": "home",
-    "upWater": 1.03,
-    "downWater": 0.83,
+    "handicap": 0.25,
+    "upSide": "away",
+    "upWater": 1.05,
+    "downWater": 0.8,
     "openHandicap": 0.25,
     "openUpWater": 1.1,
     "openDownWater": 0.78,
-    "totalWater": 1.8599999999999999,
-    "theoryUpPercent": "44.62",
-    "theoryDownPercent": "55.38",
+    "totalWater": 1.85,
+    "theoryUpPercent": "43.24",
+    "theoryDownPercent": "56.76",
     "canWater": true,
-    "handicapChange": null,
-    "handicapChangeWhy": "初盘与即时的上盘方不是同一支球队（盘口跨了平手），升降不适用",
+    "handicapChange": {
+     "type": "盘口水位无明显变化",
+     "initHandicap": 0.25,
+     "nowHandicap": 0.25,
+     "initUpWater": 1.1,
+     "nowUpWater": 1.05,
+     "initLine": "受平手/半球",
+     "nowLine": "受平手/半球"
+    },
+    "handicapChangeWhy": "",
     "fundUp": null,
     "fundUpSource": null,
     "analysis": null
    },
    "odds": {
-    "home": 2.8,
+    "home": 3.1,
     "draw": 3.25,
-    "away": 2.5
+    "away": 2.25
    },
    "prob": {
-    "home": 32.6,
-    "draw": 28.5,
-    "away": 38.9
+    "home": 30,
+    "draw": 28.6,
+    "away": 41.4
    },
    "pick": "away",
    "pickLabel": "客胜",
-   "conf": 38.9,
-   "type": "three",
+   "conf": 41.4,
+   "type": "unbeaten",
    "result": "lose",
    "hit": false,
-   "matched": true,
+   "matched": false,
    "at": "2026-12-05 02:46"
   },
   {
@@ -1114,7 +1122,7 @@ const JC_HISTORY = {
    "type": "three",
    "result": "lose",
    "hit": false,
-   "matched": true,
+   "matched": false,
    "at": "2026-12-06 02:39"
   },
   {
