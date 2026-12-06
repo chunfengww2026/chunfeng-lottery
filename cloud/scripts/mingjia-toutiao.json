@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:38:38.448Z",
+ "updated": "2026-12-06T21:33:32.900Z",
  "entries": [
   {
    "id": "1883838819741699",
@@ -33,6 +33,23 @@
    "expiresAt": "2026-12-08T14:19:12.000Z"
   },
   {
+   "id": "7716185889820246543",
+   "gid": "ssq",
+   "cat": "双色球",
+   "author": "h2805",
+   "title": "2026141 期｜福彩双色球・红球定位＋蓝球定胆＋胆拖方案 综合分析",
+   "issue": "2026141",
+   "url": "https://toutiao.com/group/7716185889820246543/",
+   "excerpt": "⚠️声明：以下内容及数据分析预测，纯属个人观点，只提供分享、参考。相关分析仅代表个人见解，作为相互交流学习之用。参考有用，请动动手指点个赞，转发，谢谢！⚠️理性购彩提醒：以上全部为历史数据复盘，每一期开奖独立随机，冷热、遗漏、路数、尾数均不",
+   "images": [
+    "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/fc7ed629a6844fa48bb15b6ee33f9f66~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805241600&x-signature=WEHflW3b13bGx1v%2BWI7kE6rIqHc%3D",
+    "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/fc7ed629a6844fa48bb15b6ee33f9f66~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805241600&x-signature=JE%2B62hwctVLwZ8sgMLhxnlfy5m0%3D"
+   ],
+   "publishedAt": "2026-12-06T13:42:21.000Z",
+   "firstSeen": "2026-12-06T21:33:32.895Z",
+   "expiresAt": "2026-12-08T13:42:21.000Z"
+  },
+  {
    "id": "7716173047345971755",
    "gid": "dlt",
    "cat": "大乐透",
@@ -43,7 +60,7 @@
    "excerpt": "预测期号：大乐透 26140期（12月7日周一 21:25开奖）上期回顾：26139期前区 03、13、17、29、32，后区 04、05上期结构：和值94，奇偶比4:1，三区比1:2:2，17连续三期开出，后区04、05为全小连号。一等奖",
    "images": [
     "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/76521794970d42c1800d7e08862bbbb2~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805241600&x-signature=uTSJGJpPcNgHiz2n5HAp5PSZPWg%3D",
-    "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/76521794970d42c1800d7e08862bbbb2~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805241600&x-signature=CX3xtk61ElwjozLAzxS3tIWG988%3D"
+    "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/76521794970d42c1800d7e08862bbbb2~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805241600&x-signature=0uE9B2nmsyczqsx7lE1tkUmjk80%3D"
    ],
    "publishedAt": "2026-12-06T12:55:53.000Z",
    "firstSeen": "2026-12-06T17:53:02.093Z",
@@ -597,8 +614,6 @@
   }
  ],
  "seen": {
-  "dlt|7704507362568159753": "2026-11-06T19:41:54.901Z",
-  "dlt|7704507667728925212": "2026-11-06T21:16:41.072Z",
   "dlt|7705172976110404136": "2026-11-06T21:49:11.969Z",
   "ssq|7704859733445984806": "2026-11-06T23:42:29.168Z",
   "fc3d|7705065919587811883": "2026-11-06T23:42:29.168Z",
@@ -1391,21 +1406,22 @@
   "dlt|7716173047345971755": "2026-12-06T17:53:02.093Z",
   "pl3|7716154060080005667": "2026-12-06T17:53:02.093Z",
   "pl3|7716161251348316687": "2026-12-06T17:53:02.093Z",
-  "ssq|7716195329032471050": "2026-12-06T18:38:38.443Z"
+  "ssq|7716195329032471050": "2026-12-06T18:38:38.443Z",
+  "ssq|7716185889820246543": "2026-12-06T21:33:32.895Z"
  },
  "sources": [
   {
    "gid": "ssq",
-   "issue": "2026140",
+   "issue": "2026141",
    "status": 200,
    "count": 0,
    "available": true
   },
   {
    "gid": "ssq",
-   "issue": "2026140",
+   "issue": "2026141",
    "status": 200,
-   "count": 2,
+   "count": 1,
    "available": true
   },
   {
@@ -1424,44 +1440,44 @@
   },
   {
    "gid": "kl8",
-   "issue": "2026326",
+   "issue": "2026327",
    "status": 200,
    "count": 0,
    "available": true
   },
   {
    "gid": "kl8",
-   "issue": "2026326",
+   "issue": "2026327",
    "status": 200,
    "count": 0,
    "available": true
   },
   {
    "gid": "fc3d",
-   "issue": "2026326",
+   "issue": "2026327",
    "status": 200,
-   "count": 2,
+   "count": 0,
    "available": true
   },
   {
    "gid": "fc3d",
-   "issue": "2026326",
+   "issue": "2026327",
    "status": 200,
    "count": 0,
    "available": true
   },
   {
    "gid": "pl3",
-   "issue": "26326",
+   "issue": "26327",
    "status": 200,
    "count": 0,
    "available": true
   },
   {
    "gid": "pl3",
-   "issue": "26326",
+   "issue": "26327",
    "status": 200,
-   "count": 2,
+   "count": 0,
    "available": true
   }
  ]
