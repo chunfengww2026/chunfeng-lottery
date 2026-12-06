@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-06T21:37:50.199Z",
+ "updated": "2026-12-06T22:18:10.501Z",
  "entries": [
+  {
+   "id": "7716261000361673270",
+   "gid": "ssq",
+   "cat": "双色球",
+   "author": "青山依旧",
+   "title": "双色球2026141期走势分析及号码推荐",
+   "issue": "2026141",
+   "url": "https://toutiao.com/group/7716261000361673270/",
+   "excerpt": "以下基于近10期（2026131—2026140）双色球开奖数据做走势观察，仅供娱乐与数据参考。彩票开奖具有随机性，以下内容不构成投注建议，请理性购彩。",
+   "images": [
+    "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/0a4021125f8c45d283f2c27882d35e56~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805241600&x-signature=Nc%2BIq5D8yb7mvW5htYhRZFbAAac%3D",
+    "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/012cd21e061d46318d2f7d4673824cb0~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805241600&x-signature=lHvl%2BcchmwUoPhQgQZooDYtUCQU%3D",
+    "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/e9884dc10e8240fbbfd189998c31e146~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805241600&x-signature=BiVcppUwB15ZnA%2FQI%2F9i5ZkqFDc%3D",
+    "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/0a4021125f8c45d283f2c27882d35e56~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805241600&x-signature=Hhq%2BuySzj4ielZYpenUZOJS7FT8%3D"
+   ],
+   "publishedAt": "2026-12-06T22:00:00.000Z",
+   "firstSeen": "2026-12-06T22:18:10.498Z",
+   "expiresAt": "2026-12-08T22:00:00.000Z"
+  },
   {
    "id": "1883838819741699",
    "gid": "ssq",
@@ -42,7 +61,7 @@
    "url": "https://toutiao.com/group/7716185889820246543/",
    "excerpt": "⚠️声明：以下内容及数据分析预测，纯属个人观点，只提供分享、参考。相关分析仅代表个人见解，作为相互交流学习之用。参考有用，请动动手指点个赞，转发，谢谢！⚠️理性购彩提醒：以上全部为历史数据复盘，每一期开奖独立随机，冷热、遗漏、路数、尾数均不",
    "images": [
-    "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/fc7ed629a6844fa48bb15b6ee33f9f66~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805241600&x-signature=dG8OHk5%2BaL94dngy%2FR8VPtwUD5k%3D",
+    "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/fc7ed629a6844fa48bb15b6ee33f9f66~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805241600&x-signature=WEHflW3b13bGx1v%2BWI7kE6rIqHc%3D",
     "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/fc7ed629a6844fa48bb15b6ee33f9f66~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805241600&x-signature=JE%2B62hwctVLwZ8sgMLhxnlfy5m0%3D"
    ],
    "publishedAt": "2026-12-06T13:42:21.000Z",
@@ -614,7 +633,6 @@
   }
  ],
  "seen": {
-  "dlt|7705172976110404136": "2026-11-06T21:49:11.969Z",
   "ssq|7704859733445984806": "2026-11-06T23:42:29.168Z",
   "fc3d|7705065919587811883": "2026-11-06T23:42:29.168Z",
   "pl3|7705080822503653951": "2026-11-06T23:42:29.168Z",
@@ -1407,7 +1425,8 @@
   "pl3|7716154060080005667": "2026-12-06T17:53:02.093Z",
   "pl3|7716161251348316687": "2026-12-06T17:53:02.093Z",
   "ssq|7716195329032471050": "2026-12-06T18:38:38.443Z",
-  "ssq|7716185889820246543": "2026-12-06T21:37:50.194Z"
+  "ssq|7716185889820246543": "2026-12-06T21:37:50.194Z",
+  "ssq|7716261000361673270": "2026-12-06T22:18:10.498Z"
  },
  "sources": [
   {
@@ -1421,7 +1440,7 @@
    "gid": "ssq",
    "issue": "2026141",
    "status": 200,
-   "count": 1,
+   "count": 2,
    "available": true
   },
   {
