@@ -1,27 +1,40 @@
 {
- "updated": "2026-12-07 12:57",
+ "updated": "2026-12-08 00:30",
  "red": 0,
  "black": 0,
  "rate": "—",
  "unfinished": 1,
  "history": [
   {
-   "dateStr": "2026-12-07 12:57",
-   "finishTime": 1796619420000,
+   "dateStr": "2026-12-08 00:30",
+   "finishTime": 1796661000000,
    "verdict": "",
    "matches": [
     {
-     "matchNo": "周一004",
-     "teams": "塞维利亚 vs 马拉加",
+     "matchNo": "周二001",
+     "teams": "比利亚雷 vs 萨巴赫",
      "pick": "主胜",
      "score": "—",
      "result": "pending",
-     "confidence": 60.4,
+     "confidence": 79.2,
      "status": "pending",
-     "finishTime": 1796619420000,
-     "league": "西甲",
-     "odds": 1.42,
-     "time": "2026-12-08 04:00"
+     "finishTime": 1796661000000,
+     "league": "欧冠",
+     "odds": 1.17,
+     "time": "2026-12-09 01:45"
+    },
+    {
+     "matchNo": "周二005",
+     "teams": "拜仁 vs 斯拉维亚",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 78.3,
+     "status": "pending",
+     "finishTime": 1796661000000,
+     "league": "欧冠",
+     "odds": 1.14,
+     "time": "2026-12-09 04:00"
     }
    ]
   }

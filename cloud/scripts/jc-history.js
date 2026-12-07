@@ -2,7 +2,7 @@
    为什么需要：体彩「在售」列表只含还能买的比赛，一开完就消失，
    所以必须自己把打完的比赛存下来，已完场才不会永远是 0。 */
 const JC_HISTORY = {
- "updated": "2026-12-07 12:33",
+ "updated": "2026-12-08 00:06",
  "note": "竞彩已完场累积记录 —— 由 build-jc.mjs 自动维护，勿手改",
  "list": [
   {
@@ -3233,61 +3233,6 @@ const JC_HISTORY = {
    "hit": false,
    "matched": false,
    "at": "2026-12-05 05:36"
-  },
-  {
-   "code": "周五001",
-   "league": "日职",
-   "home": "东京FC",
-   "away": "川崎前锋",
-   "time": "2026-12-04 17:30",
-   "score": "1:0",
-   "hc": "-1",
-   "asianIndex": {
-    "line": "半球/一球",
-    "from": "live",
-    "handicap": -0.75,
-    "upSide": "home",
-    "upWater": 0.82,
-    "downWater": 0.97,
-    "openHandicap": -1,
-    "openUpWater": 1,
-    "openDownWater": 0.8,
-    "totalWater": 1.79,
-    "theoryUpPercent": "54.19",
-    "theoryDownPercent": "45.81",
-    "canWater": true,
-    "handicapChange": {
-     "type": "升盘降水",
-     "initHandicap": -1,
-     "nowHandicap": -0.75,
-     "initUpWater": 1,
-     "nowUpWater": 0.82,
-     "initLine": "一球",
-     "nowLine": "半球/一球"
-    },
-    "handicapChangeWhy": "",
-    "fundUp": null,
-    "fundUpSource": null,
-    "analysis": null
-   },
-   "odds": {
-    "home": 1.66,
-    "draw": 4,
-    "away": 4.5
-   },
-   "prob": {
-    "home": 56.1,
-    "draw": 23.3,
-    "away": 20.7
-   },
-   "pick": "home",
-   "pickLabel": "主胜",
-   "conf": 56.1,
-   "type": "three",
-   "result": "win",
-   "hit": true,
-   "matched": false,
-   "at": "2026-12-04 03:28"
   }
  ]
 };
