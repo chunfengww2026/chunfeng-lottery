@@ -1366,7 +1366,7 @@ const FOOTBALL_DATA = {
      "name": "厄瓜甲",
      "color": "9e9400"
     },
-    "time": "2026-12-07 03:00:00",
+    "time": "2026-12-07 08:00:00",
     "minute": 0,
     "home": {
      "name": "库恩卡",

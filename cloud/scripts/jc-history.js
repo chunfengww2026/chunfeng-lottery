@@ -328,6 +328,61 @@ const JC_HISTORY = {
    "at": "2026-12-07 08:08"
   },
   {
+   "code": "周日021",
+   "league": "法甲",
+   "home": "马赛",
+   "away": "尼斯",
+   "time": "2026-12-07 03:45",
+   "score": "1:0",
+   "hc": "-1",
+   "asianIndex": {
+    "line": "平手/半球",
+    "from": "live",
+    "handicap": -0.25,
+    "upSide": "home",
+    "upWater": 0.85,
+    "downWater": 1,
+    "openHandicap": -0.5,
+    "openUpWater": 0.92,
+    "openDownWater": 0.92,
+    "totalWater": 1.85,
+    "theoryUpPercent": "54.05",
+    "theoryDownPercent": "45.95",
+    "canWater": true,
+    "handicapChange": {
+     "type": "升盘降水",
+     "initHandicap": -0.5,
+     "nowHandicap": -0.25,
+     "initUpWater": 0.92,
+     "nowUpWater": 0.85,
+     "initLine": "半球",
+     "nowLine": "平手/半球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "odds": {
+    "home": 2.1,
+    "draw": 3.5,
+    "away": 3.3
+   },
+   "prob": {
+    "home": 44.7,
+    "draw": 26.8,
+    "away": 28.5
+   },
+   "pick": "home",
+   "pickLabel": "主胜",
+   "conf": 44.7,
+   "type": "unbeaten",
+   "result": "win",
+   "hit": true,
+   "matched": false,
+   "at": "2026-12-07 07:36"
+  },
+  {
    "code": "周日020",
    "league": "意甲",
    "home": "AC米兰",
