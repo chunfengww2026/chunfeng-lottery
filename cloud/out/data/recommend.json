@@ -1,8 +1,29 @@
 {
- "updated": "2026-12-07 08:00",
+ "updated": "2026-12-07 12:57",
  "red": 0,
  "black": 0,
  "rate": "—",
- "unfinished": 0,
- "history": []
+ "unfinished": 1,
+ "history": [
+  {
+   "dateStr": "2026-12-07 12:57",
+   "finishTime": 1796619420000,
+   "verdict": "",
+   "matches": [
+    {
+     "matchNo": "周一004",
+     "teams": "塞维利亚 vs 马拉加",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 60.4,
+     "status": "pending",
+     "finishTime": 1796619420000,
+     "league": "西甲",
+     "odds": 1.42,
+     "time": "2026-12-08 04:00"
+    }
+   ]
+  }
+ ]
 }

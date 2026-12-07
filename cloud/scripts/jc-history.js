@@ -2,7 +2,7 @@
    为什么需要：体彩「在售」列表只含还能买的比赛，一开完就消失，
    所以必须自己把打完的比赛存下来，已完场才不会永远是 0。 */
 const JC_HISTORY = {
- "updated": "2026-12-07 08:09",
+ "updated": "2026-12-07 12:33",
  "note": "竞彩已完场累积记录 —— 由 build-jc.mjs 自动维护，勿手改",
  "list": [
   {
@@ -324,7 +324,62 @@ const JC_HISTORY = {
    "type": "three",
    "result": "lose",
    "hit": false,
-   "matched": true,
+   "matched": false,
+   "at": "2026-12-07 08:08"
+  },
+  {
+   "code": "周日020",
+   "league": "意甲",
+   "home": "AC米兰",
+   "away": "帕尔马",
+   "time": "2026-12-07 03:45",
+   "score": "1:0",
+   "hc": "-2",
+   "asianIndex": {
+    "line": "球半/两球",
+    "from": "live",
+    "handicap": -1.75,
+    "upSide": "home",
+    "upWater": 1,
+    "downWater": 0.85,
+    "openHandicap": -1.5,
+    "openUpWater": 0.87,
+    "openDownWater": 0.97,
+    "totalWater": 1.85,
+    "theoryUpPercent": "45.95",
+    "theoryDownPercent": "54.05",
+    "canWater": true,
+    "handicapChange": {
+     "type": "降盘升水",
+     "initHandicap": -1.5,
+     "nowHandicap": -1.75,
+     "initUpWater": 0.87,
+     "nowUpWater": 1,
+     "initLine": "球半",
+     "nowLine": "球半/两球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "odds": {
+    "home": 1.27,
+    "draw": 5.75,
+    "away": 10
+   },
+   "prob": {
+    "home": 74.2,
+    "draw": 16.4,
+    "away": 9.4
+   },
+   "pick": "home",
+   "pickLabel": "主胜",
+   "conf": 74.2,
+   "type": "three",
+   "result": "win",
+   "hit": true,
+   "matched": false,
    "at": "2026-12-07 08:08"
   },
   {
@@ -381,116 +436,6 @@ const JC_HISTORY = {
    "hit": true,
    "matched": false,
    "at": "2026-12-07 07:36"
-  },
-  {
-   "code": "周日020",
-   "league": "意甲",
-   "home": "AC米兰",
-   "away": "帕尔马",
-   "time": "2026-12-07 03:45",
-   "score": "1:0",
-   "hc": "-2",
-   "asianIndex": {
-    "line": "球半/两球",
-    "from": "live",
-    "handicap": -1.75,
-    "upSide": "home",
-    "upWater": 1,
-    "downWater": 0.85,
-    "openHandicap": -1.5,
-    "openUpWater": 0.87,
-    "openDownWater": 0.97,
-    "totalWater": 1.85,
-    "theoryUpPercent": "45.95",
-    "theoryDownPercent": "54.05",
-    "canWater": true,
-    "handicapChange": {
-     "type": "降盘升水",
-     "initHandicap": -1.5,
-     "nowHandicap": -1.75,
-     "initUpWater": 0.87,
-     "nowUpWater": 1,
-     "initLine": "球半",
-     "nowLine": "球半/两球"
-    },
-    "handicapChangeWhy": "",
-    "fundUp": null,
-    "fundUpSource": null,
-    "analysis": null
-   },
-   "odds": {
-    "home": 1.27,
-    "draw": 5.75,
-    "away": 10
-   },
-   "prob": {
-    "home": 74.2,
-    "draw": 16.4,
-    "away": 9.4
-   },
-   "pick": "home",
-   "pickLabel": "主胜",
-   "conf": 74.2,
-   "type": "three",
-   "result": "win",
-   "hit": true,
-   "matched": true,
-   "at": "2026-12-07 08:08"
-  },
-  {
-   "code": "周日021",
-   "league": "法甲",
-   "home": "马赛",
-   "away": "尼斯",
-   "time": "2026-12-07 03:45",
-   "score": "1:0",
-   "hc": "-1",
-   "asianIndex": {
-    "line": "平手/半球",
-    "from": "live",
-    "handicap": -0.25,
-    "upSide": "home",
-    "upWater": 0.85,
-    "downWater": 1,
-    "openHandicap": -0.5,
-    "openUpWater": 0.92,
-    "openDownWater": 0.92,
-    "totalWater": 1.85,
-    "theoryUpPercent": "54.05",
-    "theoryDownPercent": "45.95",
-    "canWater": true,
-    "handicapChange": {
-     "type": "升盘降水",
-     "initHandicap": -0.5,
-     "nowHandicap": -0.25,
-     "initUpWater": 0.92,
-     "nowUpWater": 0.85,
-     "initLine": "半球",
-     "nowLine": "平手/半球"
-    },
-    "handicapChangeWhy": "",
-    "fundUp": null,
-    "fundUpSource": null,
-    "analysis": null
-   },
-   "odds": {
-    "home": 2.1,
-    "draw": 3.5,
-    "away": 3.3
-   },
-   "prob": {
-    "home": 44.7,
-    "draw": 26.8,
-    "away": 28.5
-   },
-   "pick": "home",
-   "pickLabel": "主胜",
-   "conf": 44.7,
-   "type": "unbeaten",
-   "result": "win",
-   "hit": true,
-   "matched": false,
-   "at": "2026-12-07 08:08"
   },
   {
    "code": "周日019",
