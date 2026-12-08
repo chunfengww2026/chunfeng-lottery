@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-08 13:21",
+ "updated": "2026-12-09 00:35",
  "red": 0,
  "black": 0,
  "rate": "—",
  "unfinished": 1,
  "history": [
   {
-   "dateStr": "2026-12-08 13:21",
-   "finishTime": 1796707260000,
+   "dateStr": "2026-12-09 00:35",
+   "finishTime": 1796747700000,
    "verdict": "",
    "matches": [
     {
@@ -16,9 +16,9 @@
      "pick": "主胜",
      "score": "—",
      "result": "pending",
-     "confidence": 78.9,
+     "confidence": 79.2,
      "status": "pending",
-     "finishTime": 1796707260000,
+     "finishTime": 1796747700000,
      "league": "欧冠",
      "odds": 1.18,
      "time": "2026-12-09 01:45"
@@ -29,25 +29,12 @@
      "pick": "主胜",
      "score": "—",
      "result": "pending",
-     "confidence": 77.9,
+     "confidence": 77.3,
      "status": "pending",
-     "finishTime": 1796707260000,
+     "finishTime": 1796747700000,
      "league": "欧冠",
-     "odds": 1.14,
+     "odds": 1.18,
      "time": "2026-12-09 04:00"
-    },
-    {
-     "matchNo": "周三008",
-     "teams": "利物浦 vs 波尔图",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 60.8,
-     "status": "pending",
-     "finishTime": 1796707260000,
-     "league": "欧冠",
-     "odds": 1.5,
-     "time": "2026-12-10 04:00"
     }
    ]
   }
