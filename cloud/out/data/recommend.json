@@ -1,8 +1,55 @@
 {
- "updated": "2026-12-08 12:06",
+ "updated": "2026-12-08 13:21",
  "red": 0,
  "black": 0,
  "rate": "—",
- "unfinished": 0,
- "history": []
+ "unfinished": 1,
+ "history": [
+  {
+   "dateStr": "2026-12-08 13:21",
+   "finishTime": 1796707260000,
+   "verdict": "",
+   "matches": [
+    {
+     "matchNo": "周二001",
+     "teams": "比利亚雷 vs 萨巴赫",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 78.9,
+     "status": "pending",
+     "finishTime": 1796707260000,
+     "league": "欧冠",
+     "odds": 1.18,
+     "time": "2026-12-09 01:45"
+    },
+    {
+     "matchNo": "周二005",
+     "teams": "拜仁 vs 斯拉维亚",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 77.9,
+     "status": "pending",
+     "finishTime": 1796707260000,
+     "league": "欧冠",
+     "odds": 1.14,
+     "time": "2026-12-09 04:00"
+    },
+    {
+     "matchNo": "周三008",
+     "teams": "利物浦 vs 波尔图",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 60.8,
+     "status": "pending",
+     "finishTime": 1796707260000,
+     "league": "欧冠",
+     "odds": 1.5,
+     "time": "2026-12-10 04:00"
+    }
+   ]
+  }
+ ]
 }
