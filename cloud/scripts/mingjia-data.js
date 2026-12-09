@@ -1,49 +1,7 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/9 11:53:48） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/9 22:12:22） */
 const MINGJIA_DATA = {
- "updated": "2026-12-9 11:53:48",
+ "updated": "2026-12-9 22:12:22",
  "list": [
-  {
-   "name": "迷公",
-   "cat": "快乐8",
-   "kw": "迷公 快乐8 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "排三字谜",
-   "cat": "快乐8",
-   "kw": "排三字谜 快乐8 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "名家精",
-   "cat": "快乐8",
-   "kw": "名家精 快乐8 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "金手指",
-   "cat": "快乐8",
-   "kw": "金手指 快乐8 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "万里挑一",
-   "cat": "快乐8",
-   "kw": "万里挑一 快乐8 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "桃子姐",
-   "cat": "快乐8",
-   "kw": "桃子姐 快乐8 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "迟丽颖",
-   "cat": "快乐8",
-   "kw": "迟丽颖 快乐8 字谜 参考图",
-   "imgs": []
-  },
   {
    "name": "太湖字谜",
    "cat": "双色球",
@@ -93,24 +51,6 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "金手指",
-   "cat": "双色球",
-   "kw": "金手指 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/金手指/1.jpg",
-     "size": 62866,
-     "src": "https://pic.16788.cn/SFVzNGw1WUtjRlhiSkhndnZMTnpHdDFJZkFLb1Frdzd4UitBN2l4aDdXRDNRVkNpZ3M4YnlpRHhCLzRaOTROOC9keDhZQ1A5RlNzaUNNU3lNUkFkTXV0YkViWUg5dDQw.jpg",
-     "page": "https://yc.16788.cn/tj_7d49b2663388.html",
-     "title": "天吉网金手指2025135期双色球图谜 - 双色球图谜 - 天吉网",
-     "issue": "2025135",
-     "verified": false,
-     "fetchedAt": "2026-12-08T21:48:11.646Z"
-    }
-   ],
-   "stale": true
-  },
-  {
    "name": "九头鸟",
    "cat": "双色球",
    "kw": "九头鸟 双色球 字谜 参考图",
@@ -145,6 +85,24 @@ const MINGJIA_DATA = {
    "cat": "双色球",
    "kw": "黄大仙 双色球 字谜 参考图",
    "imgs": []
+  },
+  {
+   "name": "金手指",
+   "cat": "双色球",
+   "kw": "金手指 双色球 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/双色球/金手指/1.jpg",
+     "size": 62866,
+     "src": "https://pic.16788.cn/SFVzNGw1WUtjRlhiSkhndnZMTnpHdDFJZkFLb1Frdzd4UitBN2l4aDdXRDNRVkNpZ3M4YnlpRHhCLzRaOTROOC9keDhZQ1A5RlNzaUNNU3lNUkFkTXV0YkViWUg5dDQw.jpg",
+     "page": "https://yc.16788.cn/tj_7d49b2663388.html",
+     "title": "天吉网金手指2025135期双色球图谜 - 双色球图谜 - 天吉网",
+     "issue": "2025135",
+     "verified": false,
+     "fetchedAt": "2026-12-08T21:48:11.646Z"
+    }
+   ],
+   "stale": true
   },
   {
    "name": "东北人杀",
@@ -439,14 +397,51 @@ const MINGJIA_DATA = {
    "cat": "快乐8",
    "kw": "太湖字谜 快乐8 字谜 参考图",
    "imgs": []
+  },
+  {
+   "name": "迷公",
+   "cat": "快乐8",
+   "kw": "迷公 快乐8 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "排三字谜",
+   "cat": "快乐8",
+   "kw": "排三字谜 快乐8 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "名家精",
+   "cat": "快乐8",
+   "kw": "名家精 快乐8 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "金手指",
+   "cat": "快乐8",
+   "kw": "金手指 快乐8 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "万里挑一",
+   "cat": "快乐8",
+   "kw": "万里挑一 快乐8 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "桃子姐",
+   "cat": "快乐8",
+   "kw": "桃子姐 快乐8 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "迟丽颖",
+   "cat": "快乐8",
+   "kw": "迟丽颖 快乐8 字谜 参考图",
+   "imgs": []
   }
  ],
  "history": [
-  {
-   "at": "2026-12-6 05:34:46",
-   "names": 71,
-   "imgs": 12
-  },
   {
    "at": "2026-12-6 05:39:49",
    "names": 71,
@@ -559,6 +554,11 @@ const MINGJIA_DATA = {
   },
   {
    "at": "2026-12-9 11:53:48",
+   "names": 71,
+   "imgs": 1
+  },
+  {
+   "at": "2026-12-9 22:12:22",
    "names": 71,
    "imgs": 1
   }

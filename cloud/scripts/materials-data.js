@@ -1,11 +1,11 @@
 /* materials-data.js —— 资料存档（build-jc-articles.mjs 自动写入，勿手改） */
 const MATERIALS_DATA = {
- "updated": "2026-12-9 11:34:13",
+ "updated": "2026-12-9 22:11:10",
  "list": [
   {
    "id": "m1",
    "text": "专家「则把收到」 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_997.html",
    "games": [],
    "author": ""
@@ -13,7 +13,7 @@ const MATERIALS_DATA = {
   {
    "id": "m2",
    "text": "专家「fcy437394986」 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_935.html",
    "games": [],
    "author": ""
@@ -21,7 +21,7 @@ const MATERIALS_DATA = {
   {
    "id": "m3",
    "text": "专家「Aktw8998」 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_652.html",
    "games": [],
    "author": ""
@@ -29,47 +29,47 @@ const MATERIALS_DATA = {
   {
    "id": "m4",
    "text": "专家「双色球专家 则把收到 2026141期 命中6码！」 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_997.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m5",
-   "text": "专家「超级大乐透专家 加勒比海盗 2026140期 命中5码！」 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "text": "专家「超级大乐透专家 加勒比海盗 2026141期 命中0码！」 · 免费推荐",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/dltex/tjsy_39_1781.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m6",
-   "text": "专家「福彩3D专家 平安快乐过一生 2026328期 命中3码！」 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
-   "url": "https://www.yiqicai.com/ex/fc3dex/tjsy_6_535.html",
+   "text": "专家「福彩3D专家 蜂毒 2026329期 命中3码！」 · 免费推荐",
+   "time": "2026-12-9 22:11:10",
+   "url": "https://www.yiqicai.com/ex/fc3dex/tjsy_6_896.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m7",
-   "text": "专家「快乐8专家 爱你没理由12 2026328期 命中8码！」 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "text": "专家「快乐8专家 爱你没理由12 2026329期 命中6码！」 · 免费推荐",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/klbex/tjsy_8_1000.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m8",
-   "text": "专家「排列3专家 必胜 2026328期 命中2码！」 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "text": "专家「排列3专家 必胜 2026329期 命中0码！」 · 免费推荐",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/pl3ex/tjsy_63_1962.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m9",
-   "text": "专家「排列5专家 妈妈爱你们 2026328期 命中3码！」 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "text": "专家「排列5专家 妈妈爱你们 2026329期 命中0码！」 · 免费推荐",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/pl5ex/tjsy_64_459.html",
    "games": [],
    "author": ""
@@ -77,15 +77,15 @@ const MATERIALS_DATA = {
   {
    "id": "m10",
    "text": "专家「七星彩专家 乌摆白 2026141期 命中3码！」 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/xqxcex/tjsy_7_1692.html",
    "games": [],
    "author": ""
   },
   {
    "id": "m11",
-   "text": "专家「七乐彩专家 我要成家立业 2026141期 命中6码！」 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "text": "专家「七乐彩专家 我要成家立业 2026142期 命中6码！」 · 免费推荐",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/qlcex/tjsy_13_79.html",
    "games": [],
    "author": ""
@@ -93,7 +93,7 @@ const MATERIALS_DATA = {
   {
    "id": "m12",
    "text": "专家「则把收到 红球25码 近10中6 连红4期 最高4连红」 · 近10中 6 期 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_997.html",
    "games": [],
    "author": ""
@@ -101,7 +101,7 @@ const MATERIALS_DATA = {
   {
    "id": "m13",
    "text": "专家「路灯 红球独胆 近10中7 连红3期 最高3连红」 · 近10中 7 期 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_1718.html",
    "games": [],
    "author": ""
@@ -109,7 +109,7 @@ const MATERIALS_DATA = {
   {
    "id": "m14",
    "text": "专家「fcy437394986 红球25码 近10中6 连红3期 最高3连红」 · 近10中 6 期 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_935.html",
    "games": [],
    "author": ""
@@ -117,7 +117,7 @@ const MATERIALS_DATA = {
   {
    "id": "m15",
    "text": "专家「聚缘 红球独胆 近10中6 连红4期 最高4连红」 · 近10中 6 期 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_633.html",
    "games": [],
    "author": ""
@@ -125,7 +125,7 @@ const MATERIALS_DATA = {
   {
    "id": "m16",
    "text": "专家「Aktw8998 红球25码 近10中5 连红3期 最高4连红」 · 近10中 5 期 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_652.html",
    "games": [],
    "author": ""
@@ -133,7 +133,7 @@ const MATERIALS_DATA = {
   {
    "id": "m17",
    "text": "专家「立哥大大 红球独胆 近10中6 连红3期 最高4连红」 · 近10中 6 期 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_367.html",
    "games": [],
    "author": ""
@@ -141,7 +141,7 @@ const MATERIALS_DATA = {
   {
    "id": "m18",
    "text": "专家「天上天下 红球25码 近10中5 连红2期 最高5连红」 · 近10中 5 期 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_135.html",
    "games": [],
    "author": ""
@@ -149,7 +149,7 @@ const MATERIALS_DATA = {
   {
    "id": "m19",
    "text": "专家「库粉 红球独胆 近10中6 连红2期 最高4连红」 · 近10中 6 期 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_131.html",
    "games": [],
    "author": ""
@@ -157,7 +157,7 @@ const MATERIALS_DATA = {
   {
    "id": "m20",
    "text": "专家「好运连连JUN 红球25码 近10中5 连红2期 最高5连红」 · 近10中 5 期 · 免费推荐",
-   "time": "2026-12-9 11:34:13",
+   "time": "2026-12-9 22:11:10",
    "url": "https://www.yiqicai.com/ex/ssqex/tjsy_5_1296.html",
    "games": [],
    "author": ""
