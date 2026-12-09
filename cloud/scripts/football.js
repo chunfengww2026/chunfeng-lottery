@@ -1,395 +1,58 @@
-/* 自动生成，请勿手动编辑 · 2026-12-09 09:51 */
+/* 自动生成，请勿手动编辑 · 2026-12-09 11:36 */
 const FOOTBALL_DATA = {
- "updated": "2026-12-09 09:51",
+ "updated": "2026-12-09 11:36",
  "stat": {
-  "upcoming": 3,
-  "live": 3,
-  "finished": 12,
-  "total": 18,
+  "upcoming": 1,
+  "live": 4,
+  "finished": 5,
+  "total": 10,
   "settled": true,
-  "hit": 6,
-  "miss": 6,
-  "rate": 50
+  "hit": 3,
+  "miss": 2,
+  "rate": 60
  },
  "lists": {
   "upcoming": [
    {
-    "gid": 623955,
+    "gid": 610524,
     "kind": "upcoming",
     "league": {
-     "name": "哥斯女甲",
-     "color": "004150"
+     "name": "波兰杯",
+     "color": "FC9022"
     },
-    "time": "2026-12-09 10:00:00",
+    "time": "2026-12-09 19:00:00",
     "minute": 0,
     "home": {
-     "name": "迪馬斯埃斯卡蘇(女)",
+     "name": "斯亚卡",
      "score": null,
      "red": null,
      "rank": 0
     },
     "away": {
-     "name": "阿拉倫斯(女)",
+     "name": "斯塔泽舒夫",
      "score": null,
      "red": null,
-     "rank": 0
+     "rank": 9
     },
     "odds": {
      "asian": {
-      "open": {
-       "home": 1,
-       "line": "0.8",
-       "away": 0.9
-      },
-      "live": {
-       "home": 0.5,
-       "line": "0.73",
-       "away": 0.97
-      }
+      "open": null,
+      "live": null
      },
      "overunder": {
-      "open": {
-       "line": "3.25",
-       "over": 0.87,
-       "under": 0.83
-      },
-      "live": {
-       "line": "1.25",
-       "over": 0.72,
-       "under": 0.98
-      }
+      "open": null,
+      "live": null
      },
      "europe": {
-      "open": {
-       "home": 4.1,
-       "draw": 1.51,
-       "away": 4.1
-      },
-      "live": {
-       "home": 4.4,
-       "draw": 2.03,
-       "away": 2.5
-      }
+      "open": null,
+      "live": null
      }
     },
-    "reco": {
-     "pick": "draw",
-     "label": "平局",
-     "confidence": 44,
-     "prob": {
-      "home": 20.3,
-      "draw": 44,
-      "away": 35.7
-     },
-     "clear": false,
-     "margin": 12
-    },
-    "result": null
-   },
-   {
-    "gid": 623956,
-    "kind": "upcoming",
-    "league": {
-     "name": "哥斯女甲",
-     "color": "004150"
-    },
-    "time": "2026-12-09 10:00:00",
-    "minute": 0,
-    "home": {
-     "name": "體育聖何西(女)",
-     "score": null,
-     "red": null,
-     "rank": 0
-    },
-    "away": {
-     "name": "萨普里沙女足",
-     "score": null,
-     "red": null,
-     "rank": 0
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": -0.25,
-       "line": "0.87",
-       "away": 0.83
-      },
-      "live": {
-       "home": 0,
-       "line": "0.64",
-       "away": 1.06
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "3.25",
-       "over": 0.78,
-       "under": 0.92
-      },
-      "live": {
-       "line": "1.25",
-       "over": 0.71,
-       "under": 0.99
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 2.12,
-       "draw": 2.49,
-       "away": 3.6
-      },
-      "live": {
-       "home": 2.56,
-       "draw": 3.05,
-       "away": 2.48
-      }
-     }
-    },
-    "reco": {
-     "pick": "away",
-     "label": "客胜",
-     "confidence": 35.9,
-     "prob": {
-      "home": 34.8,
-      "draw": 29.2,
-      "away": 35.9
-     },
-     "clear": false,
-     "margin": 12.2
-    },
-    "result": null
-   },
-   {
-    "gid": 623910,
-    "kind": "upcoming",
-    "league": {
-     "name": "日本女聯",
-     "color": "dc7e7e"
-    },
-    "time": "2026-12-09 11:00:00",
-    "minute": 0,
-    "home": {
-     "name": "伊纳卡女足",
-     "score": null,
-     "red": null,
-     "rank": null
-    },
-    "away": {
-     "name": "新泻天鹅女足",
-     "score": null,
-     "red": null,
-     "rank": null
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": -0.25,
-       "line": "0.72",
-       "away": 0.98
-      },
-      "live": {
-       "home": -0.25,
-       "line": "1.06",
-       "away": 0.64
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "2.5",
-       "over": 0.87,
-       "under": 0.83
-      },
-      "live": {
-       "line": "1",
-       "over": 0.84,
-       "under": 0.86
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 1.97,
-       "draw": 2.99,
-       "away": 3.25
-      },
-      "live": {
-       "home": 2.54,
-       "draw": 3.6,
-       "away": 2.08
-      }
-     }
-    },
-    "reco": {
-     "pick": "away",
-     "label": "客胜",
-     "confidence": 41.7,
-     "prob": {
-      "home": 34.2,
-      "draw": 24.1,
-      "away": 41.7
-     },
-     "clear": false,
-     "margin": 15.2
-    },
+    "reco": null,
     "result": null
    }
   ],
   "live": [
-   {
-    "gid": 623511,
-    "kind": "live",
-    "league": {
-     "name": "哥倫甲",
-     "color": "993333"
-    },
-    "time": "2026-12-09 09:15:00",
-    "minute": 36,
-    "home": {
-     "name": "米伦拿列奥",
-     "score": 1,
-     "red": 0,
-     "rank": 7
-    },
-    "away": {
-     "name": "卡利体育会",
-     "score": 1,
-     "red": 0,
-     "rank": 3
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": -0.5,
-       "line": "1.04",
-       "away": 0.84
-      },
-      "live": {
-       "home": 0,
-       "line": "0.46",
-       "away": 1.72
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "3.25",
-       "over": 0.78,
-       "under": 1.08
-      },
-      "live": {
-       "line": "2.5",
-       "over": 2.27,
-       "under": 0.3
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 2.04,
-       "draw": 4.75,
-       "away": 2.64
-      },
-      "live": {
-       "home": 5,
-       "draw": 9.1,
-       "away": 1.26
-      }
-     }
-    },
-    "reco": {
-     "pick": "away",
-     "label": "客胜",
-     "confidence": 71.9,
-     "prob": {
-      "home": 18.1,
-      "draw": 10,
-      "away": 71.9
-     },
-     "clear": true,
-     "margin": 10.4
-    },
-    "result": {
-     "actual": "draw",
-     "actualLabel": "平局",
-     "hit": false,
-     "score": "1 - 1"
-    }
-   },
-   {
-    "gid": 623512,
-    "kind": "live",
-    "league": {
-     "name": "哥倫甲",
-     "color": "993333"
-    },
-    "time": "2026-12-09 09:15:00",
-    "minute": 36,
-    "home": {
-     "name": "卡利阿美利加",
-     "score": 0,
-     "red": 0,
-     "rank": 2
-    },
-    "away": {
-     "name": "布卡拉曼格",
-     "score": 0,
-     "red": 0,
-     "rank": 4
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": -0.5,
-       "line": "0.81",
-       "away": 1.07
-      },
-      "live": {
-       "home": 0,
-       "line": "0.39",
-       "away": 1.96
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "1.75",
-       "over": 1.05,
-       "under": 0.81
-      },
-      "live": {
-       "line": "0.5",
-       "over": 2.08,
-       "under": 0.34
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 1.84,
-       "draw": 4.95,
-       "away": 2.98
-      },
-      "live": {
-       "home": 4.7,
-       "draw": 9.3,
-       "away": 1.28
-      }
-     }
-    },
-    "reco": {
-     "pick": "away",
-     "label": "客胜",
-     "confidence": 70.9,
-     "prob": {
-      "home": 19.3,
-      "draw": 9.8,
-      "away": 70.9
-     },
-     "clear": true,
-     "margin": 10.2
-    },
-    "result": {
-     "actual": "draw",
-     "actualLabel": "平局",
-     "hit": false,
-     "score": "0 - 0"
-    }
-   },
    {
     "gid": 623900,
     "kind": "live",
@@ -398,16 +61,54 @@ const FOOTBALL_DATA = {
      "color": "997744"
     },
     "time": "2026-12-09 09:30:00",
-    "minute": 20,
+    "minute": 0,
     "home": {
      "name": "卡洛斯曼努西",
-     "score": 0,
+     "score": 2,
      "red": 0,
      "rank": 0
     },
     "away": {
      "name": "科美西欧",
-     "score": 0,
+     "score": 2,
+     "red": 0,
+     "rank": 0
+    },
+    "odds": {
+     "asian": {
+      "open": null,
+      "live": null
+     },
+     "overunder": {
+      "open": null,
+      "live": null
+     },
+     "europe": {
+      "open": null,
+      "live": null
+     }
+    },
+    "reco": null,
+    "result": null
+   },
+   {
+    "gid": 623956,
+    "kind": "live",
+    "league": {
+     "name": "哥斯女甲",
+     "color": "004150"
+    },
+    "time": "2026-12-09 10:00:00",
+    "minute": 73,
+    "home": {
+     "name": "體育聖何西(女)",
+     "score": 1,
+     "red": 0,
+     "rank": 0
+    },
+    "away": {
+     "name": "萨普里沙女足",
+     "score": 2,
      "red": 0,
      "rank": 0
     },
@@ -415,51 +116,183 @@ const FOOTBALL_DATA = {
      "asian": {
       "open": {
        "home": -0.25,
-       "line": "1.01",
-       "away": 0.69
+       "line": "0.78",
+       "away": 0.98
+      },
+      "live": null
+     },
+     "overunder": {
+      "open": {
+       "line": "3.75",
+       "over": 0.74,
+       "under": 1.02
+      },
+      "live": null
+     },
+     "europe": {
+      "open": {
+       "home": 5.8,
+       "draw": 1.59,
+       "away": 2.86
+      },
+      "live": null
+     }
+    },
+    "reco": {
+     "pick": "draw",
+     "label": "平局",
+     "confidence": 54.6,
+     "prob": {
+      "home": 15,
+      "draw": 54.6,
+      "away": 30.4
+     },
+     "clear": true,
+     "margin": 15.1
+    },
+    "result": {
+     "actual": "away",
+     "actualLabel": "客胜",
+     "hit": false,
+     "score": "1 - 2"
+    }
+   },
+   {
+    "gid": 623955,
+    "kind": "live",
+    "league": {
+     "name": "哥斯女甲",
+     "color": "004150"
+    },
+    "time": "2026-12-09 10:00:00",
+    "minute": 78,
+    "home": {
+     "name": "迪馬斯埃斯卡蘇(女)",
+     "score": 0,
+     "red": 0,
+     "rank": 0
+    },
+    "away": {
+     "name": "阿拉倫斯(女)",
+     "score": 1,
+     "red": 1,
+     "rank": 0
+    },
+    "odds": {
+     "asian": {
+      "open": {
+       "home": 0,
+       "line": "0.78",
+       "away": 0.98
+      },
+      "live": null
+     },
+     "overunder": {
+      "open": {
+       "line": "1.5",
+       "over": 1.06,
+       "under": 0.7
+      },
+      "live": null
+     },
+     "europe": {
+      "open": {
+       "home": 14.5,
+       "draw": 1.17,
+       "away": 4.45
+      },
+      "live": null
+     }
+    },
+    "reco": {
+     "pick": "draw",
+     "label": "平局",
+     "confidence": 74.4,
+     "prob": {
+      "home": 6,
+      "draw": 74.4,
+      "away": 19.6
+     },
+     "clear": true,
+     "margin": 14.8
+    },
+    "result": {
+     "actual": "away",
+     "actualLabel": "客胜",
+     "hit": false,
+     "score": "0 - 1"
+    }
+   },
+   {
+    "gid": 623910,
+    "kind": "live",
+    "league": {
+     "name": "H日本女聯",
+     "color": "dc7e7e"
+    },
+    "time": "2026-12-09 11:00:00",
+    "minute": 32,
+    "home": {
+     "name": "伊纳卡女足",
+     "score": 0,
+     "red": null,
+     "rank": null
+    },
+    "away": {
+     "name": "新泻天鹅女足",
+     "score": 0,
+     "red": null,
+     "rank": null
+    },
+    "odds": {
+     "asian": {
+      "open": {
+       "home": -0.25,
+       "line": "0.96",
+       "away": 0.74
       },
       "live": {
        "home": 0,
-       "line": "0.66",
-       "away": 1.04
+       "line": "0.62",
+       "away": 1.08
       }
      },
      "overunder": {
       "open": {
        "line": "1.5",
-       "over": 0.85,
-       "under": 0.85
+       "over": 0.92,
+       "under": 0.78
       },
       "live": {
        "line": "0.5",
-       "over": 1.13,
-       "under": 0.58
+       "over": 1.63,
+       "under": 0.31
       }
      },
      "europe": {
       "open": {
-       "home": 2.34,
-       "draw": 3,
-       "away": 2.55
+       "home": 2.28,
+       "draw": 3.2,
+       "away": 2.51
       },
       "live": {
-       "home": 3.95,
-       "draw": 4.8,
-       "away": 1.45
+       "home": 5,
+       "draw": 6.3,
+       "away": 1.26
       }
      }
     },
     "reco": {
      "pick": "away",
      "label": "客胜",
-     "confidence": 59.9,
+     "confidence": 68.9,
      "prob": {
-      "home": 22,
-      "draw": 18.1,
-      "away": 59.9
+      "home": 17.4,
+      "draw": 13.8,
+      "away": 68.9
      },
      "clear": true,
-     "margin": 15.1
+     "margin": 15.2
     },
     "result": {
      "actual": "draw",
@@ -470,708 +303,6 @@ const FOOTBALL_DATA = {
    }
   ],
   "finished": [
-   {
-    "gid": 622918,
-    "kind": "finished",
-    "league": {
-     "name": "欧冠杯",
-     "color": "F15000"
-    },
-    "time": "2026-12-09 04:00:00",
-    "minute": 0,
-    "home": {
-     "name": "巴塞罗那",
-     "score": 2,
-     "red": 0,
-     "rank": 1
-    },
-    "away": {
-     "name": "曼彻斯特城",
-     "score": 1,
-     "red": 0,
-     "rank": 2
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": -0.5,
-       "line": "1.08",
-       "away": 0.81
-      },
-      "live": {
-       "home": -0.25,
-       "line": "1.07",
-       "away": 0.82
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "3.75",
-       "over": 0.97,
-       "under": 0.92
-      },
-      "live": {
-       "line": "1.5",
-       "over": 0.82,
-       "under": 1.06
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 2.07,
-       "draw": 3.1,
-       "away": 4.25
-      },
-      "live": {
-       "home": 2.42,
-       "draw": 3.4,
-       "away": 2.69
-      }
-     }
-    },
-    "reco": {
-     "pick": "home",
-     "label": "主胜",
-     "confidence": 38.3,
-     "prob": {
-      "home": 38.3,
-      "draw": 27.3,
-      "away": 34.5
-     },
-     "clear": false,
-     "margin": 7.9
-    },
-    "result": {
-     "actual": "home",
-     "actualLabel": "主胜",
-     "hit": true,
-     "score": "2 - 1"
-    }
-   },
-   {
-    "gid": 622920,
-    "kind": "finished",
-    "league": {
-     "name": "欧冠杯",
-     "color": "F15000"
-    },
-    "time": "2026-12-09 04:00:00",
-    "minute": 0,
-    "home": {
-     "name": "阿斯顿维拉",
-     "score": 1,
-     "red": 0,
-     "rank": 11
-    },
-    "away": {
-     "name": "巴黎圣日耳曼",
-     "score": 1,
-     "red": 0,
-     "rank": 1
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": 0.5,
-       "line": "0.92",
-       "away": 0.97
-      },
-      "live": {
-       "home": 0.25,
-       "line": "0.8",
-       "away": 1.09
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "3.25",
-       "over": 0.85,
-       "under": 1.04
-      },
-      "live": {
-       "line": "1.25",
-       "over": 0.83,
-       "under": 1.05
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 3.5,
-       "draw": 1.97,
-       "away": 3.9
-      },
-      "live": {
-       "home": 3.65,
-       "draw": 2.42,
-       "away": 2.54
-      }
-     }
-    },
-    "reco": {
-     "pick": "draw",
-     "label": "平局",
-     "confidence": 38.2,
-     "prob": {
-      "home": 25.3,
-      "draw": 38.2,
-      "away": 36.4
-     },
-     "clear": false,
-     "margin": 8.1
-    },
-    "result": {
-     "actual": "draw",
-     "actualLabel": "平局",
-     "hit": true,
-     "score": "1 - 1"
-    }
-   },
-   {
-    "gid": 622917,
-    "kind": "finished",
-    "league": {
-     "name": "欧冠杯",
-     "color": "F15000"
-    },
-    "time": "2026-12-09 04:00:00",
-    "minute": 0,
-    "home": {
-     "name": "拜仁慕尼黑",
-     "score": 3,
-     "red": 0,
-     "rank": 2
-    },
-    "away": {
-     "name": "布拉格斯拉维亚",
-     "score": 5,
-     "red": 0,
-     "rank": 1
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": -2.5,
-       "line": "0.95",
-       "away": 0.94
-      },
-      "live": {
-       "home": -1,
-       "line": "0.75",
-       "away": 1.16
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "4",
-       "over": 0.88,
-       "under": 1.01
-      },
-      "live": {
-       "line": "1.75",
-       "over": 0.9,
-       "under": 0.98
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 1.15,
-       "draw": 15.5,
-       "away": 9.3
-      },
-      "live": {
-       "home": 1.41,
-       "draw": 9.9,
-       "away": 3.7
-      }
-     }
-    },
-    "reco": {
-     "pick": "home",
-     "label": "主胜",
-     "confidence": 65.6,
-     "prob": {
-      "home": 65.6,
-      "draw": 9.3,
-      "away": 25
-     },
-     "clear": true,
-     "margin": 8.1
-    },
-    "result": {
-     "actual": "away",
-     "actualLabel": "客胜",
-     "hit": false,
-     "score": "3 - 5"
-    }
-   },
-   {
-    "gid": 622919,
-    "kind": "finished",
-    "league": {
-     "name": "欧冠杯",
-     "color": "F15000"
-    },
-    "time": "2026-12-09 04:00:00",
-    "minute": 0,
-    "home": {
-     "name": "罗马",
-     "score": 0,
-     "red": 0,
-     "rank": 3
-    },
-    "away": {
-     "name": "葡萄牙体育",
-     "score": 0,
-     "red": 0,
-     "rank": 3
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": -1.25,
-       "line": "1",
-       "away": 0.89
-      },
-      "live": {
-       "home": -0.5,
-       "line": "0.95",
-       "away": 0.94
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "3.25",
-       "over": 0.85,
-       "under": 1.04
-      },
-      "live": {
-       "line": "1.5",
-       "over": 1.07,
-       "under": 0.8
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 1.46,
-       "draw": 6.3,
-       "away": 5.1
-      },
-      "live": {
-       "home": 1.95,
-       "draw": 5.2,
-       "away": 2.67
-      }
-     }
-    },
-    "reco": {
-     "pick": "home",
-     "label": "主胜",
-     "confidence": 47.5,
-     "prob": {
-      "home": 47.5,
-      "draw": 17.8,
-      "away": 34.7
-     },
-     "clear": true,
-     "margin": 8
-    },
-    "result": {
-     "actual": "draw",
-     "actualLabel": "平局",
-     "hit": false,
-     "score": "0 - 0"
-    }
-   },
-   {
-    "gid": 622922,
-    "kind": "finished",
-    "league": {
-     "name": "欧冠杯",
-     "color": "F15000"
-    },
-    "time": "2026-12-09 04:00:00",
-    "minute": 0,
-    "home": {
-     "name": "拿玻里",
-     "score": 2,
-     "red": 0,
-     "rank": 9
-    },
-    "away": {
-     "name": "布鲁日",
-     "score": 1,
-     "red": 0,
-     "rank": 2
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": -0.75,
-       "line": "0.92",
-       "away": 0.97
-      },
-      "live": {
-       "home": -0.25,
-       "line": "0.85",
-       "away": 1.04
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "3.5",
-       "over": 0.84,
-       "under": 1.05
-      },
-      "live": {
-       "line": "1.5",
-       "over": 0.99,
-       "under": 0.89
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 1.74,
-       "draw": 4.15,
-       "away": 4.4
-      },
-      "live": {
-       "home": 2.2,
-       "draw": 3.9,
-       "away": 2.7
-      }
-     }
-    },
-    "reco": {
-     "pick": "home",
-     "label": "主胜",
-     "confidence": 42,
-     "prob": {
-      "home": 42,
-      "draw": 23.7,
-      "away": 34.3
-     },
-     "clear": false,
-     "margin": 8.1
-    },
-    "result": {
-     "actual": "home",
-     "actualLabel": "主胜",
-     "hit": true,
-     "score": "2 - 1"
-    }
-   },
-   {
-    "gid": 622921,
-    "kind": "finished",
-    "league": {
-     "name": "欧冠杯",
-     "color": "F15000"
-    },
-    "time": "2026-12-09 04:00:00",
-    "minute": 0,
-    "home": {
-     "name": "曼彻斯特联",
-     "score": 1,
-     "red": 0,
-     "rank": 19
-    },
-    "away": {
-     "name": "莱比锡红牛",
-     "score": 1,
-     "red": 0,
-     "rank": 5
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": -0.5,
-       "line": "1.05",
-       "away": 0.84
-      },
-      "live": {
-       "home": -0.25,
-       "line": "1.07",
-       "away": 0.82
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "3.5",
-       "over": 0.88,
-       "under": 1.01
-      },
-      "live": {
-       "line": "1.5",
-       "over": 0.92,
-       "under": 0.96
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 2.05,
-       "draw": 3.2,
-       "away": 4.15
-      },
-      "live": {
-       "home": 2.44,
-       "draw": 3.45,
-       "away": 2.63
-      }
-     }
-    },
-    "reco": {
-     "pick": "home",
-     "label": "主胜",
-     "confidence": 38,
-     "prob": {
-      "home": 38,
-      "draw": 26.8,
-      "away": 35.2
-     },
-     "clear": false,
-     "margin": 8
-    },
-    "result": {
-     "actual": "draw",
-     "actualLabel": "平局",
-     "hit": false,
-     "score": "1 - 1"
-    }
-   },
-   {
-    "gid": 622923,
-    "kind": "finished",
-    "league": {
-     "name": "欧冠杯",
-     "color": "F15000"
-    },
-    "time": "2026-12-09 04:00:00",
-    "minute": 0,
-    "home": {
-     "name": "雅典AEK",
-     "score": 3,
-     "red": 1,
-     "rank": 3
-    },
-    "away": {
-     "name": "加拉塔萨雷",
-     "score": 3,
-     "red": 0,
-     "rank": 1
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": 0,
-       "line": "0.86",
-       "away": 1.03
-      },
-      "live": {
-       "home": 0,
-       "line": "0.89",
-       "away": 1
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "2.75",
-       "over": 0.93,
-       "under": 0.96
-      },
-      "live": {
-       "line": "1.25",
-       "over": 1.09,
-       "under": 0.79
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 2.53,
-       "draw": 2.79,
-       "away": 3.45
-      },
-      "live": {
-       "home": 3.05,
-       "draw": 3.2,
-       "away": 2.27
-      }
-     }
-    },
-    "reco": {
-     "pick": "away",
-     "label": "客胜",
-     "confidence": 40.8,
-     "prob": {
-      "home": 30.3,
-      "draw": 28.9,
-      "away": 40.8
-     },
-     "clear": false,
-     "margin": 8.1
-    },
-    "result": {
-     "actual": "draw",
-     "actualLabel": "平局",
-     "hit": false,
-     "score": "3 - 3"
-    }
-   },
-   {
-    "gid": 622924,
-    "kind": "finished",
-    "league": {
-     "name": "英冠",
-     "color": "cc4400"
-    },
-    "time": "2026-12-09 04:00:00",
-    "minute": 0,
-    "home": {
-     "name": "伯明翰",
-     "score": 3,
-     "red": 0,
-     "rank": 6
-    },
-    "away": {
-     "name": "沃特福德",
-     "score": 3,
-     "red": 0,
-     "rank": 20
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": -1,
-       "line": "0.81",
-       "away": 1.07
-      },
-      "live": {
-       "home": -0.5,
-       "line": "1.03",
-       "away": 0.85
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "2.75",
-       "over": 0.92,
-       "under": 0.95
-      },
-      "live": {
-       "line": "1.25",
-       "over": 1.09,
-       "under": 0.78
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 1.47,
-       "draw": 5.7,
-       "away": 4.4
-      },
-      "live": {
-       "home": 2.03,
-       "draw": 5.4,
-       "away": 2.36
-      }
-     }
-    },
-    "reco": {
-     "pick": "home",
-     "label": "主胜",
-     "confidence": 44.7,
-     "prob": {
-      "home": 44.7,
-      "draw": 16.8,
-      "away": 38.5
-     },
-     "clear": false,
-     "margin": 10.2
-    },
-    "result": {
-     "actual": "draw",
-     "actualLabel": "平局",
-     "hit": false,
-     "score": "3 - 3"
-    }
-   },
-   {
-    "gid": 622925,
-    "kind": "finished",
-    "league": {
-     "name": "英冠",
-     "color": "cc4400"
-    },
-    "time": "2026-12-09 04:00:00",
-    "minute": 0,
-    "home": {
-     "name": "西汉姆联",
-     "score": 0,
-     "red": 0,
-     "rank": 9
-    },
-    "away": {
-     "name": "米德尔斯堡",
-     "score": 2,
-     "red": 0,
-     "rank": 4
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": -0.25,
-       "line": "1.09",
-       "away": 0.79
-      },
-      "live": {
-       "home": 0,
-       "line": "0.85",
-       "away": 1.03
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "2.75",
-       "over": 0.84,
-       "under": 1.03
-      },
-      "live": {
-       "line": "1.25",
-       "over": 1.05,
-       "under": 0.82
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 2.33,
-       "draw": 2.72,
-       "away": 3.55
-      },
-      "live": {
-       "home": 2.83,
-       "draw": 3.2,
-       "away": 2.31
-      }
-     }
-    },
-    "reco": {
-     "pick": "away",
-     "label": "客胜",
-     "confidence": 39.4,
-     "prob": {
-      "home": 32.2,
-      "draw": 28.4,
-      "away": 39.4
-     },
-     "clear": false,
-     "margin": 9.9
-    },
-    "result": {
-     "actual": "away",
-     "actualLabel": "客胜",
-     "hit": true,
-     "score": "0 - 2"
-    }
-   },
    {
     "gid": 623730,
     "kind": "finished",
@@ -1392,6 +523,162 @@ const FOOTBALL_DATA = {
      "actualLabel": "客胜",
      "hit": true,
      "score": "0 - 1"
+    }
+   },
+   {
+    "gid": 623512,
+    "kind": "finished",
+    "league": {
+     "name": "哥倫甲",
+     "color": "993333"
+    },
+    "time": "2026-12-09 09:15:00",
+    "minute": 0,
+    "home": {
+     "name": "卡利阿美利加",
+     "score": 1,
+     "red": 1,
+     "rank": 2
+    },
+    "away": {
+     "name": "布卡拉曼格",
+     "score": 2,
+     "red": 0,
+     "rank": 4
+    },
+    "odds": {
+     "asian": {
+      "open": {
+       "home": -0.5,
+       "line": "1.05",
+       "away": 0.84
+      },
+      "live": {
+       "home": -0.25,
+       "line": "1.14",
+       "away": 0.75
+      }
+     },
+     "overunder": {
+      "open": {
+       "line": "2.5",
+       "over": 0.85,
+       "under": 1.01
+      },
+      "live": {
+       "line": "1",
+       "over": 0.84,
+       "under": 1.02
+      }
+     },
+     "europe": {
+      "open": {
+       "home": 2.05,
+       "draw": 3.35,
+       "away": 3.4
+      },
+      "live": {
+       "home": 2.63,
+       "draw": 3.9,
+       "away": 2.16
+      }
+     }
+    },
+    "reco": {
+     "pick": "away",
+     "label": "客胜",
+     "confidence": 42.1,
+     "prob": {
+      "home": 34.6,
+      "draw": 23.3,
+      "away": 42.1
+     },
+     "clear": false,
+     "margin": 10
+    },
+    "result": {
+     "actual": "away",
+     "actualLabel": "客胜",
+     "hit": true,
+     "score": "1 - 2"
+    }
+   },
+   {
+    "gid": 623511,
+    "kind": "finished",
+    "league": {
+     "name": "哥倫甲",
+     "color": "993333"
+    },
+    "time": "2026-12-09 09:15:00",
+    "minute": 0,
+    "home": {
+     "name": "米伦拿列奥",
+     "score": 2,
+     "red": 0,
+     "rank": 7
+    },
+    "away": {
+     "name": "卡利体育会",
+     "score": 2,
+     "red": 0,
+     "rank": 3
+    },
+    "odds": {
+     "asian": {
+      "open": {
+       "home": -0.75,
+       "line": "0.87",
+       "away": 1.02
+      },
+      "live": {
+       "home": -0.25,
+       "line": "0.81",
+       "away": 1.07
+      }
+     },
+     "overunder": {
+      "open": {
+       "line": "2.25",
+       "over": 1.04,
+       "under": 0.82
+      },
+      "live": {
+       "line": "1",
+       "over": 1.16,
+       "under": 0.72
+      }
+     },
+     "europe": {
+      "open": {
+       "home": 1.68,
+       "draw": 4.9,
+       "away": 3.5
+      },
+      "live": {
+       "home": 2.29,
+       "draw": 5.6,
+       "away": 2.06
+      }
+     }
+    },
+    "reco": {
+     "pick": "away",
+     "label": "客胜",
+     "confidence": 44.1,
+     "prob": {
+      "home": 39.7,
+      "draw": 16.2,
+      "away": 44.1
+     },
+     "clear": false,
+     "margin": 10.1
+    },
+    "result": {
+     "actual": "draw",
+     "actualLabel": "平局",
+     "hit": false,
+     "score": "2 - 2"
     }
    }
   ]
