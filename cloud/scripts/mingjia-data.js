@@ -1,49 +1,7 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/9 22:12:22） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/10 08:40:29） */
 const MINGJIA_DATA = {
- "updated": "2026-12-9 22:12:22",
+ "updated": "2026-12-10 08:40:29",
  "list": [
-  {
-   "name": "太湖字谜",
-   "cat": "双色球",
-   "kw": "太湖字谜 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "迷公",
-   "cat": "双色球",
-   "kw": "迷公 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "桃子姐",
-   "cat": "双色球",
-   "kw": "桃子姐 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "迟丽颖",
-   "cat": "双色球",
-   "kw": "迟丽颖 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "万里挑一",
-   "cat": "双色球",
-   "kw": "万里挑一 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "青岛大磊",
-   "cat": "双色球",
-   "kw": "青岛大磊 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "明哥看彩",
-   "cat": "双色球",
-   "kw": "明哥看彩 双色球 字谜 参考图",
-   "imgs": []
-  },
   {
    "name": "岳阳飞飞",
    "cat": "双色球",
@@ -87,24 +45,6 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "金手指",
-   "cat": "双色球",
-   "kw": "金手指 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/金手指/1.jpg",
-     "size": 62866,
-     "src": "https://pic.16788.cn/SFVzNGw1WUtjRlhiSkhndnZMTnpHdDFJZkFLb1Frdzd4UitBN2l4aDdXRDNRVkNpZ3M4YnlpRHhCLzRaOTROOC9keDhZQ1A5RlNzaUNNU3lNUkFkTXV0YkViWUg5dDQw.jpg",
-     "page": "https://yc.16788.cn/tj_7d49b2663388.html",
-     "title": "天吉网金手指2025135期双色球图谜 - 双色球图谜 - 天吉网",
-     "issue": "2025135",
-     "verified": false,
-     "fetchedAt": "2026-12-08T21:48:11.646Z"
-    }
-   ],
-   "stale": true
-  },
-  {
    "name": "东北人杀",
    "cat": "双色球",
    "kw": "东北人杀 双色球 字谜 参考图",
@@ -144,6 +84,66 @@ const MINGJIA_DATA = {
    "name": "枣庄红人",
    "cat": "双色球",
    "kw": "枣庄红人 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "金手指",
+   "cat": "双色球",
+   "kw": "金手指 双色球 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/双色球/金手指/1.jpg",
+     "size": 62866,
+     "src": "https://pic.16788.cn/SFVzNGw1WUtjRlhiSkhndnZMTnpHdDFJZkFLb1Frdzd4UitBN2l4aDdXRDNRVkNpZ3M4YnlpRHhCLzRaOTROOC9keDhZQ1A5RlNzaUNNU3lNUkFkTXV0YkViWUg5dDQw.jpg",
+     "page": "https://yc.16788.cn/tj_7d49b2663388.html",
+     "title": "天吉网金手指2025135期双色球图谜 - 双色球图谜 - 天吉网",
+     "issue": "2025135",
+     "verified": false,
+     "fetchedAt": "2026-12-08T21:48:11.646Z"
+    }
+   ],
+   "stale": true
+  },
+  {
+   "name": "太湖字谜",
+   "cat": "双色球",
+   "kw": "太湖字谜 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "迷公",
+   "cat": "双色球",
+   "kw": "迷公 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "桃子姐",
+   "cat": "双色球",
+   "kw": "桃子姐 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "迟丽颖",
+   "cat": "双色球",
+   "kw": "迟丽颖 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "万里挑一",
+   "cat": "双色球",
+   "kw": "万里挑一 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "青岛大磊",
+   "cat": "双色球",
+   "kw": "青岛大磊 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "明哥看彩",
+   "cat": "双色球",
+   "kw": "明哥看彩 双色球 字谜 参考图",
    "imgs": []
   },
   {
@@ -443,11 +443,6 @@ const MINGJIA_DATA = {
  ],
  "history": [
   {
-   "at": "2026-12-6 05:39:49",
-   "names": 71,
-   "imgs": 12
-  },
-  {
    "at": "2026-12-6 06:10:13",
    "names": 71,
    "imgs": 9
@@ -559,6 +554,11 @@ const MINGJIA_DATA = {
   },
   {
    "at": "2026-12-9 22:12:22",
+   "names": 71,
+   "imgs": 1
+  },
+  {
+   "at": "2026-12-10 08:40:29",
    "names": 71,
    "imgs": 1
   }

@@ -1,81 +1,8 @@
 {
- "updated": "2026-12-09 22:21",
+ "updated": "2026-12-10 08:51",
  "red": 0,
  "black": 0,
  "rate": "—",
- "unfinished": 1,
- "history": [
-  {
-   "dateStr": "2026-12-09 22:21",
-   "finishTime": 1796826060000,
-   "verdict": "",
-   "matches": [
-    {
-     "matchNo": "周三008",
-     "teams": "利物浦 vs 波尔图",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 60.7,
-     "status": "pending",
-     "finishTime": 1796826060000,
-     "league": "欧冠",
-     "odds": 1.5,
-     "time": "2026-12-10 04:00"
-    },
-    {
-     "matchNo": "周四004",
-     "teams": "阿尔克马 vs 格风暴",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 64.4,
-     "status": "pending",
-     "finishTime": 1796826060000,
-     "league": "欧罗巴",
-     "odds": 1.4,
-     "time": "2026-12-11 01:45"
-    },
-    {
-     "matchNo": "周四002",
-     "teams": "比亚韦 vs 水晶宫",
-     "pick": "客胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 58.7,
-     "status": "pending",
-     "finishTime": 1796826060000,
-     "league": "欧罗巴",
-     "odds": 1.67,
-     "time": "2026-12-11 01:45"
-    },
-    {
-     "matchNo": "周四009",
-     "teams": "伯恩茅斯 vs 比尔森",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 76.5,
-     "status": "pending",
-     "finishTime": 1796826060000,
-     "league": "欧罗巴",
-     "odds": 1.25,
-     "time": "2026-12-11 04:00"
-    },
-    {
-     "matchNo": "周四008",
-     "teams": "勒沃库森 vs 贝西克塔",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 60,
-     "status": "pending",
-     "finishTime": 1796826060000,
-     "league": "欧罗巴",
-     "odds": 1.48,
-     "time": "2026-12-11 04:00"
-    }
-   ]
-  }
- ]
+ "unfinished": 0,
+ "history": []
 }
