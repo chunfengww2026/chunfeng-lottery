@@ -5,7 +5,78 @@
    rows[] 字段：code,time,league,home,away,pick,label,type,odds,conf,score,hit,result
    batches[].verdict：红 / 黑 / （空 = 还有比赛没打完） */
 const JC_RECO_DATA = {
- "updated": "2026-12-10 12:36",
+ "updated": "2026-12-10 13:12",
  "note": "竞彩推荐串存档（程序生成，勿手改）",
- "batches": []
+ "batches": [
+  {
+   "at": "2026-12-10 13:12",
+   "min": 58,
+   "rows": [
+    {
+     "code": "周四004",
+     "time": "2026-12-11 01:45",
+     "league": "欧罗巴",
+     "home": "阿尔克马",
+     "away": "格风暴",
+     "pick": "home",
+     "label": "主胜",
+     "type": "three",
+     "odds": 1.42,
+     "conf": 63.9,
+     "score": "",
+     "hit": null,
+     "result": ""
+    },
+    {
+     "code": "周四002",
+     "time": "2026-12-11 01:45",
+     "league": "欧罗巴",
+     "home": "比亚韦",
+     "away": "水晶宫",
+     "pick": "away",
+     "label": "客胜",
+     "type": "three",
+     "odds": 1.7,
+     "conf": 58.2,
+     "score": "",
+     "hit": null,
+     "result": ""
+    },
+    {
+     "code": "周四009",
+     "time": "2026-12-11 04:00",
+     "league": "欧罗巴",
+     "home": "伯恩茅斯",
+     "away": "比尔森",
+     "pick": "home",
+     "label": "主胜",
+     "type": "three",
+     "odds": 1.29,
+     "conf": 76,
+     "score": "",
+     "hit": null,
+     "result": ""
+    },
+    {
+     "code": "周四008",
+     "time": "2026-12-11 04:00",
+     "league": "欧罗巴",
+     "home": "勒沃库森",
+     "away": "贝西克塔",
+     "pick": "home",
+     "label": "主胜",
+     "type": "three",
+     "odds": 1.45,
+     "conf": 60.3,
+     "score": "",
+     "hit": null,
+     "result": ""
+    }
+   ],
+   "hit": null,
+   "miss": null,
+   "pending": 4,
+   "verdict": ""
+  }
+ ]
 };

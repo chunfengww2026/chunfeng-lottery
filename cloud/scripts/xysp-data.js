@@ -8,15 +8,29 @@
    每个彩种最多 1000 条
    （头条晒票最多 1000 条、竞彩晒票最多 1000 条，都来自 build-xysp-tt.mjs）。
    图片是【外链】（图床没有防盗链），页面里不存图片本体。
-   更新时间：2026-12-10 12:34
+   更新时间：2026-12-10 13:11
    ============================================================ */
 
 const XYSP_DATA = {
- "updated": "2026-12-10 12:34",
+ "updated": "2026-12-10 13:11",
  "games": {
   "ssq": {
    "name": "双色球",
    "items": [
+    {
+     "img": "https://img02.17chdd.com/2026-12-10/f49ffdaa-8ca9-42e2-85b3-7fe364a517d31796876355971.jpg",
+     "thumb": "https://img02.17chdd.com/2026-12-10/f49ffdaa-8ca9-42e2-85b3-7fe364a517d31796876355971.jpg?imageMogr2/thumbnail/360x",
+     "title": "[26142期]参考",
+     "url": "",
+     "at": "2026-12-10T05:11:49.403Z",
+     "pubAt": "2026-12-10T04:19:00.000Z",
+     "pubMs": 1796876340000,
+     "pubSrc": "page",
+     "nextAt": 1796908500000,
+     "atMs": 1796879509403,
+     "seenMs": 1796879509403,
+     "whenMs": null
+    },
     {
      "img": "https://img02.17chdd.com/2026-12-10/a53fe217-7edf-47af-811d-35ef09ad35fb1796874886069.jpg",
      "thumb": "https://img02.17chdd.com/2026-12-10/a53fe217-7edf-47af-811d-35ef09ad35fb1796874886069.jpg?imageMogr2/thumbnail/360x",
@@ -933,6 +947,118 @@ const XYSP_DATA = {
   "pl3": {
    "name": "排列3",
    "items": [
+    {
+     "img": "https://img02.17chdd.com/2026-12-10/ce19d051-eb3a-410b-a2e2-4ba00bf0c7511796877299390.jpg",
+     "thumb": "https://img02.17chdd.com/2026-12-10/ce19d051-eb3a-410b-a2e2-4ba00bf0c7511796877299390.jpg?imageMogr2/thumbnail/360x",
+     "title": "[26330期]😂",
+     "url": "",
+     "at": "2026-12-10T05:11:49.403Z",
+     "pubAt": "2026-12-10T04:35:00.000Z",
+     "pubMs": 1796877300000,
+     "pubSrc": "page",
+     "nextAt": 1796905800000,
+     "atMs": 1796879509403,
+     "seenMs": 1796879509403,
+     "whenMs": null
+    },
+    {
+     "img": "https://img02.17chdd.com/2026-12-10/591fb72c-109c-4ed6-b715-ebd9f92cf4431796877347250.jpg",
+     "thumb": "https://img02.17chdd.com/2026-12-10/591fb72c-109c-4ed6-b715-ebd9f92cf4431796877347250.jpg?imageMogr2/thumbnail/360x",
+     "title": "[26330期]😂",
+     "url": "",
+     "at": "2026-12-10T05:11:49.403Z",
+     "pubAt": "2026-12-10T04:35:00.000Z",
+     "pubMs": 1796877300000,
+     "pubSrc": "page",
+     "nextAt": 1796905800000,
+     "atMs": 1796879509403,
+     "seenMs": 1796879509403,
+     "whenMs": null
+    },
+    {
+     "img": "https://img02.17chdd.com/2026-12-10/1e728742-cfb4-440c-9ea9-12687ddd41221796876072056.jpg",
+     "thumb": "https://img02.17chdd.com/2026-12-10/1e728742-cfb4-440c-9ea9-12687ddd41221796876072056.jpg?imageMogr2/thumbnail/360x",
+     "title": "[26330期]发一下",
+     "url": "",
+     "at": "2026-12-10T05:11:49.403Z",
+     "pubAt": "2026-12-10T04:14:00.000Z",
+     "pubMs": 1796876040000,
+     "pubSrc": "page",
+     "nextAt": 1796905800000,
+     "atMs": 1796879509403,
+     "seenMs": 1796879509403,
+     "whenMs": null
+    },
+    {
+     "img": "https://img02.17chdd.com/2026-12-10/16d2ba49-45aa-4fa2-86b7-5f706f26a1a61796876071998.jpg",
+     "thumb": "https://img02.17chdd.com/2026-12-10/16d2ba49-45aa-4fa2-86b7-5f706f26a1a61796876071998.jpg?imageMogr2/thumbnail/360x",
+     "title": "[26330期]发一下",
+     "url": "",
+     "at": "2026-12-10T05:11:49.403Z",
+     "pubAt": "2026-12-10T04:14:00.000Z",
+     "pubMs": 1796876040000,
+     "pubSrc": "page",
+     "nextAt": 1796905800000,
+     "atMs": 1796879509403,
+     "seenMs": 1796879509403,
+     "whenMs": null
+    },
+    {
+     "img": "https://img02.17chdd.com/2026-12-10/a89ff496-f783-4598-bdb8-546fea06f51e1796875654886.jpg",
+     "thumb": "https://img02.17chdd.com/2026-12-10/a89ff496-f783-4598-bdb8-546fea06f51e1796875654886.jpg?imageMogr2/thumbnail/360x",
+     "title": "[26330期]喜欢的看",
+     "url": "",
+     "at": "2026-12-10T05:11:49.403Z",
+     "pubAt": "2026-12-10T04:08:00.000Z",
+     "pubMs": 1796875680000,
+     "pubSrc": "page",
+     "nextAt": 1796905800000,
+     "atMs": 1796879509403,
+     "seenMs": 1796879509403,
+     "whenMs": null
+    },
+    {
+     "img": "https://img02.17chdd.com/2026-12-10/d1bfdf52-2f33-43f4-881a-a5587981339d1796874173370.jpg",
+     "thumb": "https://img02.17chdd.com/2026-12-10/d1bfdf52-2f33-43f4-881a-a5587981339d1796874173370.jpg?imageMogr2/thumbnail/360x",
+     "title": "[26330期]今天有顺子吗，兄弟们",
+     "url": "",
+     "at": "2026-12-10T05:11:49.403Z",
+     "pubAt": "2026-12-10T03:43:00.000Z",
+     "pubMs": 1796874180000,
+     "pubSrc": "page",
+     "nextAt": 1796905800000,
+     "atMs": 1796879509403,
+     "seenMs": 1796879509403,
+     "whenMs": null
+    },
+    {
+     "img": "https://img02.17chdd.com/2026-12-10/19c40700-3d6b-403b-87af-632686ba72ae1796874173289.jpg",
+     "thumb": "https://img02.17chdd.com/2026-12-10/19c40700-3d6b-403b-87af-632686ba72ae1796874173289.jpg?imageMogr2/thumbnail/360x",
+     "title": "[26330期]今天有顺子吗，兄弟们",
+     "url": "",
+     "at": "2026-12-10T05:11:49.403Z",
+     "pubAt": "2026-12-10T03:43:00.000Z",
+     "pubMs": 1796874180000,
+     "pubSrc": "page",
+     "nextAt": 1796905800000,
+     "atMs": 1796879509403,
+     "seenMs": 1796879509403,
+     "whenMs": null
+    },
+    {
+     "img": "https://img02.17chdd.com/2026-12-10/7434f26a-27b5-4cf7-99c3-daf3448af6a01796873751374.jpg",
+     "thumb": "https://img02.17chdd.com/2026-12-10/7434f26a-27b5-4cf7-99c3-daf3448af6a01796873751374.jpg?imageMogr2/thumbnail/360x",
+     "title": "[26330期]新的一天，新的开始，感觉有号怎么说",
+     "url": "",
+     "at": "2026-12-10T05:11:49.403Z",
+     "pubAt": "2026-12-10T03:36:00.000Z",
+     "pubMs": 1796873760000,
+     "pubSrc": "page",
+     "nextAt": 1796905800000,
+     "atMs": 1796879509403,
+     "seenMs": 1796879509403,
+     "whenMs": null
+    },
     {
      "img": "https://img02.17chdd.com/2026-12-10/ac5e8dde-1d76-478d-b5ef-4166d89bb92b1796842035762.jpg",
      "thumb": "https://img02.17chdd.com/2026-12-10/ac5e8dde-1d76-478d-b5ef-4166d89bb92b1796842035762.jpg?imageMogr2/thumbnail/360x",
@@ -2032,9 +2158,9 @@ const XYSP_DATA = {
      "px": 132300
     },
     {
-     "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/8fa2fb5e503d47fa9effc9be1fd78d15~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805587200&x-signature=tTuTaik12F7inFAWv18Zq6WT3nE%3D",
-     "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/8fa2fb5e503d47fa9effc9be1fd78d15~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805587200&x-signature=tTuTaik12F7inFAWv18Zq6WT3nE%3D",
-     "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/8fa2fb5e503d47fa9effc9be1fd78d15~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805587200&x-signature=euR%2BgX3iI7C%2Bd1d8EBNlvod5z%2FE%3D",
+     "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/8fa2fb5e503d47fa9effc9be1fd78d15~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805587200&x-signature=upOaMOiUIUUit10RqsYHe%2F159aw%3D",
+     "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/8fa2fb5e503d47fa9effc9be1fd78d15~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805587200&x-signature=upOaMOiUIUUit10RqsYHe%2F159aw%3D",
+     "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/8fa2fb5e503d47fa9effc9be1fd78d15~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805587200&x-signature=l0Bljc3d7SwwRW2FKz5Yz7YILmM%3D",
      "title": "娱乐分享，大乐透26141期实票赏析，一份期许，一份平常心",
      "url": "https://toutiao.com/group/7717200919875551778/",
      "at": "2026-12-09T14:16:39.833Z",
@@ -2045,9 +2171,9 @@ const XYSP_DATA = {
       "dlt"
      ],
      "issue": "26141",
-     "seen": "2026-12-10T04:34:09.388Z",
+     "seen": "2026-12-10T05:11:22.452Z",
      "whenMs": 1796801165000,
-     "seenMs": 1796877249388,
+     "seenMs": 1796879482452,
      "drawMs": 1796819400000,
      "nextMs": 1796819400000,
      "atMs": 1796825799833,
@@ -2064,7 +2190,7 @@ const XYSP_DATA = {
     {
      "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/243ef0b1c71b47ac93e89dcd060092cb~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805587200&x-signature=upVk7OX676%2Fdu%2BkPrgHyQ623VVo%3D",
      "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/243ef0b1c71b47ac93e89dcd060092cb~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805587200&x-signature=upVk7OX676%2Fdu%2BkPrgHyQ623VVo%3D",
-     "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/8fa2fb5e503d47fa9effc9be1fd78d15~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805587200&x-signature=euR%2BgX3iI7C%2Bd1d8EBNlvod5z%2FE%3D",
+     "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/8fa2fb5e503d47fa9effc9be1fd78d15~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805587200&x-signature=l0Bljc3d7SwwRW2FKz5Yz7YILmM%3D",
      "title": "娱乐分享，大乐透26141期实票赏析，一份期许，一份平常心",
      "url": "https://toutiao.com/group/7717200919875551778/",
      "at": "2026-12-09T14:16:39.833Z",
@@ -2075,7 +2201,7 @@ const XYSP_DATA = {
       "dlt"
      ],
      "issue": "26141",
-     "seen": "2026-12-10T04:34:09.388Z",
+     "seen": "2026-12-10T05:11:22.452Z",
      "whenMs": 1796801165000,
      "seenMs": 1796877249388,
      "drawMs": 1796819400000,
@@ -2092,9 +2218,9 @@ const XYSP_DATA = {
      "px": 132300
     },
     {
-     "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/26b0a941d613413fb7566d8b3bd52fda~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805587200&x-signature=R84X7OwOW1Sr3BE3866uP1WUNjU%3D",
-     "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/26b0a941d613413fb7566d8b3bd52fda~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805587200&x-signature=R84X7OwOW1Sr3BE3866uP1WUNjU%3D",
-     "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/8fa2fb5e503d47fa9effc9be1fd78d15~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805587200&x-signature=euR%2BgX3iI7C%2Bd1d8EBNlvod5z%2FE%3D",
+     "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/26b0a941d613413fb7566d8b3bd52fda~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805587200&x-signature=0dBE%2FVE25VBjm2ze%2F0KNwKe1g%2Bo%3D",
+     "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/26b0a941d613413fb7566d8b3bd52fda~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805587200&x-signature=0dBE%2FVE25VBjm2ze%2F0KNwKe1g%2Bo%3D",
+     "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/8fa2fb5e503d47fa9effc9be1fd78d15~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805587200&x-signature=l0Bljc3d7SwwRW2FKz5Yz7YILmM%3D",
      "title": "娱乐分享，大乐透26141期实票赏析，一份期许，一份平常心",
      "url": "https://toutiao.com/group/7717200919875551778/",
      "at": "2026-12-09T14:16:39.833Z",
@@ -2105,9 +2231,9 @@ const XYSP_DATA = {
       "dlt"
      ],
      "issue": "26141",
-     "seen": "2026-12-10T04:34:09.388Z",
+     "seen": "2026-12-10T05:11:22.452Z",
      "whenMs": 1796801165000,
-     "seenMs": 1796877249388,
+     "seenMs": 1796879482452,
      "drawMs": 1796819400000,
      "nextMs": 1796819400000,
      "atMs": 1796825799833,
@@ -9319,6 +9445,15 @@ const XYSP_DATA = {
   "/2026-12-09/bad65e36-5def-4cb1-9780-22a7015ce4e91796811572794.jpg": 1796877294226,
   "/2026-12-09/e2d3a957-5080-4e7c-9693-9c683910c2331796811572877.jpg": 1796877294226,
   "/2026-12-10/39ac8e54-cb28-4103-b0da-661e807fcaeb1796873800347.jpg": 1796877294226,
-  "/2026-12-10/466d7860-f8c1-4618-a2ad-44a00442bf081796871659329.jpg": 1796877294226
+  "/2026-12-10/466d7860-f8c1-4618-a2ad-44a00442bf081796871659329.jpg": 1796877294226,
+  "/2026-12-10/f49ffdaa-8ca9-42e2-85b3-7fe364a517d31796876355971.jpg": 1796879509403,
+  "/2026-12-10/ce19d051-eb3a-410b-a2e2-4ba00bf0c7511796877299390.jpg": 1796879509403,
+  "/2026-12-10/591fb72c-109c-4ed6-b715-ebd9f92cf4431796877347250.jpg": 1796879509403,
+  "/2026-12-10/1e728742-cfb4-440c-9ea9-12687ddd41221796876072056.jpg": 1796879509403,
+  "/2026-12-10/16d2ba49-45aa-4fa2-86b7-5f706f26a1a61796876071998.jpg": 1796879509403,
+  "/2026-12-10/a89ff496-f783-4598-bdb8-546fea06f51e1796875654886.jpg": 1796879509403,
+  "/2026-12-10/d1bfdf52-2f33-43f4-881a-a5587981339d1796874173370.jpg": 1796879509403,
+  "/2026-12-10/19c40700-3d6b-403b-87af-632686ba72ae1796874173289.jpg": 1796879509403,
+  "/2026-12-10/7434f26a-27b5-4cf7-99c3-daf3448af6a01796873751374.jpg": 1796879509403
  }
 };
