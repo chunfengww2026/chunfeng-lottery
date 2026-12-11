@@ -163,8 +163,8 @@ const XYSP_TT_DATA = {
    "px": 132300
   },
   {
-   "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/351e070008ab492d96eff4bd1a3657ec~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805673600&x-signature=L2MsitMyJ47Xd2p5xHZAP2KBbYE%3D",
-   "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/351e070008ab492d96eff4bd1a3657ec~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805673600&x-signature=L2MsitMyJ47Xd2p5xHZAP2KBbYE%3D",
+   "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/351e070008ab492d96eff4bd1a3657ec~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805673600&x-signature=qPYRHb97MvpmWu5DJbfUQj0emR8%3D",
+   "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/351e070008ab492d96eff4bd1a3657ec~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805673600&x-signature=qPYRHb97MvpmWu5DJbfUQj0emR8%3D",
    "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/775e5a57b762447fb5f360a3ffd329a0~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805673600&x-signature=%2BM0Anc5UdgjsEPgUVgYnIEhDo80%3D",
    "title": "2026142期双色球晒票：百态票根，皆是人间温柔期许",
    "url": "http://toutiao.com/item/7717847451789197865/",
@@ -178,7 +178,7 @@ const XYSP_TT_DATA = {
    "issue": "2026142",
    "seen": "2026-12-11T06:53:11.880Z",
    "whenMs": 1796951389000,
-   "seenMs": 1796958546364,
+   "seenMs": 1796971872686,
    "drawMs": 1797167700000,
    "nextMs": 1797167700000,
    "atMs": 1796958546364,
@@ -664,7 +664,7 @@ const XYSP_TT_DATA = {
    "issue": "",
    "seen": "2026-12-11T06:53:11.880Z",
    "whenMs": 1796889086000,
-   "seenMs": 1796958546364,
+   "seenMs": 1796971872686,
    "drawMs": 1796908500000,
    "nextMs": 1796908500000,
    "atMs": 1796889343005,
