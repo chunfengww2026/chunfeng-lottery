@@ -1,8 +1,94 @@
 {
- "updated": "2026-12-11 15:33",
+ "updated": "2026-12-11 18:47",
  "red": 0,
  "black": 0,
  "rate": "—",
- "unfinished": 0,
- "history": []
+ "unfinished": 1,
+ "history": [
+  {
+   "dateStr": "2026-12-11 18:47",
+   "finishTime": 1796986020000,
+   "verdict": "",
+   "matches": [
+    {
+     "matchNo": "周六008",
+     "teams": "多特蒙德 vs 奥格斯堡",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 66.7,
+     "status": "pending",
+     "finishTime": 1796986020000,
+     "league": "德甲",
+     "odds": 1.53,
+     "time": "2026-12-12 22:30"
+    },
+    {
+     "matchNo": "周六013",
+     "teams": "巴黎圣曼 vs 巴黎FC",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 65.4,
+     "status": "pending",
+     "finishTime": 1796986020000,
+     "league": "法甲",
+     "odds": 1.42,
+     "time": "2026-12-13 00:15"
+    },
+    {
+     "matchNo": "周六015",
+     "teams": "曼城 vs 切尔西",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 58.4,
+     "status": "pending",
+     "finishTime": 1796986020000,
+     "league": "英超",
+     "odds": 1.62,
+     "time": "2026-12-13 01:30"
+    },
+    {
+     "matchNo": "周六018",
+     "teams": "科莫 vs 博洛尼亚",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 60,
+     "status": "pending",
+     "finishTime": 1796986020000,
+     "league": "意甲",
+     "odds": 1.57,
+     "time": "2026-12-13 03:45"
+    },
+    {
+     "matchNo": "周六019",
+     "teams": "吉维森特 vs 里斯本",
+     "pick": "客胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 59.1,
+     "status": "pending",
+     "finishTime": 1796986020000,
+     "league": "葡超",
+     "odds": 1.7,
+     "time": "2026-12-13 04:30"
+    },
+    {
+     "matchNo": "周日006",
+     "teams": "马竞 vs 巴伦西亚",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 72.9,
+     "status": "pending",
+     "finishTime": 1796986020000,
+     "league": "西甲",
+     "odds": 1.3,
+     "time": "2026-12-13 21:00"
+    }
+   ]
+  }
+ ]
 }
