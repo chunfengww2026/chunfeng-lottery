@@ -1,13 +1,7 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/12 11:49:52） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/12 14:52:42） */
 const MINGJIA_DATA = {
- "updated": "2026-12-12 11:49:52",
+ "updated": "2026-12-12 14:52:42",
  "list": [
-  {
-   "name": "万里挑一",
-   "cat": "快乐8",
-   "kw": "万里挑一 快乐8 字谜 参考图",
-   "imgs": []
-  },
   {
    "name": "桃子姐",
    "cat": "快乐8",
@@ -81,6 +75,12 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
+   "name": "名家精",
+   "cat": "双色球",
+   "kw": "名家精 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
    "name": "金手指",
    "cat": "双色球",
    "kw": "金手指 双色球 字谜 参考图",
@@ -102,18 +102,7 @@ const MINGJIA_DATA = {
    "name": "貂蝉杀",
    "cat": "双色球",
    "kw": "貂蝉杀 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/貂蝉杀/1.webp",
-     "size": 85666,
-     "src": "https://pic1.800820.net/tumi/20260626/8d529a35982b441597d811a0dd91c754.webp",
-     "page": "https://www.800820.cn/tuku/tkpic_419281.html",
-     "title": "貂蝉杀三蓝预测图 _双色球图库_天齐图库_天齐网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-10T04:29:49.131Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
@@ -156,36 +145,14 @@ const MINGJIA_DATA = {
    "name": "峨眉道姑",
    "cat": "双色球",
    "kw": "峨眉道姑 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/峨眉道姑/1.webp",
-     "size": 47442,
-     "src": "https://pic2.800820.net/tumi/20260316/144c7c9b3e1c4fc1b09f7d8c12bf3ed5.webp",
-     "page": "https://www.800820.cn/p/10865943.html",
-     "title": "双色球2026029期峨眉道姑杀蓝图迷_天齐网",
-     "issue": "2026029",
-     "verified": false,
-     "fetchedAt": "2026-12-10T05:27:53.957Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
    "name": "林黛玉",
    "cat": "双色球",
    "kw": "林黛玉 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/林黛玉/1.webp",
-     "size": 49624,
-     "src": "https://pic2.800820.net/tumi/20260324/a90dddb0cdfc4e53a83d9068cff59566.webp",
-     "page": "https://www.800820.net/p/10891942.html",
-     "title": "林黛玉26年033期双色球杀蓝号图迷_天齐网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-10T05:28:03.914Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
@@ -210,25 +177,8 @@ const MINGJIA_DATA = {
    "name": "司马迁",
    "cat": "双色球",
    "kw": "司马迁 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/司马迁/1.webp",
-     "size": 51472,
-     "src": "https://pic1.800820.net/tumi/20260415/37567476a2a241789a51fc9b95276df0.webp",
-     "page": "https://www.800820.cn/p/10957147.html",
-     "title": "司马迁26年042期双色球杀蓝球图谜_天齐网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-10T05:28:13.472Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
-  },
-  {
-   "name": "名家精",
-   "cat": "双色球",
-   "kw": "名家精 双色球 字谜 参考图",
-   "imgs": []
   },
   {
    "name": "鸭梨红",
@@ -523,14 +473,15 @@ const MINGJIA_DATA = {
    "cat": "快乐8",
    "kw": "金手指 快乐8 字谜 参考图",
    "imgs": []
+  },
+  {
+   "name": "万里挑一",
+   "cat": "快乐8",
+   "kw": "万里挑一 快乐8 字谜 参考图",
+   "imgs": []
   }
  ],
  "history": [
-  {
-   "at": "2026-12-8 12:00:01",
-   "names": 71,
-   "imgs": 0
-  },
   {
    "at": "2026-12-8 13:15:22",
    "names": 71,
@@ -645,6 +596,11 @@ const MINGJIA_DATA = {
    "at": "2026-12-12 11:49:52",
    "names": 71,
    "imgs": 8
+  },
+  {
+   "at": "2026-12-12 14:52:42",
+   "names": 71,
+   "imgs": 4
   }
  ],
  "bootstrapExpiresAt": null,
