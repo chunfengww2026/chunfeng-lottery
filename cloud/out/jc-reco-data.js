@@ -5,7 +5,93 @@
    rows[] 字段：code,time,league,home,away,pick,label,type,odds,conf,score,hit,result
    batches[].verdict：红 / 黑 / （空 = 还有比赛没打完） */
 const JC_RECO_DATA = {
- "updated": "2026-12-11 22:59",
+ "updated": "2026-12-12 11:19",
  "note": "竞彩推荐串存档（程序生成，勿手改）",
- "batches": []
+ "batches": [
+  {
+   "at": "2026-12-12 11:19",
+   "min": 58,
+   "rows": [
+    {
+     "code": "周六008",
+     "time": "2026-12-12 22:30",
+     "league": "德甲",
+     "home": "多特蒙德",
+     "away": "奥格斯堡",
+     "pick": "home",
+     "label": "主胜",
+     "type": "three",
+     "odds": 1.53,
+     "conf": 66.7,
+     "score": "",
+     "hit": null,
+     "result": ""
+    },
+    {
+     "code": "周六013",
+     "time": "2026-12-13 00:15",
+     "league": "法甲",
+     "home": "巴黎圣曼",
+     "away": "巴黎FC",
+     "pick": "home",
+     "label": "主胜",
+     "type": "three",
+     "odds": 1.44,
+     "conf": 65.1,
+     "score": "",
+     "hit": null,
+     "result": ""
+    },
+    {
+     "code": "周六015",
+     "time": "2026-12-13 01:30",
+     "league": "英超",
+     "home": "曼城",
+     "away": "切尔西",
+     "pick": "home",
+     "label": "主胜",
+     "type": "three",
+     "odds": 1.62,
+     "conf": 58.2,
+     "score": "",
+     "hit": null,
+     "result": ""
+    },
+    {
+     "code": "周六018",
+     "time": "2026-12-13 03:45",
+     "league": "意甲",
+     "home": "科莫",
+     "away": "博洛尼亚",
+     "pick": "home",
+     "label": "主胜",
+     "type": "three",
+     "odds": 1.62,
+     "conf": 59.4,
+     "score": "",
+     "hit": null,
+     "result": ""
+    },
+    {
+     "code": "周日006",
+     "time": "2026-12-13 21:00",
+     "league": "西甲",
+     "home": "马竞",
+     "away": "巴伦西亚",
+     "pick": "home",
+     "label": "主胜",
+     "type": "three",
+     "odds": 1.33,
+     "conf": 72.5,
+     "score": "",
+     "hit": null,
+     "result": ""
+    }
+   ],
+   "hit": null,
+   "miss": null,
+   "pending": 5,
+   "verdict": ""
+  }
+ ]
 };

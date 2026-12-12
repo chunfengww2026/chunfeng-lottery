@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-11 18:47",
+ "updated": "2026-12-12 11:19",
  "red": 0,
  "black": 0,
  "rate": "—",
  "unfinished": 1,
  "history": [
   {
-   "dateStr": "2026-12-11 18:47",
-   "finishTime": 1796986020000,
+   "dateStr": "2026-12-12 11:19",
+   "finishTime": 1797045540000,
    "verdict": "",
    "matches": [
     {
@@ -18,7 +18,7 @@
      "result": "pending",
      "confidence": 66.7,
      "status": "pending",
-     "finishTime": 1796986020000,
+     "finishTime": 1797045540000,
      "league": "德甲",
      "odds": 1.53,
      "time": "2026-12-12 22:30"
@@ -29,11 +29,11 @@
      "pick": "主胜",
      "score": "—",
      "result": "pending",
-     "confidence": 65.4,
+     "confidence": 65.1,
      "status": "pending",
-     "finishTime": 1796986020000,
+     "finishTime": 1797045540000,
      "league": "法甲",
-     "odds": 1.42,
+     "odds": 1.44,
      "time": "2026-12-13 00:15"
     },
     {
@@ -42,9 +42,9 @@
      "pick": "主胜",
      "score": "—",
      "result": "pending",
-     "confidence": 58.4,
+     "confidence": 58.2,
      "status": "pending",
-     "finishTime": 1796986020000,
+     "finishTime": 1797045540000,
      "league": "英超",
      "odds": 1.62,
      "time": "2026-12-13 01:30"
@@ -55,25 +55,12 @@
      "pick": "主胜",
      "score": "—",
      "result": "pending",
-     "confidence": 60,
+     "confidence": 59.4,
      "status": "pending",
-     "finishTime": 1796986020000,
+     "finishTime": 1797045540000,
      "league": "意甲",
-     "odds": 1.57,
+     "odds": 1.62,
      "time": "2026-12-13 03:45"
-    },
-    {
-     "matchNo": "周六019",
-     "teams": "吉维森特 vs 里斯本",
-     "pick": "客胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 59.1,
-     "status": "pending",
-     "finishTime": 1796986020000,
-     "league": "葡超",
-     "odds": 1.7,
-     "time": "2026-12-13 04:30"
     },
     {
      "matchNo": "周日006",
@@ -81,11 +68,11 @@
      "pick": "主胜",
      "score": "—",
      "result": "pending",
-     "confidence": 72.9,
+     "confidence": 72.5,
      "status": "pending",
-     "finishTime": 1796986020000,
+     "finishTime": 1797045540000,
      "league": "西甲",
-     "odds": 1.3,
+     "odds": 1.33,
      "time": "2026-12-13 21:00"
     }
    ]
