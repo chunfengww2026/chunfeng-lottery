@@ -2,9 +2,111 @@
    为什么需要：体彩「在售」列表只含还能买的比赛，一开完就消失，
    所以必须自己把打完的比赛存下来，已完场才不会永远是 0。 */
 const JC_HISTORY = {
- "updated": "2026-12-12 11:32",
+ "updated": "2026-12-12 17:26",
  "note": "竞彩已完场累积记录 —— 由 build-jc.mjs 自动维护，勿手改",
  "list": [
+  {
+   "code": "周六002",
+   "league": "澳超",
+   "home": "中央海岸",
+   "away": "布里斯班",
+   "time": "2026-12-12 14:00",
+   "score": "0:1",
+   "hc": null,
+   "asianIndex": {
+    "line": "平手",
+    "from": "live",
+    "handicap": 0,
+    "upSide": "home",
+    "upWater": 0.9,
+    "downWater": 0.9,
+    "openHandicap": 0.25,
+    "openUpWater": 0.87,
+    "openDownWater": 0.92,
+    "totalWater": 1.8,
+    "theoryUpPercent": "50.00",
+    "theoryDownPercent": "50.00",
+    "canWater": true,
+    "handicapChange": null,
+    "handicapChangeWhy": "初盘与即时的上盘方不是同一支球队（盘口跨了平手），升降不适用",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "odds": {
+    "home": 2.63,
+    "draw": 3.5,
+    "away": 2.55
+   },
+   "prob": {
+    "home": 35.9,
+    "draw": 27,
+    "away": 37.1
+   },
+   "pick": "away",
+   "pickLabel": "客胜",
+   "conf": 37.1,
+   "type": "unbeaten",
+   "result": "win",
+   "hit": true,
+   "matched": true,
+   "at": "2026-12-12 17:26"
+  },
+  {
+   "code": "周六001",
+   "league": "日职",
+   "home": "清水鼓动",
+   "away": "神户胜利",
+   "time": "2026-12-12 13:00",
+   "score": "3:2",
+   "hc": null,
+   "asianIndex": {
+    "line": "受平手/半球",
+    "from": "live",
+    "handicap": 0.25,
+    "upSide": "away",
+    "upWater": 0.9,
+    "downWater": 0.9,
+    "openHandicap": 0.5,
+    "openUpWater": 0.98,
+    "openDownWater": 0.83,
+    "totalWater": 1.8,
+    "theoryUpPercent": "50.00",
+    "theoryDownPercent": "50.00",
+    "canWater": true,
+    "handicapChange": {
+     "type": "降盘降水",
+     "initHandicap": 0.5,
+     "nowHandicap": 0.25,
+     "initUpWater": 0.98,
+     "nowUpWater": 0.9,
+     "initLine": "受半球",
+     "nowLine": "受平手/半球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "odds": {
+    "home": 3.25,
+    "draw": 3.4,
+    "away": 2.15
+   },
+   "prob": {
+    "home": 28.8,
+    "draw": 27.6,
+    "away": 43.6
+   },
+   "pick": "away",
+   "pickLabel": "客胜",
+   "conf": 43.6,
+   "type": "unbeaten",
+   "result": "lose",
+   "hit": false,
+   "matched": true,
+   "at": "2026-12-12 17:26"
+  },
   {
    "code": "周五007",
    "league": "英冠",
