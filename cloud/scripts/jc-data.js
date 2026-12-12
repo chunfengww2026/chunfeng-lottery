@@ -1,9 +1,9 @@
-/* 自动生成，请勿手动编辑 · 2026-12-12 11:04 */
+/* 自动生成，请勿手动编辑 · 2026-12-12 11:32 */
 const JC_DATA = {
- "updated": "2026-12-12 11:04",
+ "updated": "2026-12-12 11:32",
  "stat": {
-  "total": 29,
-  "upcoming": 29,
+  "total": 45,
+  "upcoming": 45,
   "live": 0,
   "finished": 0,
   "withScore": 0,
@@ -11,8 +11,8 @@ const JC_DATA = {
   "droppedOldFinished": 0
  },
  "filter": {
-  "officialGate": false,
-  "officialCodes": 0,
+  "officialGate": true,
+  "officialCodes": 45,
   "droppedNotOnSale": 0,
   "droppedOldFinished": 0,
   "finishedKeepHours": 24,
@@ -308,9 +308,9 @@ const JC_DATA = {
       "away": 0.87
      },
      "live": {
-      "home": 1,
+      "home": 1.03,
       "line": "受平手/半球",
-      "away": 0.8
+      "away": 0.78
      }
     },
     "europe": {
@@ -320,9 +320,9 @@ const JC_DATA = {
       "away": 2.1
      },
      "live": {
-      "home": 3.25,
-      "draw": 3.6,
-      "away": 2.1
+      "home": 3.4,
+      "draw": 3.7,
+      "away": 2.05
      }
     },
     "overunder": {
@@ -341,27 +341,27 @@ const JC_DATA = {
    "reco": {
     "pick": "away",
     "label": "客胜",
-    "confidence": 44.2,
+    "confidence": 44.7,
     "prob": {
-     "home": 30.1,
-     "draw": 25.8,
-     "away": 44.2
+     "home": 29.7,
+     "draw": 25.6,
+     "away": 44.7
     },
-    "clear": false,
-    "margin": 6.2,
+    "clear": true,
+    "margin": 5.2,
     "rqLine": "受平手/半球",
     "type": "three",
     "marketAnalysis": {
      "pick": "away",
      "label": "客胜",
      "prob": {
-      "home": 30.1,
-      "draw": 25.8,
-      "away": 44.2
+      "home": 29.7,
+      "draw": 25.6,
+      "away": 44.7
      },
-     "confidence": 44.2,
+     "confidence": 44.7,
      "signals": [
-      "初盘→即时：主胜-1.7pp / 平局+0.6pp / 客胜+1.1pp",
+      "初盘→即时：主胜-2.7pp / 平局+0.1pp / 客胜+2.6pp",
       "亚盘未变盘；水位只作辅助核对"
      ],
      "missing": [
@@ -372,9 +372,9 @@ const JC_DATA = {
      ],
      "risk": [],
      "ev": {
-      "home": -2.3,
-      "draw": -7.3,
-      "away": -7.3
+      "home": 1,
+      "draw": -5.3,
+      "away": -8.4
      },
      "handicap": null,
      "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
@@ -385,21 +385,21 @@ const JC_DATA = {
     "from": "live",
     "handicap": 0.25,
     "upSide": "away",
-    "upWater": 0.8,
-    "downWater": 1,
+    "upWater": 0.78,
+    "downWater": 1.03,
     "openHandicap": 0.25,
     "openUpWater": 0.87,
     "openDownWater": 0.92,
-    "totalWater": 1.8,
-    "theoryUpPercent": "55.56",
-    "theoryDownPercent": "44.44",
+    "totalWater": 1.81,
+    "theoryUpPercent": "56.91",
+    "theoryDownPercent": "43.09",
     "canWater": true,
     "handicapChange": {
      "type": "盘口水位无明显变化",
      "initHandicap": 0.25,
      "nowHandicap": 0.25,
      "initUpWater": 0.87,
-     "nowUpWater": 0.8,
+     "nowUpWater": 0.78,
      "initLine": "受平手/半球",
      "nowLine": "受平手/半球"
     },
@@ -533,6 +533,139 @@ const JC_DATA = {
      "nowUpWater": 0.98,
      "initLine": "半球",
      "nowLine": "半球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "upcoming",
+   "minute": 0,
+   "liveScore": null
+  },
+  {
+   "gid": "1414322",
+   "fid": "1414322",
+   "sid": "19826",
+   "code": "周一002",
+   "league": "意甲",
+   "round": "第15轮",
+   "time": "2026-12-15 03:45",
+   "handicap": "-1",
+   "home": {
+    "name": "尤文图斯",
+    "rank": 7
+   },
+   "away": {
+    "name": "蒙扎",
+    "rank": 14
+   },
+   "score": null,
+   "statusText": "- ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 0.88,
+      "line": "球半/两球",
+      "away": 0.98
+     },
+     "live": {
+      "home": 0.93,
+      "line": "一球/球半",
+      "away": 0.93
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 1.25,
+      "draw": 5.75,
+      "away": 11
+     },
+     "live": {
+      "home": 1.42,
+      "draw": 4.75,
+      "away": 7.5
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.93,
+      "over": 3,
+      "under": 0.93
+     },
+     "live": {
+      "line": 0.93,
+      "over": 2.5,
+      "under": 0.93
+     }
+    }
+   },
+   "reco": {
+    "pick": "home",
+    "label": "主胜",
+    "confidence": 70.4,
+    "prob": {
+     "home": 70.4,
+     "draw": 17.6,
+     "away": 12
+    },
+    "clear": true,
+    "margin": 4.8,
+    "rqLine": "一球/球半",
+    "type": "three",
+    "marketAnalysis": {
+     "pick": "home",
+     "label": "主胜",
+     "prob": {
+      "home": 70.4,
+      "draw": 17.6,
+      "away": 12
+     },
+     "confidence": 70.4,
+     "signals": [
+      "初盘→即时：主胜-7.9pp / 平局+3.8pp / 客胜+4.2pp",
+      "亚盘客队方向变深，水位下降"
+     ],
+     "missing": [
+      "威廉/立博/365同期初盘不足",
+      "同期凯利缺失",
+      "同场同期必发成交/购买热度缺失",
+      "同期机构分歧缺失"
+     ],
+     "risk": [
+      "欧亚方向不一致，谨慎"
+     ],
+     "ev": {
+      "home": -0.1,
+      "draw": -16.2,
+      "away": -10
+     },
+     "handicap": null,
+     "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
+    }
+   },
+   "asianIndex": {
+    "line": "一球/球半",
+    "from": "live",
+    "handicap": -1.25,
+    "upSide": "home",
+    "upWater": 0.93,
+    "downWater": 0.93,
+    "openHandicap": -1.75,
+    "openUpWater": 0.88,
+    "openDownWater": 0.98,
+    "totalWater": 1.86,
+    "theoryUpPercent": "50.00",
+    "theoryDownPercent": "50.00",
+    "canWater": true,
+    "handicapChange": {
+     "type": "升盘升水",
+     "initHandicap": -1.75,
+     "nowHandicap": -1.25,
+     "initUpWater": 0.88,
+     "nowUpWater": 0.93,
+     "initLine": "球半/两球",
+     "nowLine": "一球/球半"
     },
     "handicapChangeWhy": "",
     "fundUp": null,
@@ -806,6 +939,137 @@ const JC_DATA = {
    "liveScore": null
   },
   {
+   "gid": "1416986",
+   "fid": "1416986",
+   "sid": "19882",
+   "code": "周一003",
+   "league": "法乙",
+   "round": "第15轮",
+   "time": "2026-12-15 03:45",
+   "handicap": null,
+   "home": {
+    "name": "索肖",
+    "rank": 16
+   },
+   "away": {
+    "name": "蒙彼利埃",
+    "rank": 3
+   },
+   "score": null,
+   "statusText": "- ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 1.03,
+      "line": "受平手/半球",
+      "away": 0.78
+     },
+     "live": {
+      "home": 0.8,
+      "line": "受半球",
+      "away": 1
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 3.3,
+      "draw": 3.2,
+      "away": 2
+     },
+     "live": {
+      "home": 3.5,
+      "draw": 3.1,
+      "away": 1.91
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.85,
+      "over": 2.5,
+      "under": 0.95
+     },
+     "live": {
+      "line": 1,
+      "over": 2.5,
+      "under": 0.8
+     }
+    }
+   },
+   "reco": {
+    "pick": "away",
+    "label": "客胜",
+    "confidence": 45.3,
+    "prob": {
+     "home": 26.5,
+     "draw": 28.2,
+     "away": 45.3
+    },
+    "clear": true,
+    "margin": 13.2,
+    "rqLine": "受半球",
+    "type": "three",
+    "marketAnalysis": {
+     "pick": "away",
+     "label": "客胜",
+     "prob": {
+      "home": 26.5,
+      "draw": 28.2,
+      "away": 45.3
+     },
+     "confidence": 45.3,
+     "signals": [
+      "初盘→即时：主胜-1.9pp / 平局+0.5pp / 客胜+1.4pp",
+      "亚盘客队方向变深，水位上升"
+     ],
+     "missing": [
+      "威廉/立博/365同期初盘不足",
+      "同期凯利缺失",
+      "同场同期必发成交/购买热度缺失",
+      "同期机构分歧缺失"
+     ],
+     "risk": [],
+     "ev": {
+      "home": -7.3,
+      "draw": -12.6,
+      "away": -13.4
+     },
+     "handicap": null,
+     "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
+    }
+   },
+   "asianIndex": {
+    "line": "受半球",
+    "from": "live",
+    "handicap": 0.5,
+    "upSide": "away",
+    "upWater": 1,
+    "downWater": 0.8,
+    "openHandicap": 0.25,
+    "openUpWater": 0.78,
+    "openDownWater": 1.03,
+    "totalWater": 1.8,
+    "theoryUpPercent": "44.44",
+    "theoryDownPercent": "55.56",
+    "canWater": false,
+    "handicapChange": {
+     "type": "升盘升水",
+     "initHandicap": 0.25,
+     "nowHandicap": 0.5,
+     "initUpWater": 0.78,
+     "nowUpWater": 1,
+     "initLine": "受平手/半球",
+     "nowLine": "受半球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "upcoming",
+   "minute": 0,
+   "liveScore": null
+  },
+  {
    "gid": "1450875",
    "fid": "1450875",
    "sid": "20046",
@@ -844,8 +1108,8 @@ const JC_DATA = {
       "away": 4.1
      },
      "live": {
-      "home": 2.1,
-      "draw": 4,
+      "home": 2.05,
+      "draw": 3.9,
       "away": 3
      }
     },
@@ -856,36 +1120,36 @@ const JC_DATA = {
       "under": 0.87
      },
      "live": {
-      "line": 1,
+      "line": 0.98,
       "over": 3,
-      "under": 0.8
+      "under": 0.83
      }
     }
    },
    "reco": {
     "pick": "home",
     "label": "主胜",
-    "confidence": 51.3,
+    "confidence": 51.4,
     "prob": {
-     "home": 51.3,
-     "draw": 23,
-     "away": 25.7
+     "home": 51.4,
+     "draw": 23.1,
+     "away": 25.6
     },
-    "clear": false,
-    "margin": 6,
+    "clear": true,
+    "margin": 7.8,
     "rqLine": "平手/半球",
     "type": "three",
     "marketAnalysis": {
      "pick": "home",
      "label": "主胜",
      "prob": {
-      "home": 51.3,
-      "draw": 23,
-      "away": 25.7
+      "home": 51.4,
+      "draw": 23.1,
+      "away": 25.6
      },
-     "confidence": 51.3,
+     "confidence": 51.4,
      "signals": [
-      "初盘→即时：主胜-9.7pp / 平局+0.9pp / 客胜+8.8pp",
+      "初盘→即时：主胜-9.4pp / 平局+1.1pp / 客胜+8.3pp",
       "亚盘客队方向变深，水位上升"
      ],
      "missing": [
@@ -896,9 +1160,9 @@ const JC_DATA = {
      ],
      "risk": [],
      "ev": {
-      "home": 7.7,
-      "draw": -8,
-      "away": -22.8
+      "home": 5.3,
+      "draw": -10.1,
+      "away": -23.3
      },
      "handicap": null,
      "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
@@ -1068,6 +1332,260 @@ const JC_DATA = {
    "liveScore": null
   },
   {
+   "gid": "1420500",
+   "fid": "1420500",
+   "sid": "19906",
+   "code": "周一004",
+   "league": "英超",
+   "round": "第15轮",
+   "time": "2026-12-15 04:00",
+   "handicap": null,
+   "home": {
+    "name": "赫尔城",
+    "rank": 9
+   },
+   "away": {
+    "name": "热刺",
+    "rank": 10
+   },
+   "score": null,
+   "statusText": "- ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 1,
+      "line": "受半球/一球",
+      "away": 0.85
+     },
+     "live": {
+      "home": 0.8,
+      "line": "受半球/一球",
+      "away": 1.05
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 4.75,
+      "draw": 3.9,
+      "away": 1.65
+     },
+     "live": {
+      "home": 4.5,
+      "draw": 3.6,
+      "away": 1.8
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.85,
+      "over": 2.5,
+      "under": 1
+     },
+     "live": {
+      "line": 0.98,
+      "over": 2.5,
+      "under": 0.88
+     }
+    }
+   },
+   "reco": {
+    "pick": "away",
+    "label": "客胜",
+    "confidence": 55.1,
+    "prob": {
+     "home": 20.1,
+     "draw": 24.7,
+     "away": 55.1
+    },
+    "clear": true,
+    "margin": 5.6,
+    "rqLine": "受半球/一球",
+    "type": "three",
+    "marketAnalysis": {
+     "pick": "away",
+     "label": "客胜",
+     "prob": {
+      "home": 20.1,
+      "draw": 24.7,
+      "away": 55.1
+     },
+     "confidence": 55.1,
+     "signals": [
+      "初盘→即时：主胜+1.4pp / 平局+2.4pp / 客胜-3.9pp",
+      "亚盘未变盘；水位只作辅助核对"
+     ],
+     "missing": [
+      "威廉/立博/365同期初盘不足",
+      "同期凯利缺失",
+      "同场同期必发成交/购买热度缺失",
+      "同期机构分歧缺失"
+     ],
+     "risk": [],
+     "ev": {
+      "home": -9.5,
+      "draw": -10.9,
+      "away": -0.8
+     },
+     "handicap": null,
+     "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
+    }
+   },
+   "asianIndex": {
+    "line": "受半球/一球",
+    "from": "live",
+    "handicap": 0.75,
+    "upSide": "away",
+    "upWater": 1.05,
+    "downWater": 0.8,
+    "openHandicap": 0.75,
+    "openUpWater": 0.85,
+    "openDownWater": 1,
+    "totalWater": 1.85,
+    "theoryUpPercent": "43.24",
+    "theoryDownPercent": "56.76",
+    "canWater": true,
+    "handicapChange": {
+     "type": "盘口水位无明显变化",
+     "initHandicap": 0.75,
+     "nowHandicap": 0.75,
+     "initUpWater": 0.85,
+     "nowUpWater": 1.05,
+     "initLine": "受半球/一球",
+     "nowLine": "受半球/一球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "upcoming",
+   "minute": 0,
+   "liveScore": null
+  },
+  {
+   "gid": "1426192",
+   "fid": "1426192",
+   "sid": "19935",
+   "code": "周六005",
+   "league": "英冠",
+   "round": "第21轮",
+   "time": "2026-12-12 20:30",
+   "handicap": null,
+   "home": {
+    "name": "斯托克城",
+    "rank": 4
+   },
+   "away": {
+    "name": "西布罗姆",
+    "rank": 3
+   },
+   "score": null,
+   "statusText": "- ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 0.88,
+      "line": "平手",
+      "away": 0.98
+     },
+     "live": {
+      "home": 0.78,
+      "line": "受平手/半球",
+      "away": 1.1
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 2.55,
+      "draw": 3.25,
+      "away": 2.63
+     },
+     "live": {
+      "home": 2.9,
+      "draw": 3.2,
+      "away": 2.5
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 1,
+      "over": 2.5,
+      "under": 0.8
+     },
+     "live": {
+      "line": 0.98,
+      "over": 2,
+      "under": 0.88
+     }
+    }
+   },
+   "reco": {
+    "pick": "away",
+    "label": "客胜",
+    "confidence": 36.1,
+    "prob": {
+     "home": 35,
+     "draw": 28.9,
+     "away": 36.1
+    },
+    "clear": false,
+    "margin": 5.7,
+    "rqLine": "受平手/半球",
+    "type": "three",
+    "marketAnalysis": {
+     "pick": "away",
+     "label": "客胜",
+     "prob": {
+      "home": 35,
+      "draw": 28.9,
+      "away": 36.1
+     },
+     "confidence": 36.1,
+     "signals": [
+      "初盘→即时：主胜-3.7pp / 平局+1.1pp / 客胜+2.6pp",
+      "亚盘客队方向变深，水位上升"
+     ],
+     "missing": [
+      "威廉/立博/365同期初盘不足",
+      "同期凯利缺失",
+      "同场同期必发成交/购买热度缺失",
+      "同期机构分歧缺失"
+     ],
+     "risk": [],
+     "ev": {
+      "home": 1.5,
+      "draw": -7.6,
+      "away": -9.7
+     },
+     "handicap": null,
+     "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
+    }
+   },
+   "asianIndex": {
+    "line": "受平手/半球",
+    "from": "live",
+    "handicap": 0.25,
+    "upSide": "away",
+    "upWater": 1.1,
+    "downWater": 0.78,
+    "openHandicap": 0,
+    "openUpWater": 0.88,
+    "openDownWater": 0.98,
+    "totalWater": 1.8800000000000001,
+    "theoryUpPercent": "41.49",
+    "theoryDownPercent": "58.51",
+    "canWater": true,
+    "handicapChange": null,
+    "handicapChangeWhy": "初盘与即时的上盘方不是同一支球队（盘口跨了平手），升降不适用",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "upcoming",
+   "minute": 0,
+   "liveScore": null
+  },
+  {
    "gid": "1414331",
    "fid": "1414331",
    "sid": "19826",
@@ -1199,6 +1717,137 @@ const JC_DATA = {
    "liveScore": null
   },
   {
+   "gid": "1428285",
+   "fid": "1428285",
+   "sid": "19947",
+   "code": "周一005",
+   "league": "西甲",
+   "round": "第16轮",
+   "time": "2026-12-15 04:00",
+   "handicap": null,
+   "home": {
+    "name": "西班牙人",
+    "rank": 14
+   },
+   "away": {
+    "name": "塞尔塔",
+    "rank": 16
+   },
+   "score": null,
+   "statusText": "- ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 1,
+      "line": "平手",
+      "away": 0.85
+     },
+     "live": {
+      "home": 0.83,
+      "line": "平手",
+      "away": 1.03
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 2.7,
+      "draw": 3.25,
+      "away": 2.55
+     },
+     "live": {
+      "home": 2.6,
+      "draw": 3.2,
+      "away": 2.8
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.8,
+      "over": 2,
+      "under": 1.05
+     },
+     "live": {
+      "line": 0.9,
+      "over": 2,
+      "under": 0.95
+     }
+    }
+   },
+   "reco": {
+    "pick": "away",
+    "label": "客胜",
+    "confidence": 35.7,
+    "prob": {
+     "home": 35.3,
+     "draw": 29.1,
+     "away": 35.7
+    },
+    "clear": false,
+    "margin": 5.4,
+    "rqLine": "平手",
+    "type": "three",
+    "marketAnalysis": {
+     "pick": "away",
+     "label": "客胜",
+     "prob": {
+      "home": 35.3,
+      "draw": 29.1,
+      "away": 35.7
+     },
+     "confidence": 35.7,
+     "signals": [
+      "初盘→即时：主胜+1.9pp / 平局+0.9pp / 客胜-2.8pp",
+      "亚盘未变盘；水位只作辅助核对"
+     ],
+     "missing": [
+      "威廉/立博/365同期初盘不足",
+      "同期凯利缺失",
+      "同场同期必发成交/购买热度缺失",
+      "同期机构分歧缺失"
+     ],
+     "risk": [],
+     "ev": {
+      "home": -8.3,
+      "draw": -7,
+      "away": -0.1
+     },
+     "handicap": null,
+     "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
+    }
+   },
+   "asianIndex": {
+    "line": "平手",
+    "from": "live",
+    "handicap": 0,
+    "upSide": "home",
+    "upWater": 0.83,
+    "downWater": 1.03,
+    "openHandicap": 0,
+    "openUpWater": 1,
+    "openDownWater": 0.85,
+    "totalWater": 1.8599999999999999,
+    "theoryUpPercent": "55.38",
+    "theoryDownPercent": "44.62",
+    "canWater": true,
+    "handicapChange": {
+     "type": "盘口水位无明显变化",
+     "initHandicap": 0,
+     "nowHandicap": 0,
+     "initUpWater": 1,
+     "nowUpWater": 0.83,
+     "initLine": "平手",
+     "nowLine": "平手"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "upcoming",
+   "minute": 0,
+   "liveScore": null
+  },
+  {
    "gid": "1428286",
    "fid": "1428286",
    "sid": "19947",
@@ -1249,9 +1898,9 @@ const JC_DATA = {
       "under": 1
      },
      "live": {
-      "line": 0.9,
+      "line": 0.88,
       "over": 2.5,
-      "under": 0.95
+      "under": 0.98
      }
     }
    },
@@ -1450,6 +2099,137 @@ const JC_DATA = {
      "nowUpWater": 0.98,
      "initLine": "球半/两球",
      "nowLine": "球半"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "upcoming",
+   "minute": 0,
+   "liveScore": null
+  },
+  {
+   "gid": "1438233",
+   "fid": "1438233",
+   "sid": "19987",
+   "code": "周一006",
+   "league": "葡超",
+   "round": "第14轮",
+   "time": "2026-12-15 04:15",
+   "handicap": "-1",
+   "home": {
+    "name": "本菲卡",
+    "rank": 2
+   },
+   "away": {
+    "name": "布拉加",
+    "rank": 7
+   },
+   "score": null,
+   "statusText": "- ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 1.03,
+      "line": "球半",
+      "away": 0.83
+     },
+     "live": {
+      "home": 1,
+      "line": "一球/球半",
+      "away": 0.85
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 1.35,
+      "draw": 4.5,
+      "away": 7
+     },
+     "live": {
+      "home": 1.45,
+      "draw": 4.33,
+      "away": 7
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.83,
+      "over": 3,
+      "under": 1.03
+     },
+     "live": {
+      "line": 0.98,
+      "over": 3,
+      "under": 0.88
+     }
+    }
+   },
+   "reco": {
+    "pick": "home",
+    "label": "主胜",
+    "confidence": 66.2,
+    "prob": {
+     "home": 66.2,
+     "draw": 20.7,
+     "away": 13.1
+    },
+    "clear": true,
+    "margin": 6.3,
+    "rqLine": "一球/球半",
+    "type": "three",
+    "marketAnalysis": {
+     "pick": "home",
+     "label": "主胜",
+     "prob": {
+      "home": 66.2,
+      "draw": 20.7,
+      "away": 13.1
+     },
+     "confidence": 66.2,
+     "signals": [
+      "初盘→即时：主胜-2.1pp / 平局+1.6pp / 客胜+0.5pp",
+      "亚盘客队方向变深，水位上升"
+     ],
+     "missing": [
+      "威廉/立博/365同期初盘不足",
+      "同期凯利缺失",
+      "同场同期必发成交/购买热度缺失",
+      "同期机构分歧缺失"
+     ],
+     "risk": [],
+     "ev": {
+      "home": -4,
+      "draw": -10.5,
+      "away": -8.3
+     },
+     "handicap": null,
+     "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
+    }
+   },
+   "asianIndex": {
+    "line": "一球/球半",
+    "from": "live",
+    "handicap": -1.25,
+    "upSide": "home",
+    "upWater": 1,
+    "downWater": 0.85,
+    "openHandicap": -1.5,
+    "openUpWater": 1.03,
+    "openDownWater": 0.83,
+    "totalWater": 1.85,
+    "theoryUpPercent": "45.95",
+    "theoryDownPercent": "54.05",
+    "canWater": true,
+    "handicapChange": {
+     "type": "升盘降水",
+     "initHandicap": -1.5,
+     "nowHandicap": -1.25,
+     "initUpWater": 1.03,
+     "nowUpWater": 1,
+     "initLine": "球半",
+     "nowLine": "一球/球半"
     },
     "handicapChangeWhy": "",
     "fundUp": null,
@@ -1856,6 +2636,137 @@ const JC_DATA = {
    "liveScore": null
   },
   {
+   "gid": "1420491",
+   "fid": "1420491",
+   "sid": "19906",
+   "code": "周日008",
+   "league": "英超",
+   "round": "第15轮",
+   "time": "2026-12-13 22:00",
+   "handicap": "-1",
+   "home": {
+    "name": "阿森纳",
+    "rank": 1
+   },
+   "away": {
+    "name": "伯恩茅斯",
+    "rank": 8
+   },
+   "score": null,
+   "statusText": "- ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 0.85,
+      "line": "一球",
+      "away": 1
+     },
+     "live": {
+      "home": 1.05,
+      "line": "一球",
+      "away": 0.8
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 1.5,
+      "draw": 4.1,
+      "away": 6
+     },
+     "live": {
+      "home": 1.62,
+      "draw": 3.9,
+      "away": 5.75
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 1,
+      "over": 2.5,
+      "under": 0.85
+     },
+     "live": {
+      "line": 1,
+      "over": 2.5,
+      "under": 0.85
+     }
+    }
+   },
+   "reco": {
+    "pick": "home",
+    "label": "主胜",
+    "confidence": 60.8,
+    "prob": {
+     "home": 60.8,
+     "draw": 23.3,
+     "away": 15.9
+    },
+    "clear": true,
+    "margin": 4.8,
+    "rqLine": "一球",
+    "type": "three",
+    "marketAnalysis": {
+     "pick": "home",
+     "label": "主胜",
+     "prob": {
+      "home": 60.8,
+      "draw": 23.3,
+      "away": 15.9
+     },
+     "confidence": 60.8,
+     "signals": [
+      "初盘→即时：主胜-3.0pp / 平局+1.8pp / 客胜+1.1pp",
+      "亚盘未变盘；水位只作辅助核对"
+     ],
+     "missing": [
+      "威廉/立博/365同期初盘不足",
+      "同期凯利缺失",
+      "同场同期必发成交/购买热度缺失",
+      "同期机构分歧缺失"
+     ],
+     "risk": [],
+     "ev": {
+      "home": -1.4,
+      "draw": -9.2,
+      "away": -8.8
+     },
+     "handicap": null,
+     "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
+    }
+   },
+   "asianIndex": {
+    "line": "一球",
+    "from": "live",
+    "handicap": -1,
+    "upSide": "home",
+    "upWater": 1.05,
+    "downWater": 0.8,
+    "openHandicap": -1,
+    "openUpWater": 0.85,
+    "openDownWater": 1,
+    "totalWater": 1.85,
+    "theoryUpPercent": "43.24",
+    "theoryDownPercent": "56.76",
+    "canWater": true,
+    "handicapChange": {
+     "type": "盘口水位无明显变化",
+     "initHandicap": -1,
+     "nowHandicap": -1,
+     "initUpWater": 0.85,
+     "nowUpWater": 1.05,
+     "initLine": "一球",
+     "nowLine": "一球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "upcoming",
+   "minute": 0,
+   "liveScore": null
+  },
+  {
    "gid": "1428511",
    "fid": "1428511",
    "sid": "19951",
@@ -1987,6 +2898,129 @@ const JC_DATA = {
    "liveScore": null
   },
   {
+   "gid": "1420508",
+   "fid": "1420508",
+   "sid": "19906",
+   "code": "周日009",
+   "league": "英超",
+   "round": "第15轮",
+   "time": "2026-12-13 22:00",
+   "handicap": null,
+   "home": {
+    "name": "桑德兰",
+    "rank": 18
+   },
+   "away": {
+    "name": "诺丁汉",
+    "rank": 15
+   },
+   "score": null,
+   "statusText": "- ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 1,
+      "line": "平手",
+      "away": 0.85
+     },
+     "live": {
+      "home": 1.05,
+      "line": "受平手/半球",
+      "away": 0.8
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 2.55,
+      "draw": 3.25,
+      "away": 2.7
+     },
+     "live": {
+      "home": 3.8,
+      "draw": 3.1,
+      "away": 2.15
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 1.05,
+      "over": 2.5,
+      "under": 0.8
+     },
+     "live": {
+      "line": 0.8,
+      "over": 2,
+      "under": 1.05
+     }
+    }
+   },
+   "reco": {
+    "pick": "away",
+    "label": "客胜",
+    "confidence": 40,
+    "prob": {
+     "home": 30.6,
+     "draw": 29.4,
+     "away": 40
+    },
+    "clear": false,
+    "margin": 5.1,
+    "rqLine": "受平手/半球",
+    "type": "three",
+    "marketAnalysis": {
+     "pick": "away",
+     "label": "客胜",
+     "prob": {
+      "home": 30.6,
+      "draw": 29.4,
+      "away": 40
+     },
+     "confidence": 40,
+     "signals": [
+      "初盘→即时：主胜-11.6pp / 平局+1.9pp / 客胜+9.7pp",
+      "亚盘客队方向变深，水位下降"
+     ],
+     "missing": [
+      "威廉/立博/365同期初盘不足",
+      "同期凯利缺失",
+      "同场同期必发成交/购买热度缺失",
+      "同期机构分歧缺失"
+     ],
+     "risk": [],
+     "ev": {
+      "home": 16.2,
+      "draw": -8.8,
+      "away": -14
+     },
+     "handicap": null,
+     "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
+    }
+   },
+   "asianIndex": {
+    "line": "受平手/半球",
+    "from": "live",
+    "handicap": 0.25,
+    "upSide": "away",
+    "upWater": 0.8,
+    "downWater": 1.05,
+    "openHandicap": 0,
+    "openUpWater": 1,
+    "openDownWater": 0.85,
+    "totalWater": 1.85,
+    "theoryUpPercent": "56.76",
+    "theoryDownPercent": "43.24",
+    "canWater": true,
+    "handicapChange": null,
+    "handicapChangeWhy": "初盘与即时的上盘方不是同一支球队（盘口跨了平手），升降不适用",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "upcoming",
+   "minute": 0,
+   "liveScore": null
+  },
+  {
    "gid": "1420502",
    "fid": "1420502",
    "sid": "19906",
@@ -2013,9 +3047,9 @@ const JC_DATA = {
       "away": 0.93
      },
      "live": {
-      "home": 0.85,
+      "home": 0.83,
       "line": "受半球",
-      "away": 1
+      "away": 1.03
      }
     },
     "europe": {
@@ -2090,21 +3124,21 @@ const JC_DATA = {
     "from": "live",
     "handicap": 0.5,
     "upSide": "away",
-    "upWater": 1,
-    "downWater": 0.85,
+    "upWater": 1.03,
+    "downWater": 0.83,
     "openHandicap": 0.25,
     "openUpWater": 0.93,
     "openDownWater": 0.93,
-    "totalWater": 1.85,
-    "theoryUpPercent": "45.95",
-    "theoryDownPercent": "54.05",
+    "totalWater": 1.8599999999999999,
+    "theoryUpPercent": "44.62",
+    "theoryDownPercent": "55.38",
     "canWater": false,
     "handicapChange": {
      "type": "升盘升水",
      "initHandicap": 0.25,
      "nowHandicap": 0.5,
      "initUpWater": 0.93,
-     "nowUpWater": 1,
+     "nowUpWater": 1.03,
      "initLine": "受平手/半球",
      "nowLine": "受半球"
     },
@@ -2279,9 +3313,9 @@ const JC_DATA = {
       "away": 2.25
      },
      "live": {
-      "home": 3.1,
-      "draw": 3.5,
-      "away": 2.25
+      "home": 3.25,
+      "draw": 3.4,
+      "away": 2.2
      }
     },
     "overunder": {
@@ -2291,36 +3325,36 @@ const JC_DATA = {
       "under": 1.03
      },
      "live": {
-      "line": 1.03,
+      "line": 0.83,
       "over": 2.5,
-      "under": 0.83
+      "under": 1.03
      }
     }
    },
    "reco": {
     "pick": "away",
     "label": "客胜",
-    "confidence": 41.6,
+    "confidence": 41.9,
     "prob": {
-     "home": 31.6,
-     "draw": 26.8,
-     "away": 41.6
+     "home": 31,
+     "draw": 27,
+     "away": 41.9
     },
     "clear": false,
-    "margin": 5.3,
+    "margin": 5.6,
     "rqLine": "受平手/半球",
     "type": "three",
     "marketAnalysis": {
      "pick": "away",
      "label": "客胜",
      "prob": {
-      "home": 31.6,
-      "draw": 26.8,
-      "away": 41.6
+      "home": 31,
+      "draw": 27,
+      "away": 41.9
      },
-     "confidence": 41.6,
+     "confidence": 41.9,
      "signals": [
-      "初盘→即时：主胜-1.4pp / 平局+0.6pp / 客胜+0.9pp",
+      "初盘→即时：主胜-2.9pp / 平局+1.3pp / 客胜+1.7pp",
       "亚盘未变盘；水位只作辅助核对"
      ],
      "missing": [
@@ -2331,9 +3365,9 @@ const JC_DATA = {
      ],
      "risk": [],
      "ev": {
-      "home": -2.1,
-      "draw": -6.3,
-      "away": -6.3
+      "home": 0.9,
+      "draw": -8.1,
+      "away": -7.7
      },
      "handicap": null,
      "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
@@ -2361,6 +3395,137 @@ const JC_DATA = {
      "nowUpWater": 0.93,
      "initLine": "受平手/半球",
      "nowLine": "受平手/半球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "upcoming",
+   "minute": 0,
+   "liveScore": null
+  },
+  {
+   "gid": "1428501",
+   "fid": "1428501",
+   "sid": "19951",
+   "code": "周日011",
+   "league": "德甲",
+   "round": "第13轮",
+   "time": "2026-12-13 22:30",
+   "handicap": "-1",
+   "home": {
+    "name": "美因茨",
+    "rank": 9
+   },
+   "away": {
+    "name": "弗赖堡",
+    "rank": 4
+   },
+   "score": null,
+   "statusText": "- ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 1.05,
+      "line": "平手/半球",
+      "away": 0.8
+     },
+     "live": {
+      "home": 1.1,
+      "line": "平手/半球",
+      "away": 0.78
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 2.3,
+      "draw": 3.7,
+      "away": 2.75
+     },
+     "live": {
+      "home": 2.35,
+      "draw": 3.5,
+      "away": 2.9
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.85,
+      "over": 3,
+      "under": 1
+     },
+     "live": {
+      "line": 0.93,
+      "over": 2.5,
+      "under": 0.93
+     }
+    }
+   },
+   "reco": {
+    "pick": "home",
+    "label": "主胜",
+    "confidence": 40.5,
+    "prob": {
+     "home": 40.5,
+     "draw": 25.9,
+     "away": 33.5
+    },
+    "clear": false,
+    "margin": 5.6,
+    "rqLine": "平手/半球",
+    "type": "three",
+    "marketAnalysis": {
+     "pick": "home",
+     "label": "主胜",
+     "prob": {
+      "home": 40.5,
+      "draw": 25.9,
+      "away": 33.5
+     },
+     "confidence": 40.5,
+     "signals": [
+      "初盘→即时：主胜-0.4pp / 平局+1.8pp / 客胜-1.4pp",
+      "亚盘未变盘；水位只作辅助核对"
+     ],
+     "missing": [
+      "威廉/立博/365同期初盘不足",
+      "同期凯利缺失",
+      "同场同期必发成交/购买热度缺失",
+      "同期机构分歧缺失"
+     ],
+     "risk": [],
+     "ev": {
+      "home": -4.7,
+      "draw": -9.3,
+      "away": -2.7
+     },
+     "handicap": null,
+     "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
+    }
+   },
+   "asianIndex": {
+    "line": "平手/半球",
+    "from": "live",
+    "handicap": -0.25,
+    "upSide": "home",
+    "upWater": 1.1,
+    "downWater": 0.78,
+    "openHandicap": -0.25,
+    "openUpWater": 1.05,
+    "openDownWater": 0.8,
+    "totalWater": 1.8800000000000001,
+    "theoryUpPercent": "41.49",
+    "theoryDownPercent": "58.51",
+    "canWater": true,
+    "handicapChange": {
+     "type": "盘口水位无明显变化",
+     "initHandicap": -0.25,
+     "nowHandicap": -0.25,
+     "initUpWater": 1.05,
+     "nowUpWater": 1.1,
+     "initLine": "平手/半球",
+     "nowLine": "平手/半球"
     },
     "handicapChangeWhy": "",
     "fundUp": null,
@@ -2686,9 +3851,9 @@ const JC_DATA = {
       "under": 0.93
      },
      "live": {
-      "line": 0.98,
+      "line": 0.95,
       "over": 3,
-      "under": 0.88
+      "under": 0.9
      }
     }
    },
@@ -2889,6 +4054,260 @@ const JC_DATA = {
      "nowLine": "平手/半球"
     },
     "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "upcoming",
+   "minute": 0,
+   "liveScore": null
+  },
+  {
+   "gid": "2297226",
+   "fid": "2297226",
+   "sid": "20165",
+   "code": "周六014",
+   "league": "世洲际杯",
+   "round": "半决赛",
+   "time": "2026-12-13 01:00",
+   "handicap": "-1",
+   "home": {
+    "name": "帕梅拉斯",
+    "rank": null
+   },
+   "away": {
+    "name": "马姆洛迪",
+    "rank": null
+   },
+   "score": null,
+   "statusText": "- ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 0.95,
+      "line": "一球/球半",
+      "away": 0.85
+     },
+     "live": {
+      "home": 1.03,
+      "line": "一球/球半",
+      "away": 0.78
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 1.44,
+      "draw": 4.5,
+      "away": 6.5
+     },
+     "live": {
+      "home": 1.48,
+      "draw": 4.2,
+      "away": 7
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.8,
+      "over": 2.5,
+      "under": 1
+     },
+     "live": {
+      "line": 0.95,
+      "over": 2.5,
+      "under": 0.85
+     }
+    }
+   },
+   "reco": {
+    "pick": "home",
+    "label": "主胜",
+    "confidence": 64.5,
+    "prob": {
+     "home": 64.5,
+     "draw": 21.4,
+     "away": 14.1
+    },
+    "clear": true,
+    "margin": 5.7,
+    "rqLine": "一球/球半",
+    "type": "three",
+    "marketAnalysis": {
+     "pick": "home",
+     "label": "主胜",
+     "prob": {
+      "home": 64.5,
+      "draw": 21.4,
+      "away": 14.1
+     },
+     "confidence": 64.5,
+     "signals": [
+      "初盘→即时：主胜-0.9pp / 平局+1.8pp / 客胜-0.9pp",
+      "亚盘未变盘；水位只作辅助核对"
+     ],
+     "missing": [
+      "威廉/立博/365同期初盘不足",
+      "同期凯利缺失",
+      "同场同期必发成交/购买热度缺失",
+      "同期机构分歧缺失"
+     ],
+     "risk": [],
+     "ev": {
+      "home": -4.5,
+      "draw": -10.2,
+      "away": -1.5
+     },
+     "handicap": null,
+     "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
+    }
+   },
+   "asianIndex": {
+    "line": "一球/球半",
+    "from": "live",
+    "handicap": -1.25,
+    "upSide": "home",
+    "upWater": 1.03,
+    "downWater": 0.78,
+    "openHandicap": -1.25,
+    "openUpWater": 0.95,
+    "openDownWater": 0.85,
+    "totalWater": 1.81,
+    "theoryUpPercent": "43.09",
+    "theoryDownPercent": "56.91",
+    "canWater": true,
+    "handicapChange": {
+     "type": "盘口水位无明显变化",
+     "initHandicap": -1.25,
+     "nowHandicap": -1.25,
+     "initUpWater": 0.95,
+     "nowUpWater": 1.03,
+     "initLine": "一球/球半",
+     "nowLine": "一球/球半"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "upcoming",
+   "minute": 0,
+   "liveScore": null
+  },
+  {
+   "gid": "1364390",
+   "fid": "1364390",
+   "sid": "19507",
+   "code": "周日014",
+   "league": "挪超",
+   "round": "第30轮",
+   "time": "2026-12-14 00:00",
+   "handicap": null,
+   "home": {
+    "name": "利勒斯特",
+    "rank": 4
+   },
+   "away": {
+    "name": "特罗姆瑟",
+    "rank": 5
+   },
+   "score": null,
+   "statusText": "- ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 0.9,
+      "line": "平手",
+      "away": 0.9
+     },
+     "live": {
+      "home": 0.78,
+      "line": "受平手/半球",
+      "away": 1.03
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 2.45,
+      "draw": 3.6,
+      "away": 2.45
+     },
+     "live": {
+      "home": 2.7,
+      "draw": 3.7,
+      "away": 2.38
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.9,
+      "over": 3,
+      "under": 0.9
+     },
+     "live": {
+      "line": 0.88,
+      "over": 3,
+      "under": 0.93
+     }
+    }
+   },
+   "reco": {
+    "pick": "away",
+    "label": "客胜",
+    "confidence": 38.1,
+    "prob": {
+     "home": 36.5,
+     "draw": 25.4,
+     "away": 38.1
+    },
+    "clear": false,
+    "margin": 6.1,
+    "rqLine": "受平手/半球",
+    "type": "three",
+    "marketAnalysis": {
+     "pick": "away",
+     "label": "客胜",
+     "prob": {
+      "home": 36.5,
+      "draw": 25.4,
+      "away": 38.1
+     },
+     "confidence": 38.1,
+     "signals": [
+      "初盘→即时：主胜-2.4pp / 平局+0.1pp / 客胜+2.3pp",
+      "亚盘客队方向变深，水位上升"
+     ],
+     "missing": [
+      "威廉/立博/365同期初盘不足",
+      "同期凯利缺失",
+      "同场同期必发成交/购买热度缺失",
+      "同期机构分歧缺失"
+     ],
+     "risk": [],
+     "ev": {
+      "home": -1.5,
+      "draw": -5.9,
+      "away": -9.3
+     },
+     "handicap": null,
+     "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
+    }
+   },
+   "asianIndex": {
+    "line": "受平手/半球",
+    "from": "live",
+    "handicap": 0.25,
+    "upSide": "away",
+    "upWater": 1.03,
+    "downWater": 0.78,
+    "openHandicap": 0,
+    "openUpWater": 0.9,
+    "openDownWater": 0.9,
+    "totalWater": 1.81,
+    "theoryUpPercent": "43.09",
+    "theoryDownPercent": "56.91",
+    "canWater": true,
+    "handicapChange": null,
+    "handicapChangeWhy": "初盘与即时的上盘方不是同一支球队（盘口跨了平手），升降不适用",
     "fundUp": null,
     "fundUpSource": null,
     "analysis": null
@@ -3186,9 +4605,9 @@ const JC_DATA = {
       "away": 1.05
      },
      "live": {
-      "home": 0.9,
+      "home": 0.93,
       "line": "受平手/半球",
-      "away": 0.95
+      "away": 0.93
      }
     },
     "europe": {
@@ -3199,7 +4618,7 @@ const JC_DATA = {
      },
      "live": {
       "home": 3,
-      "draw": 3.9,
+      "draw": 4,
       "away": 2.15
      }
     },
@@ -3219,27 +4638,27 @@ const JC_DATA = {
    "reco": {
     "pick": "away",
     "label": "客胜",
-    "confidence": 42.2,
+    "confidence": 42.3,
     "prob": {
-     "home": 33.4,
-     "draw": 24.4,
-     "away": 42.2
+     "home": 33.5,
+     "draw": 24.2,
+     "away": 42.3
     },
     "clear": false,
-    "margin": 5.5,
+    "margin": 4.8,
     "rqLine": "受平手/半球",
     "type": "three",
     "marketAnalysis": {
      "pick": "away",
      "label": "客胜",
      "prob": {
-      "home": 33.4,
-      "draw": 24.4,
-      "away": 42.2
+      "home": 33.5,
+      "draw": 24.2,
+      "away": 42.3
      },
-     "confidence": 42.2,
+     "confidence": 42.3,
      "signals": [
-      "初盘→即时：主胜-2.8pp / 平局-0.1pp / 客胜+2.9pp",
+      "初盘→即时：主胜-2.6pp / 平局-0.6pp / 客胜+3.1pp",
       "亚盘未变盘；水位只作辅助核对"
      ],
      "missing": [
@@ -3250,9 +4669,9 @@ const JC_DATA = {
      ],
      "risk": [],
      "ev": {
-      "home": 0.2,
-      "draw": -4.9,
-      "away": -9.2
+      "home": 0.4,
+      "draw": -3.1,
+      "away": -9
      },
      "handicap": null,
      "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
@@ -3263,23 +4682,156 @@ const JC_DATA = {
     "from": "live",
     "handicap": 0.25,
     "upSide": "away",
-    "upWater": 0.95,
-    "downWater": 0.9,
+    "upWater": 0.93,
+    "downWater": 0.93,
     "openHandicap": 0.25,
     "openUpWater": 1.05,
     "openDownWater": 0.8,
-    "totalWater": 1.85,
-    "theoryUpPercent": "48.65",
-    "theoryDownPercent": "51.35",
+    "totalWater": 1.86,
+    "theoryUpPercent": "50.00",
+    "theoryDownPercent": "50.00",
     "canWater": true,
     "handicapChange": {
      "type": "盘口水位无明显变化",
      "initHandicap": 0.25,
      "nowHandicap": 0.25,
      "initUpWater": 1.05,
-     "nowUpWater": 0.95,
+     "nowUpWater": 0.93,
      "initLine": "受平手/半球",
      "nowLine": "受平手/半球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "upcoming",
+   "minute": 0,
+   "liveScore": null
+  },
+  {
+   "gid": "1428523",
+   "fid": "1428523",
+   "sid": "19951",
+   "code": "周日016",
+   "league": "德甲",
+   "round": "第13轮",
+   "time": "2026-12-14 00:30",
+   "handicap": null,
+   "home": {
+    "name": "霍芬海姆",
+    "rank": 15
+   },
+   "away": {
+    "name": "拜仁",
+    "rank": 2
+   },
+   "score": null,
+   "statusText": "- ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 0.85,
+      "line": "受球半/两球",
+      "away": 1
+     },
+     "live": {
+      "home": 0.83,
+      "line": "受半球/一球",
+      "away": 1.03
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 7.5,
+      "draw": 5.5,
+      "away": 1.33
+     },
+     "live": {
+      "home": 3.9,
+      "draw": 4.2,
+      "away": 1.8
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.83,
+      "over": 4,
+      "under": 1.03
+     },
+     "live": {
+      "line": 1.03,
+      "over": 3.5,
+      "under": 0.83
+     }
+    }
+   },
+   "reco": {
+    "pick": "away",
+    "label": "客胜",
+    "confidence": 62.3,
+    "prob": {
+     "home": 18.7,
+     "draw": 19,
+     "away": 62.3
+    },
+    "clear": true,
+    "margin": 5,
+    "rqLine": "受半球/一球",
+    "type": "three",
+    "marketAnalysis": {
+     "pick": "away",
+     "label": "客胜",
+     "prob": {
+      "home": 18.7,
+      "draw": 19,
+      "away": 62.3
+     },
+     "confidence": 62.3,
+     "signals": [
+      "初盘→即时：主胜+11.9pp / 平局+5.6pp / 客胜-17.6pp",
+      "亚盘主队方向变深，水位下降"
+     ],
+     "missing": [
+      "威廉/立博/365同期初盘不足",
+      "同期凯利缺失",
+      "同场同期必发成交/购买热度缺失",
+      "同期机构分歧缺失"
+     ],
+     "risk": [
+      "欧亚方向不一致，谨慎"
+     ],
+     "ev": {
+      "home": -27.2,
+      "draw": -20.2,
+      "away": 12.2
+     },
+     "handicap": null,
+     "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
+    }
+   },
+   "asianIndex": {
+    "line": "受半球/一球",
+    "from": "live",
+    "handicap": 0.75,
+    "upSide": "away",
+    "upWater": 1.03,
+    "downWater": 0.83,
+    "openHandicap": 1.75,
+    "openUpWater": 1,
+    "openDownWater": 0.85,
+    "totalWater": 1.8599999999999999,
+    "theoryUpPercent": "44.62",
+    "theoryDownPercent": "55.38",
+    "canWater": true,
+    "handicapChange": {
+     "type": "降盘升水",
+     "initHandicap": 1.75,
+     "nowHandicap": 0.75,
+     "initUpWater": 1,
+     "nowUpWater": 1.03,
+     "initLine": "受球半/两球",
+     "nowLine": "受半球/一球"
     },
     "handicapChangeWhy": "",
     "fundUp": null,
@@ -3603,9 +5155,9 @@ const JC_DATA = {
       "under": 0.98
      },
      "live": {
-      "line": 0.8,
+      "line": 1.03,
       "over": 2.5,
-      "under": 1.05
+      "under": 0.83
      }
     }
    },
@@ -3684,6 +5236,137 @@ const JC_DATA = {
    "liveScore": null
   },
   {
+   "gid": "1420497",
+   "fid": "1420497",
+   "sid": "19906",
+   "code": "周日018",
+   "league": "英超",
+   "round": "第15轮",
+   "time": "2026-12-14 03:00",
+   "handicap": null,
+   "home": {
+    "name": "水晶宫",
+    "rank": 20
+   },
+   "away": {
+    "name": "曼联",
+    "rank": 19
+   },
+   "score": null,
+   "statusText": "- ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 0.9,
+      "line": "受半球",
+      "away": 0.95
+     },
+     "live": {
+      "home": 0.95,
+      "line": "受平手/半球",
+      "away": 0.9
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 4,
+      "draw": 4,
+      "away": 1.75
+     },
+     "live": {
+      "home": 3.1,
+      "draw": 3.8,
+      "away": 2.15
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 1,
+      "over": 3,
+      "under": 0.85
+     },
+     "live": {
+      "line": 0.83,
+      "over": 3,
+      "under": 1.03
+     }
+    }
+   },
+   "reco": {
+    "pick": "away",
+    "label": "客胜",
+    "confidence": 50.2,
+    "prob": {
+     "home": 25.9,
+     "draw": 23.9,
+     "away": 50.2
+    },
+    "clear": false,
+    "margin": 5.1,
+    "rqLine": "受平手/半球",
+    "type": "three",
+    "marketAnalysis": {
+     "pick": "away",
+     "label": "客胜",
+     "prob": {
+      "home": 25.9,
+      "draw": 23.9,
+      "away": 50.2
+     },
+     "confidence": 50.2,
+     "signals": [
+      "初盘→即时：主胜+7.4pp / 平局+1.7pp / 客胜-9.1pp",
+      "亚盘主队方向变深，水位上升"
+     ],
+     "missing": [
+      "威廉/立博/365同期初盘不足",
+      "同期凯利缺失",
+      "同场同期必发成交/购买热度缺失",
+      "同期机构分歧缺失"
+     ],
+     "risk": [],
+     "ev": {
+      "home": -19.7,
+      "draw": -9.1,
+      "away": 7.8
+     },
+     "handicap": null,
+     "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
+    }
+   },
+   "asianIndex": {
+    "line": "受平手/半球",
+    "from": "live",
+    "handicap": 0.25,
+    "upSide": "away",
+    "upWater": 0.9,
+    "downWater": 0.95,
+    "openHandicap": 0.5,
+    "openUpWater": 0.95,
+    "openDownWater": 0.9,
+    "totalWater": 1.85,
+    "theoryUpPercent": "51.35",
+    "theoryDownPercent": "48.65",
+    "canWater": true,
+    "handicapChange": {
+     "type": "降盘降水",
+     "initHandicap": 0.5,
+     "nowHandicap": 0.25,
+     "initUpWater": 0.95,
+     "nowUpWater": 0.9,
+     "initLine": "受半球",
+     "nowLine": "受平手/半球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "upcoming",
+   "minute": 0,
+   "liveScore": null
+  },
+  {
    "gid": "1438240",
    "fid": "1438240",
    "sid": "19987",
@@ -3736,7 +5419,7 @@ const JC_DATA = {
      "live": {
       "line": 0.9,
       "over": 2.5,
-      "under": 0.9
+      "under": 0.95
      }
     }
    },
@@ -3815,183 +5498,409 @@ const JC_DATA = {
    "status": "upcoming",
    "minute": 0,
    "liveScore": null
+  },
+  {
+   "gid": "1414310",
+   "fid": "1414310",
+   "sid": "19826",
+   "code": "周日019",
+   "league": "意甲",
+   "round": "第15轮",
+   "time": "2026-12-14 03:45",
+   "handicap": "-1",
+   "home": {
+    "name": "那不勒斯",
+    "rank": 9
+   },
+   "away": {
+    "name": "AC米兰",
+    "rank": 4
+   },
+   "score": null,
+   "statusText": "- ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 0.95,
+      "line": "平手",
+      "away": 0.9
+     },
+     "live": {
+      "home": 0.98,
+      "line": "平手/半球",
+      "away": 0.88
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 2.6,
+      "draw": 3.4,
+      "away": 2.55
+     },
+     "live": {
+      "home": 2.3,
+      "draw": 3.4,
+      "away": 3.1
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.98,
+      "over": 2.5,
+      "under": 0.88
+     },
+     "live": {
+      "line": 0.83,
+      "over": 2.5,
+      "under": 1.03
+     }
+    }
+   },
+   "reco": {
+    "pick": "home",
+    "label": "主胜",
+    "confidence": 37.8,
+    "prob": {
+     "home": 37.8,
+     "draw": 27.6,
+     "away": 34.5
+    },
+    "clear": false,
+    "margin": 5.1,
+    "rqLine": "平手/半球",
+    "type": "three",
+    "marketAnalysis": {
+     "pick": "home",
+     "label": "主胜",
+     "prob": {
+      "home": 37.8,
+      "draw": 27.6,
+      "away": 34.5
+     },
+     "confidence": 37.8,
+     "signals": [
+      "初盘→即时：主胜+5.4pp / 平局+0.5pp / 客胜-5.9pp",
+      "亚盘主队方向变深，水位上升"
+     ],
+     "missing": [
+      "威廉/立博/365同期初盘不足",
+      "同期凯利缺失",
+      "同场同期必发成交/购买热度缺失",
+      "同期机构分歧缺失"
+     ],
+     "risk": [],
+     "ev": {
+      "home": -13,
+      "draw": -6,
+      "away": 7.1
+     },
+     "handicap": null,
+     "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
+    }
+   },
+   "asianIndex": {
+    "line": "平手/半球",
+    "from": "live",
+    "handicap": -0.25,
+    "upSide": "home",
+    "upWater": 0.98,
+    "downWater": 0.88,
+    "openHandicap": 0,
+    "openUpWater": 0.95,
+    "openDownWater": 0.9,
+    "totalWater": 1.8599999999999999,
+    "theoryUpPercent": "47.31",
+    "theoryDownPercent": "52.69",
+    "canWater": true,
+    "handicapChange": {
+     "type": "降盘升水",
+     "initHandicap": 0,
+     "nowHandicap": -0.25,
+     "initUpWater": 0.95,
+     "nowUpWater": 0.98,
+     "initLine": "平手",
+     "nowLine": "平手/半球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "upcoming",
+   "minute": 0,
+   "liveScore": null
+  },
+  {
+   "gid": "2304879",
+   "fid": "2304879",
+   "sid": "19471",
+   "code": "周六020",
+   "league": "美职联",
+   "round": "半决赛",
+   "time": "2026-12-13 07:30",
+   "handicap": "-1",
+   "home": {
+    "name": "新英格兰",
+    "rank": null
+   },
+   "away": {
+    "name": "夏洛特FC",
+    "rank": null
+   },
+   "score": null,
+   "statusText": "- ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 0.78,
+      "line": "平手/半球",
+      "away": 1.03
+     },
+     "live": {
+      "home": 1.03,
+      "line": "半球",
+      "away": 0.78
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 1.95,
+      "draw": 3.9,
+      "away": 3.4
+     },
+     "live": {
+      "home": 2.05,
+      "draw": 3.8,
+      "away": 3.3
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.95,
+      "over": 2.5,
+      "under": 0.85
+     },
+     "live": {
+      "line": 0.83,
+      "over": 2.5,
+      "under": 0.98
+     }
+    }
+   },
+   "reco": {
+    "pick": "home",
+    "label": "主胜",
+    "confidence": 47.5,
+    "prob": {
+     "home": 47.5,
+     "draw": 24.4,
+     "away": 28
+    },
+    "clear": true,
+    "margin": 5.4,
+    "rqLine": "半球",
+    "type": "three",
+    "marketAnalysis": {
+     "pick": "home",
+     "label": "主胜",
+     "prob": {
+      "home": 47.5,
+      "draw": 24.4,
+      "away": 28
+     },
+     "confidence": 47.5,
+     "signals": [
+      "初盘→即时：主胜-1.9pp / 平局+0.9pp / 客胜+1.1pp",
+      "亚盘主队方向变深，水位上升"
+     ],
+     "missing": [
+      "威廉/立博/365同期初盘不足",
+      "同期凯利缺失",
+      "同场同期必发成交/购买热度缺失",
+      "同期机构分歧缺失"
+     ],
+     "risk": [],
+     "ev": {
+      "home": -2.5,
+      "draw": -7.2,
+      "away": -7.5
+     },
+     "handicap": null,
+     "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
+    }
+   },
+   "asianIndex": {
+    "line": "半球",
+    "from": "live",
+    "handicap": -0.5,
+    "upSide": "home",
+    "upWater": 1.03,
+    "downWater": 0.78,
+    "openHandicap": -0.25,
+    "openUpWater": 0.78,
+    "openDownWater": 1.03,
+    "totalWater": 1.81,
+    "theoryUpPercent": "43.09",
+    "theoryDownPercent": "56.91",
+    "canWater": false,
+    "handicapChange": {
+     "type": "降盘升水",
+     "initHandicap": -0.25,
+     "nowHandicap": -0.5,
+     "initUpWater": 0.78,
+     "nowUpWater": 1.03,
+     "initLine": "平手/半球",
+     "nowLine": "半球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "upcoming",
+   "minute": 0,
+   "liveScore": null
+  },
+  {
+   "gid": "1415203",
+   "fid": "1415203",
+   "sid": "19835",
+   "code": "周日020",
+   "league": "法甲",
+   "round": "第14轮",
+   "time": "2026-12-14 03:45",
+   "handicap": "-1",
+   "home": {
+    "name": "里昂",
+    "rank": 4
+   },
+   "away": {
+    "name": "马赛",
+    "rank": 2
+   },
+   "score": null,
+   "statusText": "- ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 0.83,
+      "line": "平手/半球",
+      "away": 1.03
+     },
+     "live": {
+      "home": 0.88,
+      "line": "平手/半球",
+      "away": 0.98
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 2.05,
+      "draw": 3.6,
+      "away": 3.2
+     },
+     "live": {
+      "home": 2.15,
+      "draw": 3.75,
+      "away": 3.1
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.98,
+      "over": 3,
+      "under": 0.88
+     },
+     "live": {
+      "line": 0.95,
+      "over": 2.5,
+      "under": 0.9
+     }
+    }
+   },
+   "reco": {
+    "pick": "home",
+    "label": "主胜",
+    "confidence": 44.9,
+    "prob": {
+     "home": 44.9,
+     "draw": 25.6,
+     "away": 29.5
+    },
+    "clear": false,
+    "margin": 5.4,
+    "rqLine": "平手/半球",
+    "type": "three",
+    "marketAnalysis": {
+     "pick": "home",
+     "label": "主胜",
+     "prob": {
+      "home": 44.9,
+      "draw": 25.6,
+      "away": 29.5
+     },
+     "confidence": 44.9,
+     "signals": [
+      "初盘→即时：主胜-1.1pp / 平局-0.5pp / 客胜+1.6pp",
+      "亚盘未变盘；水位只作辅助核对"
+     ],
+     "missing": [
+      "威廉/立博/365同期初盘不足",
+      "同期凯利缺失",
+      "同场同期必发成交/购买热度缺失",
+      "同期机构分歧缺失"
+     ],
+     "risk": [],
+     "ev": {
+      "home": -3.6,
+      "draw": -4,
+      "away": -8.4
+     },
+     "handicap": null,
+     "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
+    }
+   },
+   "asianIndex": {
+    "line": "平手/半球",
+    "from": "live",
+    "handicap": -0.25,
+    "upSide": "home",
+    "upWater": 0.88,
+    "downWater": 0.98,
+    "openHandicap": -0.25,
+    "openUpWater": 0.83,
+    "openDownWater": 1.03,
+    "totalWater": 1.8599999999999999,
+    "theoryUpPercent": "52.69",
+    "theoryDownPercent": "47.31",
+    "canWater": true,
+    "handicapChange": {
+     "type": "盘口水位无明显变化",
+     "initHandicap": -0.25,
+     "nowHandicap": -0.25,
+     "initUpWater": 0.83,
+     "nowUpWater": 0.88,
+     "initLine": "平手/半球",
+     "nowLine": "平手/半球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "upcoming",
+   "minute": 0,
+   "liveScore": null
   }
  ],
  "sp": {
-  "source": "carried",
-  "from": "沿用上一次抓到的体彩官方 SP（本次没抓到：HTTP 567；HTTP 567；SP公开同步页没有有效在售玩法）",
-  "updated": "2026-12-11 18:23",
+  "source": "official-mirror",
+  "from": "公开竞彩奖金页同步的SP原值",
+  "sourceUrl": "https://trade.500.com/jczq/?playid=269&g=2",
+  "updated": "2026-12-12 11:32",
   "officialUpdate": "",
-  "inSale": 36,
+  "inSale": 45,
   "list": [
-   {
-    "code": "周五002",
-    "time": "2026-12-11 18:45",
-    "home": "珀斯",
-    "away": "墨尔本城",
-    "league": "澳超",
-    "matchNum": "5002",
-    "had": {
-     "h": 3.01,
-     "d": 3.2,
-     "a": 2.02
-    },
-    "hhad": {
-     "h": 1.57,
-     "d": 3.75,
-     "a": 4.25,
-     "line": "1"
-    },
-    "saleEnd": "2026-12-11 18:45:00",
-    "parlay": {
-     "HAD": true,
-     "HHAD": true
-    }
-   },
-   {
-    "code": "周五003",
-    "time": "2026-12-12 01:30",
-    "home": "马格德堡",
-    "away": "纽伦堡",
-    "league": "德乙",
-    "matchNum": "5003",
-    "had": {
-     "h": 1.55,
-     "d": 4.1,
-     "a": 4
-    },
-    "hhad": {
-     "h": 2.83,
-     "d": 3.35,
-     "a": 2.05,
-     "line": "-1"
-    },
-    "saleEnd": "2026-12-11 22:00:00",
-    "parlay": {
-     "HAD": true,
-     "HHAD": true
-    }
-   },
-   {
-    "code": "周五004",
-    "time": "2026-12-12 03:30",
-    "home": "汉堡",
-    "away": "沙尔克04",
-    "league": "德甲",
-    "matchNum": "5004",
-    "had": {
-     "h": 1.86,
-     "d": 3.35,
-     "a": 3.3
-    },
-    "hhad": {
-     "h": 3.81,
-     "d": 3.55,
-     "a": 1.68,
-     "line": "-1"
-    },
-    "saleEnd": "2026-12-11 22:00:00",
-    "parlay": {
-     "HAD": true,
-     "HHAD": true
-    }
-   },
-   {
-    "code": "周五005",
-    "time": "2026-12-12 03:45",
-    "home": "乌迪内斯",
-    "away": "弗洛西诺",
-    "league": "意甲",
-    "matchNum": "5005",
-    "had": {
-     "h": 2.87,
-     "d": 3.6,
-     "a": 1.95
-    },
-    "hhad": {
-     "h": 1.61,
-     "d": 3.9,
-     "a": 3.82,
-     "line": "1"
-    },
-    "saleEnd": "2026-12-11 22:00:00",
-    "parlay": {
-     "HAD": true,
-     "HHAD": true
-    }
-   },
-   {
-    "code": "周五006",
-    "time": "2026-12-12 03:45",
-    "home": "欧塞尔",
-    "away": "图卢兹",
-    "league": "法甲",
-    "matchNum": "5006",
-    "had": {
-     "h": 4.17,
-     "d": 3.45,
-     "a": 1.64
-    },
-    "hhad": {
-     "h": 1.95,
-     "d": 3.1,
-     "a": 3.3,
-     "line": "1"
-    },
-    "saleEnd": "2026-12-11 22:00:00",
-    "parlay": {
-     "HAD": true,
-     "HHAD": true
-    }
-   },
-   {
-    "code": "周五007",
-    "time": "2026-12-12 04:00",
-    "home": "博尔顿",
-    "away": "雷克斯",
-    "league": "英冠",
-    "matchNum": "5007",
-    "had": {
-     "h": 2.76,
-     "d": 2.82,
-     "a": 2.37
-    },
-    "hhad": {
-     "h": 1.41,
-     "d": 3.9,
-     "a": 5.75,
-     "line": "1"
-    },
-    "saleEnd": "2026-12-11 22:00:00",
-    "parlay": {
-     "HAD": true,
-     "HHAD": true
-    }
-   },
-   {
-    "code": "周五008",
-    "time": "2026-12-12 04:00",
-    "home": "埃尔切",
-    "away": "塞维利亚",
-    "league": "西甲",
-    "matchNum": "5008",
-    "had": {
-     "h": 4.15,
-     "d": 3.55,
-     "a": 1.62
-    },
-    "hhad": {
-     "h": 1.94,
-     "d": 3.1,
-     "a": 3.33,
-     "line": "1"
-    },
-    "saleEnd": "2026-12-11 22:00:00",
-    "parlay": {
-     "HAD": true,
-     "HHAD": true
-    }
-   },
    {
     "code": "周六001",
     "time": "2026-12-12 13:00",
@@ -4024,14 +5933,14 @@ const JC_DATA = {
     "league": "澳超",
     "matchNum": "6002",
     "had": {
-     "h": 3.06,
-     "d": 3.4,
-     "a": 1.93
+     "h": 3.09,
+     "d": 3.3,
+     "a": 1.95
     },
     "hhad": {
-     "h": 1.65,
-     "d": 3.7,
-     "a": 3.8,
+     "h": 1.64,
+     "d": 3.6,
+     "a": 3.97,
      "line": "1"
     },
     "saleEnd": "2026-12-12 14:00:00",
@@ -4048,8 +5957,8 @@ const JC_DATA = {
     "league": "日职",
     "matchNum": "6003",
     "had": {
-     "h": 1.63,
-     "d": 3.4,
+     "h": 1.65,
+     "d": 3.3,
      "a": 4.35
     },
     "hhad": {
@@ -4072,17 +5981,41 @@ const JC_DATA = {
     "league": "澳超",
     "matchNum": "6004",
     "had": {
-     "h": 1.78,
-     "d": 3.7,
-     "a": 3.25
+     "h": 1.86,
+     "d": 3.55,
+     "a": 3.12
     },
     "hhad": {
-     "h": 3.28,
-     "d": 3.8,
-     "a": 1.75,
+     "h": 3.56,
+     "d": 3.7,
+     "a": 1.7,
      "line": "-1"
     },
     "saleEnd": "2026-12-12 16:40:00",
+    "parlay": {
+     "HAD": true,
+     "HHAD": true
+    }
+   },
+   {
+    "code": "周六005",
+    "time": "2026-12-12 20:30",
+    "home": "斯托克城",
+    "away": "西布罗姆",
+    "league": "英冠",
+    "matchNum": "6005",
+    "had": {
+     "h": 2.52,
+     "d": 2.95,
+     "a": 2.48
+    },
+    "hhad": {
+     "h": 1.38,
+     "d": 4.1,
+     "a": 5.85,
+     "line": "1"
+    },
+    "saleEnd": "2026-12-12 20:30:00",
     "parlay": {
      "HAD": true,
      "HHAD": true
@@ -4120,14 +6053,14 @@ const JC_DATA = {
     "league": "意甲",
     "matchNum": "6007",
     "had": {
-     "h": 2.28,
-     "d": 3.05,
-     "a": 2.68
+     "h": 2.47,
+     "d": 3.03,
+     "a": 2.47
     },
     "hhad": {
-     "h": 5.25,
-     "d": 3.85,
-     "a": 1.45,
+     "h": 5.95,
+     "d": 4.05,
+     "a": 1.38,
      "line": "-1"
     },
     "saleEnd": "2026-12-12 22:00:00",
@@ -4144,14 +6077,14 @@ const JC_DATA = {
     "league": "德甲",
     "matchNum": "6008",
     "had": {
-     "h": 1.32,
-     "d": 4.8,
-     "a": 5.75
+     "h": 1.34,
+     "d": 4.7,
+     "a": 5.55
     },
     "hhad": {
-     "h": 1.98,
-     "d": 3.9,
-     "a": 2.65,
+     "h": 2.03,
+     "d": 3.82,
+     "a": 2.6,
      "line": "-1"
     },
     "saleEnd": "2026-12-12 22:30:00",
@@ -4192,9 +6125,9 @@ const JC_DATA = {
     "league": "英超",
     "matchNum": "6010",
     "had": {
-     "h": 3.1,
+     "h": 3.22,
      "d": 3.45,
-     "a": 1.9
+     "a": 1.86
     },
     "hhad": {
      "h": 1.67,
@@ -4240,14 +6173,14 @@ const JC_DATA = {
     "league": "英超",
     "matchNum": "6012",
     "had": {
-     "h": 1.65,
+     "h": 1.68,
      "d": 3.55,
-     "a": 4
+     "a": 3.82
     },
     "hhad": {
-     "h": 3.03,
+     "h": 3.25,
      "d": 3.4,
-     "a": 1.94,
+     "a": 1.86,
      "line": "-1"
     },
     "saleEnd": "2026-12-12 23:00:00",
@@ -4269,9 +6202,33 @@ const JC_DATA = {
      "a": 6.4
     },
     "hhad": {
-     "h": 1.86,
-     "d": 3.85,
+     "h": 1.89,
+     "d": 3.73,
      "a": 2.92,
+     "line": "-1"
+    },
+    "saleEnd": "2026-12-12 23:00:00",
+    "parlay": {
+     "HAD": true,
+     "HHAD": true
+    }
+   },
+   {
+    "code": "周六014",
+    "time": "2026-12-13 01:00",
+    "home": "帕梅拉斯",
+    "away": "马姆洛迪",
+    "league": "杯赛",
+    "matchNum": "6014",
+    "had": {
+     "h": 1.3,
+     "d": 4.2,
+     "a": 7.55
+    },
+    "hhad": {
+     "h": 2.12,
+     "d": 3.25,
+     "a": 2.78,
      "line": "-1"
     },
     "saleEnd": "2026-12-12 23:00:00",
@@ -4288,14 +6245,14 @@ const JC_DATA = {
     "league": "英超",
     "matchNum": "6015",
     "had": {
-     "h": 1.47,
-     "d": 4.22,
-     "a": 4.5
+     "h": 1.49,
+     "d": 4.2,
+     "a": 4.35
     },
     "hhad": {
-     "h": 2.38,
-     "d": 3.6,
-     "a": 2.27,
+     "h": 2.48,
+     "d": 3.55,
+     "a": 2.2,
      "line": "-1"
     },
     "saleEnd": "2026-12-12 23:00:00",
@@ -4312,14 +6269,14 @@ const JC_DATA = {
     "league": "德甲",
     "matchNum": "6016",
     "had": {
-     "h": 2.6,
+     "h": 2.7,
      "d": 3.71,
-     "a": 2.06
+     "a": 2
     },
     "hhad": {
-     "h": 1.55,
-     "d": 4.15,
-     "a": 3.95,
+     "h": 1.6,
+     "d": 4.04,
+     "a": 3.75,
      "line": "1"
     },
     "saleEnd": "2026-12-12 23:00:00",
@@ -4336,14 +6293,14 @@ const JC_DATA = {
     "league": "荷甲",
     "matchNum": "6017",
     "had": {
-     "h": 1.47,
-     "d": 4.17,
-     "a": 4.55
+     "h": 1.45,
+     "d": 4.25,
+     "a": 4.66
     },
     "hhad": {
-     "h": 2.46,
-     "d": 3.55,
-     "a": 2.22,
+     "h": 2.45,
+     "d": 3.49,
+     "a": 2.25,
      "line": "-1"
     },
     "saleEnd": "2026-12-12 23:00:00",
@@ -4393,6 +6350,30 @@ const JC_DATA = {
      "d": 3.4,
      "a": 2.62,
      "line": "1"
+    },
+    "saleEnd": "2026-12-12 23:00:00",
+    "parlay": {
+     "HAD": true,
+     "HHAD": true
+    }
+   },
+   {
+    "code": "周六020",
+    "time": "2026-12-13 07:30",
+    "home": "新英格兰",
+    "away": "夏洛特FC",
+    "league": "美职足",
+    "matchNum": "6020",
+    "had": {
+     "h": 1.88,
+     "d": 3.28,
+     "a": 3.3
+    },
+    "hhad": {
+     "h": 3.75,
+     "d": 3.6,
+     "a": 1.68,
+     "line": "-1"
     },
     "saleEnd": "2026-12-12 23:00:00",
     "parlay": {
@@ -4505,13 +6486,13 @@ const JC_DATA = {
     "matchNum": "7005",
     "had": {
      "h": 3.25,
-     "d": 3.58,
-     "a": 1.81
+     "d": 3.5,
+     "a": 1.83
     },
     "hhad": {
-     "h": 1.75,
-     "d": 3.7,
-     "a": 3.36,
+     "h": 1.71,
+     "d": 3.75,
+     "a": 3.48,
      "line": "1"
     },
     "saleEnd": "2026-12-13 19:30:00",
@@ -4569,6 +6550,54 @@ const JC_DATA = {
     }
    },
    {
+    "code": "周日008",
+    "time": "2026-12-13 22:00",
+    "home": "阿森纳",
+    "away": "伯恩茅斯",
+    "league": "英超",
+    "matchNum": "7008",
+    "had": {
+     "h": 1.43,
+     "d": 3.9,
+     "a": 5.45
+    },
+    "hhad": {
+     "h": 2.46,
+     "d": 3.3,
+     "a": 2.33,
+     "line": "-1"
+    },
+    "saleEnd": "2026-12-13 22:00:00",
+    "parlay": {
+     "HAD": true,
+     "HHAD": true
+    }
+   },
+   {
+    "code": "周日009",
+    "time": "2026-12-13 22:00",
+    "home": "桑德兰",
+    "away": "诺丁汉",
+    "league": "英超",
+    "matchNum": "7009",
+    "had": {
+     "h": 3.5,
+     "d": 2.9,
+     "a": 1.97
+    },
+    "hhad": {
+     "h": 1.62,
+     "d": 3.35,
+     "a": 4.5,
+     "line": "1"
+    },
+    "saleEnd": "2026-12-13 22:00:00",
+    "parlay": {
+     "HAD": true,
+     "HHAD": true
+    }
+   },
+   {
     "code": "周日010",
     "time": "2026-12-13 22:00",
     "home": "洛里昂",
@@ -4587,6 +6616,30 @@ const JC_DATA = {
      "line": "1"
     },
     "saleEnd": "2026-12-13 22:00:00",
+    "parlay": {
+     "HAD": true,
+     "HHAD": true
+    }
+   },
+   {
+    "code": "周日011",
+    "time": "2026-12-13 22:30",
+    "home": "美因茨",
+    "away": "弗赖堡",
+    "league": "德甲",
+    "matchNum": "7011",
+    "had": {
+     "h": 2.27,
+     "d": 3.38,
+     "a": 2.48
+    },
+    "hhad": {
+     "h": 4.85,
+     "d": 4.1,
+     "a": 1.45,
+     "line": "-1"
+    },
+    "saleEnd": "2026-12-13 22:30:00",
     "parlay": {
      "HAD": true,
      "HHAD": true
@@ -4641,6 +6694,30 @@ const JC_DATA = {
     }
    },
    {
+    "code": "周日014",
+    "time": "2026-12-14 00:00",
+    "home": "利勒斯特",
+    "away": "特罗姆瑟",
+    "league": "挪超",
+    "matchNum": "7014",
+    "had": {
+     "h": 2.53,
+     "d": 3.65,
+     "a": 2.13
+    },
+    "hhad": {
+     "h": 1.51,
+     "d": 4.1,
+     "a": 4.3,
+     "line": "1"
+    },
+    "saleEnd": "2026-12-13 23:00:00",
+    "parlay": {
+     "HAD": true,
+     "HHAD": true
+    }
+   },
+   {
     "code": "周日015",
     "time": "2026-12-14 00:30",
     "home": "考文垂",
@@ -4656,6 +6733,30 @@ const JC_DATA = {
      "h": 1.81,
      "d": 3.6,
      "a": 3.25,
+     "line": "1"
+    },
+    "saleEnd": "2026-12-13 23:00:00",
+    "parlay": {
+     "HAD": true,
+     "HHAD": true
+    }
+   },
+   {
+    "code": "周日016",
+    "time": "2026-12-14 00:30",
+    "home": "霍芬海姆",
+    "away": "拜仁",
+    "league": "德甲",
+    "matchNum": "7016",
+    "had": {
+     "h": 3.71,
+     "d": 4.15,
+     "a": 1.59
+    },
+    "hhad": {
+     "h": 2,
+     "d": 3.9,
+     "a": 2.61,
      "line": "1"
     },
     "saleEnd": "2026-12-13 23:00:00",
@@ -4683,6 +6784,198 @@ const JC_DATA = {
      "line": "1"
     },
     "saleEnd": "2026-12-13 23:00:00",
+    "parlay": {
+     "HAD": true,
+     "HHAD": true
+    }
+   },
+   {
+    "code": "周日018",
+    "time": "2026-12-14 03:00",
+    "home": "水晶宫",
+    "away": "曼联",
+    "league": "英超",
+    "matchNum": "7018",
+    "had": {
+     "h": 2.8,
+     "d": 3.5,
+     "a": 2.02
+    },
+    "hhad": {
+     "h": 1.59,
+     "d": 3.9,
+     "a": 3.95,
+     "line": "1"
+    },
+    "saleEnd": "2026-12-13 23:00:00",
+    "parlay": {
+     "HAD": true,
+     "HHAD": true
+    }
+   },
+   {
+    "code": "周日019",
+    "time": "2026-12-14 03:45",
+    "home": "那不勒斯",
+    "away": "AC米兰",
+    "league": "意甲",
+    "matchNum": "7019",
+    "had": {
+     "h": 2.06,
+     "d": 3.25,
+     "a": 2.9
+    },
+    "hhad": {
+     "h": 4.35,
+     "d": 3.75,
+     "a": 1.56,
+     "line": "-1"
+    },
+    "saleEnd": "2026-12-13 23:00:00",
+    "parlay": {
+     "HAD": true,
+     "HHAD": true
+    }
+   },
+   {
+    "code": "周日020",
+    "time": "2026-12-14 03:45",
+    "home": "里昂",
+    "away": "马赛",
+    "league": "法甲",
+    "matchNum": "7020",
+    "had": {
+     "h": 1.87,
+     "d": 3.35,
+     "a": 3.27
+    },
+    "hhad": {
+     "h": 3.7,
+     "d": 3.65,
+     "a": 1.68,
+     "line": "-1"
+    },
+    "saleEnd": "2026-12-13 23:00:00",
+    "parlay": {
+     "HAD": true,
+     "HHAD": true
+    }
+   },
+   {
+    "code": "周一002",
+    "time": "2026-12-15 03:45",
+    "home": "尤文图斯",
+    "away": "蒙扎",
+    "league": "意甲",
+    "matchNum": "1002",
+    "had": {
+     "h": 1.24,
+     "d": 4.8,
+     "a": 8
+    },
+    "hhad": {
+     "h": 1.86,
+     "d": 3.65,
+     "a": 3.05,
+     "line": "-1"
+    },
+    "saleEnd": "2026-12-14 22:00:00",
+    "parlay": {
+     "HAD": true,
+     "HHAD": true
+    }
+   },
+   {
+    "code": "周一003",
+    "time": "2026-12-15 03:45",
+    "home": "索肖",
+    "away": "蒙彼利埃",
+    "league": "法乙",
+    "matchNum": "1003",
+    "had": {
+     "h": 3.6,
+     "d": 3.2,
+     "a": 1.82
+    },
+    "hhad": {
+     "h": 1.73,
+     "d": 3.4,
+     "a": 3.75,
+     "line": "1"
+    },
+    "saleEnd": "2026-12-14 22:00:00",
+    "parlay": {
+     "HAD": true,
+     "HHAD": true
+    }
+   },
+   {
+    "code": "周一004",
+    "time": "2026-12-15 04:00",
+    "home": "赫尔城",
+    "away": "热刺",
+    "league": "英超",
+    "matchNum": "1004",
+    "had": {
+     "h": 4.65,
+     "d": 3.6,
+     "a": 1.55
+    },
+    "hhad": {
+     "h": 2.05,
+     "d": 3.25,
+     "a": 2.92,
+     "line": "1"
+    },
+    "saleEnd": "2026-12-14 22:00:00",
+    "parlay": {
+     "HAD": true,
+     "HHAD": true
+    }
+   },
+   {
+    "code": "周一005",
+    "time": "2026-12-15 04:00",
+    "home": "西班牙人",
+    "away": "塞尔塔",
+    "league": "西甲",
+    "matchNum": "1005",
+    "had": {
+     "h": 2.52,
+     "d": 2.95,
+     "a": 2.48
+    },
+    "hhad": {
+     "h": 1.39,
+     "d": 4.05,
+     "a": 5.8,
+     "line": "1"
+    },
+    "saleEnd": "2026-12-14 22:00:00",
+    "parlay": {
+     "HAD": true,
+     "HHAD": true
+    }
+   },
+   {
+    "code": "周一006",
+    "time": "2026-12-15 04:15",
+    "home": "本菲卡",
+    "away": "布拉加",
+    "league": "葡超",
+    "matchNum": "1006",
+    "had": {
+     "h": 1.28,
+     "d": 4.7,
+     "a": 7
+    },
+    "hhad": {
+     "h": 1.95,
+     "d": 3.65,
+     "a": 2.85,
+     "line": "-1"
+    },
+    "saleEnd": "2026-12-14 22:00:00",
     "parlay": {
      "HAD": true,
      "HHAD": true

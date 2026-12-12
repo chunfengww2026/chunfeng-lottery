@@ -1,15 +1,15 @@
-/* 自动生成，请勿手动编辑 · 2026-12-12 11:04 */
+/* 自动生成，请勿手动编辑 · 2026-12-12 11:32 */
 const FOOTBALL_DATA = {
- "updated": "2026-12-12 11:04",
+ "updated": "2026-12-12 11:32",
  "stat": {
   "upcoming": 1,
   "live": 2,
-  "finished": 5,
-  "total": 8,
+  "finished": 6,
+  "total": 9,
   "settled": true,
-  "hit": 2,
+  "hit": 3,
   "miss": 3,
-  "rate": 40
+  "rate": 50
  },
  "lists": {
   "upcoming": [
@@ -54,44 +54,6 @@ const FOOTBALL_DATA = {
   ],
   "live": [
    {
-    "gid": 624862,
-    "kind": "live",
-    "league": {
-     "name": "墨西女超",
-     "color": "669955"
-    },
-    "time": "2026-12-12 09:00:00",
-    "minute": 98,
-    "home": {
-     "name": "普马斯女足",
-     "score": 2,
-     "red": 0,
-     "rank": 9
-    },
-    "away": {
-     "name": "阿美利加會(女)",
-     "score": 2,
-     "red": 0,
-     "rank": 1
-    },
-    "odds": {
-     "asian": {
-      "open": null,
-      "live": null
-     },
-     "overunder": {
-      "open": null,
-      "live": null
-     },
-     "europe": {
-      "open": null,
-      "live": null
-     }
-    },
-    "reco": null,
-    "result": null
-   },
-   {
     "gid": 624864,
     "kind": "live",
     "league": {
@@ -99,7 +61,7 @@ const FOOTBALL_DATA = {
      "color": "004150"
     },
     "time": "2026-12-12 10:00:00",
-    "minute": 0,
+    "minute": 67,
     "home": {
      "name": "阿拉倫斯(女)",
      "score": 0,
@@ -115,46 +77,124 @@ const FOOTBALL_DATA = {
     "odds": {
      "asian": {
       "open": {
-       "home": -0.75,
-       "line": "0.82",
-       "away": 0.88
+       "home": -0.5,
+       "line": "1.02",
+       "away": 0.68
       },
       "live": null
      },
      "overunder": {
       "open": {
-       "line": "1.5",
-       "over": 0.84,
-       "under": 0.86
+       "line": "0.75",
+       "over": 0.88,
+       "under": 0.82
       },
       "live": null
      },
      "europe": {
       "open": {
-       "home": 1.59,
-       "draw": 6,
-       "away": 2.82
+       "home": 2.02,
+       "draw": 8,
+       "away": 1.88
       },
       "live": null
      }
     },
     "reco": {
-     "pick": "home",
-     "label": "主胜",
-     "confidence": 54.7,
+     "pick": "away",
+     "label": "客胜",
+     "confidence": 46.2,
      "prob": {
-      "home": 54.7,
-      "draw": 14.5,
-      "away": 30.8
+      "home": 43,
+      "draw": 10.9,
+      "away": 46.2
      },
      "clear": true,
-     "margin": 15
+     "margin": 15.2
     },
     "result": {
      "actual": "draw",
      "actualLabel": "平局",
      "hit": false,
      "score": "0 - 0"
+    }
+   },
+   {
+    "gid": 625041,
+    "kind": "live",
+    "league": {
+     "name": "中台乙",
+     "color": "C89565"
+    },
+    "time": "2026-12-12 11:00:00",
+    "minute": 29,
+    "home": {
+     "name": "輔仁大學",
+     "score": 0,
+     "red": 0,
+     "rank": 0
+    },
+    "away": {
+     "name": "铭传大学",
+     "score": 1,
+     "red": 0,
+     "rank": 0
+    },
+    "odds": {
+     "asian": {
+      "open": {
+       "home": 0,
+       "line": "0.9",
+       "away": 0.8
+      },
+      "live": {
+       "home": 0,
+       "line": "0.89",
+       "away": 0.81
+      }
+     },
+     "overunder": {
+      "open": {
+       "line": "2.75",
+       "over": 0.96,
+       "under": 0.74
+      },
+      "live": {
+       "line": "1.5",
+       "over": 1.4,
+       "under": 0.41
+      }
+     },
+     "europe": {
+      "open": {
+       "home": 6.4,
+       "draw": 1.36,
+       "away": 3.85
+      },
+      "live": {
+       "home": 18.5,
+       "draw": 1.1,
+       "away": 5.4
+      }
+     }
+    },
+    "reco": {
+     "pick": "draw",
+     "label": "平局",
+     "confidence": 79.2,
+     "prob": {
+      "home": 4.7,
+      "draw": 79.2,
+      "away": 16.1
+     },
+     "clear": true,
+     "margin": 14.8
+    },
+    "result": {
+     "actual": "away",
+     "actualLabel": "客胜",
+     "hit": false,
+     "score": "0 - 1"
     }
    }
   ],
@@ -547,6 +587,84 @@ const FOOTBALL_DATA = {
      "actualLabel": "主胜",
      "hit": true,
      "score": "2 - 1"
+    }
+   },
+   {
+    "gid": 624862,
+    "kind": "finished",
+    "league": {
+     "name": "墨西女超",
+     "color": "669955"
+    },
+    "time": "2026-12-12 09:00:00",
+    "minute": 0,
+    "home": {
+     "name": "普马斯女足",
+     "score": 2,
+     "red": 0,
+     "rank": 9
+    },
+    "away": {
+     "name": "阿美利加會(女)",
+     "score": 2,
+     "red": 0,
+     "rank": 1
+    },
+    "odds": {
+     "asian": {
+      "open": {
+       "home": 1.5,
+       "line": "0.88",
+       "away": 0.98
+      },
+      "live": {
+       "home": 0.75,
+       "line": "0.79",
+       "away": 1.07
+      }
+     },
+     "overunder": {
+      "open": {
+       "line": "3.5",
+       "over": 0.85,
+       "under": 0.99
+      },
+      "live": {
+       "line": "1.5",
+       "over": 0.92,
+       "under": 0.92
+      }
+     },
+     "europe": {
+      "open": {
+       "home": 5.9,
+       "draw": 1.35,
+       "away": 5.2
+      },
+      "live": {
+       "home": 5.2,
+       "draw": 1.78,
+       "away": 2.72
+      }
+     }
+    },
+    "reco": {
+     "pick": "draw",
+     "label": "平局",
+     "confidence": 50.1,
+     "prob": {
+      "home": 17.1,
+      "draw": 50.1,
+      "away": 32.8
+     },
+     "clear": true,
+     "margin": 12.2
+    },
+    "result": {
+     "actual": "draw",
+     "actualLabel": "平局",
+     "hit": true,
+     "score": "2 - 2"
     }
    }
   ]

@@ -5,11 +5,11 @@
    rows[] 字段：code,time,league,home,away,pick,label,type,odds,conf,score,hit,result
    batches[].verdict：红 / 黑 / （空 = 还有比赛没打完） */
 const JC_RECO_DATA = {
- "updated": "2026-12-12 11:19",
+ "updated": "2026-12-12 11:53",
  "note": "竞彩推荐串存档（程序生成，勿手改）",
  "batches": [
   {
-   "at": "2026-12-12 11:19",
+   "at": "2026-12-12 11:53",
    "min": 58,
    "rows": [
     {
@@ -38,6 +38,21 @@ const JC_RECO_DATA = {
      "type": "three",
      "odds": 1.44,
      "conf": 65.1,
+     "score": "",
+     "hit": null,
+     "result": ""
+    },
+    {
+     "code": "周六014",
+     "time": "2026-12-13 01:00",
+     "league": "世洲际杯",
+     "home": "帕梅拉斯",
+     "away": "马姆洛迪",
+     "pick": "home",
+     "label": "主胜",
+     "type": "three",
+     "odds": 1.48,
+     "conf": 64.5,
      "score": "",
      "hit": null,
      "result": ""
@@ -86,11 +101,71 @@ const JC_RECO_DATA = {
      "score": "",
      "hit": null,
      "result": ""
+    },
+    {
+     "code": "周日008",
+     "time": "2026-12-13 22:00",
+     "league": "英超",
+     "home": "阿森纳",
+     "away": "伯恩茅斯",
+     "pick": "home",
+     "label": "主胜",
+     "type": "three",
+     "odds": 1.62,
+     "conf": 60.8,
+     "score": "",
+     "hit": null,
+     "result": ""
+    },
+    {
+     "code": "周日016",
+     "time": "2026-12-14 00:30",
+     "league": "德甲",
+     "home": "霍芬海姆",
+     "away": "拜仁",
+     "pick": "away",
+     "label": "客胜",
+     "type": "three",
+     "odds": 1.8,
+     "conf": 62.3,
+     "score": "",
+     "hit": null,
+     "result": ""
+    },
+    {
+     "code": "周一002",
+     "time": "2026-12-15 03:45",
+     "league": "意甲",
+     "home": "尤文图斯",
+     "away": "蒙扎",
+     "pick": "home",
+     "label": "主胜",
+     "type": "three",
+     "odds": 1.42,
+     "conf": 70.4,
+     "score": "",
+     "hit": null,
+     "result": ""
+    },
+    {
+     "code": "周一006",
+     "time": "2026-12-15 04:15",
+     "league": "葡超",
+     "home": "本菲卡",
+     "away": "布拉加",
+     "pick": "home",
+     "label": "主胜",
+     "type": "three",
+     "odds": 1.45,
+     "conf": 66.2,
+     "score": "",
+     "hit": null,
+     "result": ""
     }
    ],
    "hit": null,
    "miss": null,
-   "pending": 5,
+   "pending": 10,
    "verdict": ""
   }
  ]
