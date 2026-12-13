@@ -1484,9 +1484,9 @@ const XYSP_DATA = {
    "name": "头条晒票",
    "items": [
     {
-     "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/beb9760e7605437b9d3a093a470f2e05~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805846400&x-signature=a8wcE7OO3EMsNEVJuAB3%2FBaYs9s%3D",
-     "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/beb9760e7605437b9d3a093a470f2e05~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805846400&x-signature=a8wcE7OO3EMsNEVJuAB3%2FBaYs9s%3D",
-     "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/beb9760e7605437b9d3a093a470f2e05~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805846400&x-signature=z3aItQY7v5PFurSMdwuhREGGiRU%3D",
+     "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/beb9760e7605437b9d3a093a470f2e05~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805846400&x-signature=OzcOxmz7fXUnx6okVkwR0lv3yoY%3D",
+     "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/beb9760e7605437b9d3a093a470f2e05~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805846400&x-signature=OzcOxmz7fXUnx6okVkwR0lv3yoY%3D",
+     "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/beb9760e7605437b9d3a093a470f2e05~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805846400&x-signature=fVJ%2B7PXHuSAfIFPN6Z0QD8kTcgU%3D",
      "title": "双色球第26143期晒票欣赏（二）\n爱喝咖啡的小姐姐8十6实票赏析：\n一区：独邻号06，除了10 08 06的负斜连，没有更好的走势，一区防守太薄弱。\n二区：15和18不必说，走势图一目了然，19的走势除非与15对称出球，别无走势，不建议参",
      "url": "sslocal://thread_detail?fid=1863489963775146&tid=1884432364288204",
      "at": "2026-12-13T05:28:09.984Z",
@@ -1833,7 +1833,7 @@ const XYSP_DATA = {
      "issue": "2026142",
      "seen": "2026-12-13T05:28:09.984Z",
      "whenMs": 1797114384000,
-     "seenMs": 1797126952181,
+     "seenMs": 1797139703243,
      "drawMs": 1797167700000,
      "nextMs": 1797167700000,
      "atMs": 1797126952181,
@@ -1863,7 +1863,7 @@ const XYSP_DATA = {
      "issue": "2026142",
      "seen": "2026-12-13T05:28:09.984Z",
      "whenMs": 1797114384000,
-     "seenMs": 1797126952181,
+     "seenMs": 1797139703243,
      "drawMs": 1797167700000,
      "nextMs": 1797167700000,
      "atMs": 1797126952181,
@@ -2277,8 +2277,8 @@ const XYSP_DATA = {
      "px": 132300
     },
     {
-     "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/4da77dcc742a4b9c9e7554f6c5319de8~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805846400&x-signature=EmthnEzeIM4jgSXakpq%2FIws62SM%3D",
-     "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/4da77dcc742a4b9c9e7554f6c5319de8~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805846400&x-signature=EmthnEzeIM4jgSXakpq%2FIws62SM%3D",
+     "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/4da77dcc742a4b9c9e7554f6c5319de8~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805846400&x-signature=8Yc1vG5bP4OQAIHTHda6IYfwqLg%3D",
+     "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/4da77dcc742a4b9c9e7554f6c5319de8~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805846400&x-signature=8Yc1vG5bP4OQAIHTHda6IYfwqLg%3D",
      "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/4da77dcc742a4b9c9e7554f6c5319de8~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805846400&x-signature=SvxXvLTKIelhmmVMkkkJRXo9hYo%3D",
      "title": "快乐8三张票中1到2个，哪一注在触发全不中奖",
      "url": "http://toutiao.com/item/7718340989470900762/",
@@ -2472,7 +2472,7 @@ const XYSP_DATA = {
      "issue": "26142",
      "seen": "2026-12-13T05:28:09.984Z",
      "whenMs": 1797061339000,
-     "seenMs": 1797139669835,
+     "seenMs": 1797139703243,
      "drawMs": 1797078600000,
      "nextMs": 1797078600000,
      "atMs": 1797102776550,
@@ -2656,19 +2656,21 @@ const XYSP_DATA = {
      "issue": "",
      "seen": "2026-12-13T05:28:09.984Z",
      "whenMs": 1797109654000,
-     "seenMs": 1797126952181,
+     "seenMs": 1797139703243,
      "drawMs": null,
      "nextMs": null,
      "atMs": 1797126952181,
      "drawAt": "",
      "nextAt": null,
      "drawGid": "",
-     "expireAt": "2026-12-14T01:55:52.181Z",
+     "expireAt": "2026-12-14T05:28:23.243Z",
      "rule": "cap",
      "author": "天天看书",
      "when": "2026-12-13 05:07:34",
      "postId": "7718526496981254685",
-     "px": 132300
+     "px": 132300,
+     "imgPx": 132300,
+     "dedupeImgs": 2
     }
    ]
   }

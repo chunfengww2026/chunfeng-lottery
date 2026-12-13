@@ -29,19 +29,21 @@ const XYSP_JC_DATA = {
    "issue": "",
    "seen": "2026-12-13T05:28:09.984Z",
    "whenMs": 1797109654000,
-   "seenMs": 1797126952181,
+   "seenMs": 1797139703243,
    "drawMs": null,
    "nextMs": null,
    "atMs": 1797126952181,
    "drawAt": "",
    "nextAt": null,
    "drawGid": "",
-   "expireAt": "2026-12-14T01:55:52.181Z",
+   "expireAt": "2026-12-14T05:28:23.243Z",
    "rule": "cap",
    "author": "天天看书",
    "when": "2026-12-13 05:07:34",
    "postId": "7718526496981254685",
-   "px": 132300
+   "px": 132300,
+   "imgPx": 132300,
+   "dedupeImgs": 2
   }
  ],
  "firstSeenRegistry": {}
