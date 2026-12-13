@@ -1,30 +1,111 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/13 09:52:53） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/13 13:23:47） */
 const MINGJIA_DATA = {
- "updated": "2026-12-13 09:52:53",
+ "updated": "2026-12-13 13:23:47",
  "list": [
   {
-   "name": "万里挑一",
+   "name": "鲤鱼得财",
    "cat": "双色球",
-   "kw": "万里挑一 双色球 字谜 参考图",
+   "kw": "鲤鱼得财 双色球 字谜 参考图",
    "imgs": []
   },
   {
-   "name": "青岛大磊",
+   "name": "朱大姐",
    "cat": "双色球",
-   "kw": "青岛大磊 双色球 字谜 参考图",
+   "kw": "朱大姐 双色球 字谜 参考图",
    "imgs": []
   },
   {
-   "name": "明哥看彩",
-   "cat": "双色球",
-   "kw": "明哥看彩 双色球 字谜 参考图",
+   "name": "闪享",
+   "cat": "大乐透",
+   "kw": "闪享 大乐透 字谜 参考图",
    "imgs": []
   },
   {
-   "name": "岳阳飞飞",
-   "cat": "双色球",
-   "kw": "岳阳飞飞 双色球 字谜 参考图",
+   "name": "幸丹丹",
+   "cat": "大乐透",
+   "kw": "幸丹丹 大乐透 字谜 参考图",
    "imgs": []
+  },
+  {
+   "name": "排三字谜",
+   "cat": "排列三",
+   "kw": "排三字谜 排列三 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/排列三/排三字谜/1.jpeg",
+     "size": 69099,
+     "src": "https://www.7cxk.com/public/upload/2007/a4f39da8-3465-49e6-8b0c-ebd69b58238b.jpeg",
+     "page": "https://www.7cxk.com/p-4143465.html?__HY=3de7763951abec6bcbb91365db08dca761776873741_11347338",
+     "title": "排三字谜图谜官方下载安装-排三字谜图谜一加版下载 v80.3.90.5-七彩学科下载网",
+     "issue": "",
+     "verified": false,
+     "fetchedAt": "2026-12-12T19:09:38.029Z"
+    }
+   ]
+  },
+  {
+   "name": "太湖字谜",
+   "cat": "大乐透",
+   "kw": "太湖字谜 大乐透 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "迷公",
+   "cat": "大乐透",
+   "kw": "迷公 大乐透 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "桃子姐",
+   "cat": "大乐透",
+   "kw": "桃子姐 大乐透 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "迟丽颖",
+   "cat": "大乐透",
+   "kw": "迟丽颖 大乐透 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/大乐透/迟丽颖/1.jpg",
+     "size": 48640,
+     "src": "http://n.sinaimg.cn/sports/crawl/14/w480h334/20180415/3qn8-fzcyxmu9125618.jpg",
+     "page": "https://sports.sina.com.cn/l/2018-04-15/doc-ifzcyxmu9127672.shtml",
+     "title": "迟丽颖大乐透第18043期预测：前区胆码05 09_彩票_新浪竞技风暴_新浪网",
+     "issue": "18043",
+     "verified": false,
+     "fetchedAt": "2026-12-13T05:23:28.993Z"
+    }
+   ]
+  },
+  {
+   "name": "九头鸟",
+   "cat": "大乐透",
+   "kw": "九头鸟 大乐透 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "金手指",
+   "cat": "大乐透",
+   "kw": "金手指 大乐透 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "太湖字谜",
+   "cat": "3D",
+   "kw": "太湖字谜 3D 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/3D/太湖字谜/1.png",
+     "size": 35462,
+     "src": "https://img.cpzj.com/sd/thds/2026331.png",
+     "page": "https://www.3d178.cn/zimi/thzm/229867.shtml",
+     "title": "3d第2026331期太湖字谜：两块玉，配成双，练武功，梅花桩_太湖钓叟字谜_3D字谜_3D之家",
+     "issue": "2026331",
+     "verified": false,
+     "fetchedAt": "2026-12-13T05:23:44.115Z"
+    }
+   ]
   },
   {
    "name": "金手指",
@@ -41,19 +122,8 @@ const MINGJIA_DATA = {
      "verified": false,
      "fetchedAt": "2026-12-12T03:05:02.922Z"
     }
-   ]
-  },
-  {
-   "name": "九头鸟",
-   "cat": "双色球",
-   "kw": "九头鸟 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "武汉华哥",
-   "cat": "双色球",
-   "kw": "武汉华哥 双色球 字谜 参考图",
-   "imgs": []
+   ],
+   "stale": true
   },
   {
    "name": "貂蝉杀",
@@ -70,19 +140,8 @@ const MINGJIA_DATA = {
      "verified": false,
      "fetchedAt": "2026-12-13T01:52:17.451Z"
     }
-   ]
-  },
-  {
-   "name": "名家精",
-   "cat": "双色球",
-   "kw": "名家精 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "鸭梨红",
-   "cat": "双色球",
-   "kw": "鸭梨红 双色球 字谜 参考图",
-   "imgs": []
+   ],
+   "stale": true
   },
   {
    "name": "黄大仙",
@@ -99,7 +158,8 @@ const MINGJIA_DATA = {
      "verified": false,
      "fetchedAt": "2026-12-12T03:05:38.788Z"
     }
-   ]
+   ],
+   "stale": true
   },
   {
    "name": "东北人杀",
@@ -116,7 +176,8 @@ const MINGJIA_DATA = {
      "verified": false,
      "fetchedAt": "2026-12-12T03:05:43.224Z"
     }
-   ]
+   ],
+   "stale": true
   },
   {
    "name": "峨眉道姑",
@@ -133,13 +194,8 @@ const MINGJIA_DATA = {
      "verified": false,
      "fetchedAt": "2026-12-13T01:52:41.165Z"
     }
-   ]
-  },
-  {
-   "name": "蓝号迷",
-   "cat": "双色球",
-   "kw": "蓝号迷 双色球 字谜 参考图",
-   "imgs": []
+   ],
+   "stale": true
   },
   {
    "name": "林黛玉",
@@ -156,7 +212,8 @@ const MINGJIA_DATA = {
      "verified": false,
      "fetchedAt": "2026-12-13T01:52:50.810Z"
     }
-   ]
+   ],
+   "stale": true
   },
   {
    "name": "南山大师",
@@ -190,24 +247,6 @@ const MINGJIA_DATA = {
      "issue": "",
      "verified": false,
      "fetchedAt": "2026-12-12T19:09:22.637Z"
-    }
-   ],
-   "stale": true
-  },
-  {
-   "name": "排三字谜",
-   "cat": "排列三",
-   "kw": "排三字谜 排列三 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/排列三/排三字谜/1.jpeg",
-     "size": 69099,
-     "src": "https://www.7cxk.com/public/upload/2007/a4f39da8-3465-49e6-8b0c-ebd69b58238b.jpeg",
-     "page": "https://www.7cxk.com/p-4143465.html?__HY=3de7763951abec6bcbb91365db08dca761776873741_11347338",
-     "title": "排三字谜图谜官方下载安装-排三字谜图谜一加版下载 v80.3.90.5-七彩学科下载网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-12T19:09:38.029Z"
     }
    ],
    "stale": true
@@ -270,6 +309,60 @@ const MINGJIA_DATA = {
    "name": "迟丽颖",
    "cat": "双色球",
    "kw": "迟丽颖 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "万里挑一",
+   "cat": "双色球",
+   "kw": "万里挑一 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "青岛大磊",
+   "cat": "双色球",
+   "kw": "青岛大磊 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "明哥看彩",
+   "cat": "双色球",
+   "kw": "明哥看彩 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "岳阳飞飞",
+   "cat": "双色球",
+   "kw": "岳阳飞飞 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "九头鸟",
+   "cat": "双色球",
+   "kw": "九头鸟 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "武汉华哥",
+   "cat": "双色球",
+   "kw": "武汉华哥 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "名家精",
+   "cat": "双色球",
+   "kw": "名家精 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "鸭梨红",
+   "cat": "双色球",
+   "kw": "鸭梨红 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "蓝号迷",
+   "cat": "双色球",
+   "kw": "蓝号迷 双色球 字谜 参考图",
    "imgs": []
   },
   {
@@ -360,72 +453,6 @@ const MINGJIA_DATA = {
    "name": "青云万里",
    "cat": "双色球",
    "kw": "青云万里 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "鲤鱼得财",
-   "cat": "双色球",
-   "kw": "鲤鱼得财 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "朱大姐",
-   "cat": "双色球",
-   "kw": "朱大姐 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "闪享",
-   "cat": "大乐透",
-   "kw": "闪享 大乐透 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "幸丹丹",
-   "cat": "大乐透",
-   "kw": "幸丹丹 大乐透 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "太湖字谜",
-   "cat": "大乐透",
-   "kw": "太湖字谜 大乐透 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "迷公",
-   "cat": "大乐透",
-   "kw": "迷公 大乐透 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "桃子姐",
-   "cat": "大乐透",
-   "kw": "桃子姐 大乐透 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "迟丽颖",
-   "cat": "大乐透",
-   "kw": "迟丽颖 大乐透 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "九头鸟",
-   "cat": "大乐透",
-   "kw": "九头鸟 大乐透 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "金手指",
-   "cat": "大乐透",
-   "kw": "金手指 大乐透 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "太湖字谜",
-   "cat": "3D",
-   "kw": "太湖字谜 3D 字谜 参考图",
    "imgs": []
   },
   {
@@ -557,11 +584,6 @@ const MINGJIA_DATA = {
  ],
  "history": [
   {
-   "at": "2026-12-9 08:28:06",
-   "names": 71,
-   "imgs": 1
-  },
-  {
    "at": "2026-12-9 09:10:18",
    "names": 71,
    "imgs": 1
@@ -675,6 +697,11 @@ const MINGJIA_DATA = {
    "at": "2026-12-13 09:52:53",
    "names": 71,
    "imgs": 11
+  },
+  {
+   "at": "2026-12-13 13:23:47",
+   "names": 71,
+   "imgs": 13
   }
  ],
  "bootstrapExpiresAt": null,
