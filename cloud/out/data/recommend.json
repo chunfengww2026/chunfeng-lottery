@@ -1,81 +1,8 @@
 {
- "updated": "2026-12-13 16:12",
+ "updated": "2026-12-14 07:35",
  "red": 0,
  "black": 0,
  "rate": "—",
- "unfinished": 1,
- "history": [
-  {
-   "dateStr": "2026-12-13 16:12",
-   "finishTime": 1797149520000,
-   "verdict": "",
-   "matches": [
-    {
-     "matchNo": "周日006",
-     "teams": "马竞 vs 巴伦西亚",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 70.5,
-     "status": "pending",
-     "finishTime": 1797149520000,
-     "league": "西甲",
-     "odds": 1.42,
-     "time": "2026-12-13 21:00"
-    },
-    {
-     "matchNo": "周日008",
-     "teams": "阿森纳 vs 伯恩茅斯",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 60.6,
-     "status": "pending",
-     "finishTime": 1797149520000,
-     "league": "英超",
-     "odds": 1.62,
-     "time": "2026-12-13 22:00"
-    },
-    {
-     "matchNo": "周日016",
-     "teams": "霍芬海姆 vs 拜仁",
-     "pick": "客胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 63.6,
-     "status": "pending",
-     "finishTime": 1797149520000,
-     "league": "德甲",
-     "odds": 1.85,
-     "time": "2026-12-14 00:30"
-    },
-    {
-     "matchNo": "周一002",
-     "teams": "尤文图斯 vs 蒙扎",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 70.5,
-     "status": "pending",
-     "finishTime": 1797149520000,
-     "league": "意甲",
-     "odds": 1.4,
-     "time": "2026-12-15 03:45"
-    },
-    {
-     "matchNo": "周一006",
-     "teams": "本菲卡 vs 布拉加",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 66.2,
-     "status": "pending",
-     "finishTime": 1797149520000,
-     "league": "葡超",
-     "odds": 1.45,
-     "time": "2026-12-15 04:15"
-    }
-   ]
-  }
- ]
+ "unfinished": 0,
+ "history": []
 }

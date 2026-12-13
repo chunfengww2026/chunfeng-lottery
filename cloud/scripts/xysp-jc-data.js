@@ -9,40 +9,11 @@
    ⚠️ 保留窗口是 30 天不是 72 小时 —— 竞彩实票不是每天有人晒，
       按 72 小时卡会永远是空的（见 build-xysp-tt.mjs 里的实测说明）。
    图片是【外链】（头条签名图没有防盗链），页面里不存图片本体。
-   更新时间：2026-12-13 16:10:26
+   更新时间：2026-12-14 07:33:29
    ============================================================ */
 
 const XYSP_JC_DATA = {
- "updated": "2026-12-13 16:10:26",
- "items": [
-  {
-   "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/c32e08daf7744c0fa3cd469f3e89ec29~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805846400&x-signature=XFCk8hwdWW7xrEM4ZYufcQ%2F7A0E%3D",
-   "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/c32e08daf7744c0fa3cd469f3e89ec29~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805846400&x-signature=XFCk8hwdWW7xrEM4ZYufcQ%2F7A0E%3D",
-   "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/c32e08daf7744c0fa3cd469f3e89ec29~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1805846400&x-signature=9IiDB864jIxh05w9VQPVuwCAmhY%3D",
-   "title": "胜负彩26184期：14场只有一格敢单，拜仁那场越深越不该碰",
-   "url": "https://toutiao.com/group/7718526496981254685/",
-   "at": "2026-12-13T01:55:52.181Z",
-   "src": "tt",
-   "cat": "jc",
-   "game": "胜负彩",
-   "games": [],
-   "issue": "",
-   "seen": "2026-12-13T05:31:57.596Z",
-   "whenMs": 1797109654000,
-   "seenMs": 1797139917596,
-   "drawMs": null,
-   "nextMs": null,
-   "atMs": 1797126952181,
-   "drawAt": "",
-   "nextAt": null,
-   "drawGid": "",
-   "expireAt": "2026-12-14T05:31:57.596Z",
-   "rule": "cap",
-   "author": "天天看书",
-   "when": "2026-12-13 05:07:34",
-   "postId": "7718526496981254685",
-   "px": 132300
-  }
- ],
+ "updated": "2026-12-14 07:33:29",
+ "items": [],
  "firstSeenRegistry": {}
 };
