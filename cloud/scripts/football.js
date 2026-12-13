@@ -1389,7 +1389,7 @@ const FOOTBALL_DATA = {
     "reco": {
      "pick": "away",
      "label": "客胜",
-     "confidence": 40,
+     "confidence": 41.1,
      "prob": {
       "home": 25.9,
       "draw": 34.1,
@@ -23687,6 +23687,12 @@ const FOOTBALL_DATA = {
      "score": 2,
      "red": 0,
      "rank": 15
+    },
+    "away": {
+     "name": "鹿岛鹿角",
+     "score": 1,
+     "red": 0,
+     "rank": 8
     },
     "odds": {
      "asian": {

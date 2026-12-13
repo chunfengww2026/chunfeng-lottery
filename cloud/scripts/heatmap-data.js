@@ -1,7 +1,7 @@
 /* ============================================================
    heatmap-data.js —— 实票统计热力图数据（程序生成，勿手改）
 
-   生成时间：2026-12-13 10:00
+   生成时间：2026-12-13 15:28
    生成脚本：build-heatmap.mjs
    本次彩种：ssq、dlt
    数据来源：ocr-xysp
@@ -14,22 +14,22 @@
    ============================================================ */
 
 const HEATMAP_DATA = {
-  updated: '2026-12-13 10:00',
+  updated: '2026-12-13 15:28',
   source: 'ocr-xysp',
   games: {
     ssq: {
       name: '双色球',
       issue: '2026143',
       drawDate: '2026-12-13',
-      madeAt: '2026-12-13 09:57',
+      madeAt: '2026-12-13 15:24',
       source: 'ocr-xysp',
       sourceLabel: '全网公开晒票照片识别',
-      sampleCount: 6,
-      numberPosts: 6,
-      note: '识别自一起彩幸运晒票页第 26143 期公开票面照片（翻 2 页）（有效票 6 张：单式 6 张）',
-      ocr: { posts: 5, urls: 7, downloaded: 7, downloadFailed: 0, cacheHits: 0, recognized: 1, tickets: 6, secs: 165.2, err: '' },
-      front: { label: '红球', color: 'red', total: 37, items: [{ num: 29, pct: 10.81, count: 4 }, { num: 25, pct: 8.11, count: 3 }, { num: 31, pct: 8.11, count: 3 }, { num: 1, pct: 5.41, count: 2 }, { num: 6, pct: 5.41, count: 2 }, { num: 8, pct: 5.41, count: 2 }, { num: 9, pct: 5.41, count: 2 }, { num: 11, pct: 5.41, count: 2 }, { num: 14, pct: 5.41, count: 2 }, { num: 20, pct: 5.41, count: 2 }, { num: 23, pct: 5.41, count: 2 }, { num: 27, pct: 5.41, count: 2 }, { num: 4, pct: 2.7, count: 1 }, { num: 5, pct: 2.7, count: 1 }, { num: 7, pct: 2.7, count: 1 }, { num: 12, pct: 2.7, count: 1 }, { num: 15, pct: 2.7, count: 1 }, { num: 16, pct: 2.7, count: 1 }, { num: 22, pct: 2.7, count: 1 }, { num: 28, pct: 2.7, count: 1 }, { num: 32, pct: 2.7, count: 1 }, { num: 2, pct: 0, count: 0 }, { num: 3, pct: 0, count: 0 }, { num: 10, pct: 0, count: 0 }, { num: 13, pct: 0, count: 0 }, { num: 17, pct: 0, count: 0 }, { num: 18, pct: 0, count: 0 }, { num: 19, pct: 0, count: 0 }, { num: 21, pct: 0, count: 0 }, { num: 24, pct: 0, count: 0 }, { num: 26, pct: 0, count: 0 }, { num: 30, pct: 0, count: 0 }, { num: 33, pct: 0, count: 0 }] },
-      back: { label: '蓝球', color: 'blue', total: 6, items: [{ num: 14, pct: 83.33, count: 5 }, { num: 1, pct: 16.67, count: 1 }, { num: 2, pct: 0, count: 0 }, { num: 3, pct: 0, count: 0 }, { num: 4, pct: 0, count: 0 }, { num: 5, pct: 0, count: 0 }, { num: 6, pct: 0, count: 0 }, { num: 7, pct: 0, count: 0 }, { num: 8, pct: 0, count: 0 }, { num: 9, pct: 0, count: 0 }, { num: 10, pct: 0, count: 0 }, { num: 11, pct: 0, count: 0 }, { num: 12, pct: 0, count: 0 }, { num: 13, pct: 0, count: 0 }, { num: 15, pct: 0, count: 0 }, { num: 16, pct: 0, count: 0 }] }
+      sampleCount: 9,
+      numberPosts: 9,
+      note: '识别自一起彩幸运晒票页第 26143 期公开票面照片（有效票 9 张：单式 8 张 / 复式 1 张）',
+      ocr: { posts: 0, urls: 14, downloaded: 14, downloadFailed: 0, cacheHits: 0, recognized: 5, tickets: 9, secs: 189.4, err: '' },
+      front: { label: '红球', color: 'red', total: 62, items: [{ num: 8, pct: 6.45, count: 4 }, { num: 25, pct: 6.45, count: 4 }, { num: 29, pct: 6.45, count: 4 }, { num: 1, pct: 4.84, count: 3 }, { num: 5, pct: 4.84, count: 3 }, { num: 6, pct: 4.84, count: 3 }, { num: 9, pct: 4.84, count: 3 }, { num: 20, pct: 4.84, count: 3 }, { num: 31, pct: 4.84, count: 3 }, { num: 32, pct: 4.84, count: 3 }, { num: 3, pct: 3.23, count: 2 }, { num: 4, pct: 3.23, count: 2 }, { num: 7, pct: 3.23, count: 2 }, { num: 11, pct: 3.23, count: 2 }, { num: 12, pct: 3.23, count: 2 }, { num: 14, pct: 3.23, count: 2 }, { num: 15, pct: 3.23, count: 2 }, { num: 16, pct: 3.23, count: 2 }, { num: 23, pct: 3.23, count: 2 }, { num: 27, pct: 3.23, count: 2 }, { num: 28, pct: 3.23, count: 2 }, { num: 2, pct: 1.61, count: 1 }, { num: 10, pct: 1.61, count: 1 }, { num: 17, pct: 1.61, count: 1 }, { num: 19, pct: 1.61, count: 1 }, { num: 22, pct: 1.61, count: 1 }, { num: 30, pct: 1.61, count: 1 }, { num: 33, pct: 1.61, count: 1 }, { num: 13, pct: 0, count: 0 }, { num: 18, pct: 0, count: 0 }, { num: 21, pct: 0, count: 0 }, { num: 24, pct: 0, count: 0 }, { num: 26, pct: 0, count: 0 }] },
+      back: { label: '蓝球', color: 'blue', total: 12, items: [{ num: 14, pct: 41.67, count: 5 }, { num: 12, pct: 16.67, count: 2 }, { num: 1, pct: 8.33, count: 1 }, { num: 2, pct: 8.33, count: 1 }, { num: 8, pct: 8.33, count: 1 }, { num: 11, pct: 8.33, count: 1 }, { num: 13, pct: 8.33, count: 1 }, { num: 3, pct: 0, count: 0 }, { num: 4, pct: 0, count: 0 }, { num: 5, pct: 0, count: 0 }, { num: 6, pct: 0, count: 0 }, { num: 7, pct: 0, count: 0 }, { num: 9, pct: 0, count: 0 }, { num: 10, pct: 0, count: 0 }, { num: 15, pct: 0, count: 0 }, { num: 16, pct: 0, count: 0 }] }
     },
     dlt: {
       name: '大乐透',
