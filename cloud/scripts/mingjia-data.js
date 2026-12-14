@@ -1,13 +1,7 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/14 15:56:34） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/14 19:03:10） */
 const MINGJIA_DATA = {
- "updated": "2026-12-14 15:56:34",
+ "updated": "2026-12-14 19:03:10",
  "list": [
-  {
-   "name": "明哥看彩",
-   "cat": "双色球",
-   "kw": "明哥看彩 双色球 字谜 参考图",
-   "imgs": []
-  },
   {
    "name": "岳阳飞飞",
    "cat": "双色球",
@@ -72,6 +66,12 @@ const MINGJIA_DATA = {
    "name": "司马迁",
    "cat": "双色球",
    "kw": "司马迁 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "枣庄红人",
+   "cat": "双色球",
+   "kw": "枣庄红人 双色球 字谜 参考图",
    "imgs": []
   },
   {
@@ -273,9 +273,9 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "枣庄红人",
+   "name": "明哥看彩",
    "cat": "双色球",
-   "kw": "枣庄红人 双色球 字谜 参考图",
+   "kw": "明哥看彩 双色球 字谜 参考图",
    "imgs": []
   },
   {
@@ -539,11 +539,6 @@ const MINGJIA_DATA = {
  ],
  "history": [
   {
-   "at": "2026-12-10 13:29:04",
-   "names": 71,
-   "imgs": 6
-  },
-  {
    "at": "2026-12-10 15:53:29",
    "names": 71,
    "imgs": 6
@@ -655,6 +650,11 @@ const MINGJIA_DATA = {
   },
   {
    "at": "2026-12-14 15:56:34",
+   "names": 71,
+   "imgs": 9
+  },
+  {
+   "at": "2026-12-14 19:03:10",
    "names": 71,
    "imgs": 9
   }
