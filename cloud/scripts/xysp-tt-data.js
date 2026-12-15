@@ -6,12 +6,43 @@
    ⚠️ 本文件【不直接】被页面读 —— build-xysp.mjs 会把它合进
       xysp-data.js 的 games.tt，页面只读 xysp-data.js。
    图片是【外链】（头条签名图没有防盗链），页面里不存图片本体。
-   更新时间：2026-12-15 19:55:07
+   更新时间：2026-12-15 21:53:46
    ============================================================ */
 
 const XYSP_TT_DATA = {
- "updated": "2026-12-15 19:55:07",
+ "updated": "2026-12-15 21:53:46",
  "items": [
+  {
+   "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/4f2069611c734b4eaeede57bd37a2953~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806019200&x-signature=kM0UKTEJ25lauumRQuOLCMpqxbE%3D",
+   "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/4f2069611c734b4eaeede57bd37a2953~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806019200&x-signature=kM0UKTEJ25lauumRQuOLCMpqxbE%3D",
+   "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/d32f9a32b8ed40c69eeca18b75fc18ed~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806019200&x-signature=IrvTN2KH%2Be6TIQoZKvWuBsW5KsA%3D",
+   "title": "排列 3、排列 5 第 26335 期网友晒票（12 月 15 日）",
+   "url": "http://toutiao.com/item/7719512761369100810/",
+   "at": "2026-12-15T13:53:46.715Z",
+   "src": "tt",
+   "cat": "tt",
+   "game": "排列3、排列5",
+   "games": [
+    "pl3",
+    "pl5"
+   ],
+   "issue": "26335",
+   "seen": "2026-12-15T13:53:46.715Z",
+   "whenMs": 1797339125000,
+   "seenMs": 1797342826715,
+   "drawMs": 1797424200000,
+   "nextMs": 1797424200000,
+   "atMs": 1797342826715,
+   "drawAt": "2026-12-16T12:30:00.000Z",
+   "nextAt": 1797424200000,
+   "drawGid": "pl3",
+   "expireAt": "2026-12-16T13:53:46.715Z",
+   "rule": "first-capture-24h",
+   "author": "优雅奶酪6hWlg9",
+   "when": "2026-12-15 20:52:05",
+   "postId": "7719512761369100810",
+   "px": 132300
+  },
   {
    "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/b6835e4bec314293a89969c41983bf2c~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806019200&x-signature=1NCyI%2FXHdMREEwURBW9kNOQ8nd4%3D",
    "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/b6835e4bec314293a89969c41983bf2c~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806019200&x-signature=1NCyI%2FXHdMREEwURBW9kNOQ8nd4%3D",
@@ -4590,6 +4621,7 @@ const XYSP_TT_DATA = {
   "/tos-cn-i-ezhpy3drpa/dfcdf106a8bb4ceb8973648a75ae24f4~tplv-26tn0yjwph-cspd-v1.jpg": 1797335707201,
   "/tos-cn-i-ezhpy3drpa/d4e67bba1a824ca689e9dbb54e1763d0~tplv-26tn0yjwph-cspd-v1.jpg": 1797335707201,
   "/tos-cn-i-ezhpy3drpa/65e20e51740648f29ce505eaaf7f3716~tplv-26tn0yjwph-cspd-v1.jpg": 1797335707201,
-  "/tos-cn-i-ezhpy3drpa/5cded2497be345b0a335e6a88774d850~tplv-26tn0yjwph-cspd-v1.jpg": 1797335707201
+  "/tos-cn-i-ezhpy3drpa/5cded2497be345b0a335e6a88774d850~tplv-26tn0yjwph-cspd-v1.jpg": 1797335707201,
+  "/tos-cn-i-ezhpy3drpa/4f2069611c734b4eaeede57bd37a2953~tplv-26tn0yjwph-cspd-v1.jpg": 1797342826715
  }
 };
