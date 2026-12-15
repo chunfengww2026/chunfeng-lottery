@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 · 2026-12-15 15:24 */
+/* 自动生成，请勿手动编辑 · 2026-12-15 15:59 */
 const JC_DATA = {
- "updated": "2026-12-15 15:24",
+ "updated": "2026-12-15 15:59",
  "stat": {
   "total": 6,
   "upcoming": 6,
@@ -58,9 +58,9 @@ const JC_DATA = {
       "away": 3.5
      },
      "live": {
-      "home": 2.25,
-      "draw": 3.75,
-      "away": 2.8
+      "home": 2.38,
+      "draw": 3.6,
+      "away": 2.7
      }
     },
     "overunder": {
@@ -70,20 +70,20 @@ const JC_DATA = {
       "under": 0.98
      },
      "live": {
-      "line": 0.85,
+      "line": 1,
       "over": 3,
-      "under": 0.95
+      "under": 0.8
      }
     }
    },
    "reco": {
     "pick": "home",
     "label": "主胜",
-    "confidence": 47,
+    "confidence": 46.2,
     "prob": {
-     "home": 47,
-     "draw": 24.1,
-     "away": 28.9
+     "home": 46.2,
+     "draw": 24.5,
+     "away": 29.3
     },
     "clear": false,
     "margin": 6.8,
@@ -93,13 +93,13 @@ const JC_DATA = {
      "pick": "home",
      "label": "主胜",
      "prob": {
-      "home": 47,
-      "draw": 24.1,
-      "away": 28.9
+      "home": 46.2,
+      "draw": 24.5,
+      "away": 29.3
      },
-     "confidence": 47,
+     "confidence": 46.2,
      "signals": [
-      "初盘→即时：主胜-8.3pp / 平局+1.3pp / 客胜+7.0pp",
+      "初盘→即时：主胜-10.6pp / 平局+2.3pp / 客胜+8.3pp",
       "亚盘客队方向变深，水位上升"
      ],
      "missing": [
@@ -110,9 +110,9 @@ const JC_DATA = {
      ],
      "risk": [],
      "ev": {
-      "home": 5.8,
-      "draw": -9.5,
-      "away": -19.2
+      "home": 10,
+      "draw": -11.8,
+      "away": -20.9
      },
      "handicap": null,
      "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
@@ -189,9 +189,9 @@ const JC_DATA = {
       "away": 1.86
      },
      "live": {
-      "home": 3.6,
+      "home": 3.5,
       "draw": 3.8,
-      "away": 1.86
+      "away": 1.9
      }
     },
     "overunder": {
@@ -210,27 +210,27 @@ const JC_DATA = {
    "reco": {
     "pick": "away",
     "label": "客胜",
-    "confidence": 49.8,
+    "confidence": 49.5,
     "prob": {
-     "home": 25.8,
+     "home": 26,
      "draw": 24.4,
-     "away": 49.8
+     "away": 49.5
     },
     "clear": true,
-    "margin": 7.9,
+    "margin": 7.5,
     "rqLine": "受半球",
     "type": "three",
     "marketAnalysis": {
      "pick": "away",
      "label": "客胜",
      "prob": {
-      "home": 25.8,
+      "home": 26,
       "draw": 24.4,
-      "away": 49.8
+      "away": 49.5
      },
-     "confidence": 49.8,
+     "confidence": 49.5,
      "signals": [
-      "初盘→即时：主胜+0.0pp / 平局+0.0pp / 客胜+0.0pp",
+      "初盘→即时：主胜+0.8pp / 平局+0.1pp / 客胜-0.9pp",
       "亚盘未变盘；水位只作辅助核对"
      ],
      "missing": [
@@ -241,9 +241,9 @@ const JC_DATA = {
      ],
      "risk": [],
      "ev": {
-      "home": -7.3,
-      "draw": -7.3,
-      "away": -7.3
+      "home": -8.9,
+      "draw": -7.2,
+      "away": -5.9
      },
      "handicap": null,
      "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
@@ -810,7 +810,7 @@ const JC_DATA = {
   "source": "official-mirror",
   "from": "公开竞彩奖金页同步的SP原值",
   "sourceUrl": "https://trade.500.com/jczq/?playid=269&g=2",
-  "updated": "2026-12-15 15:24",
+  "updated": "2026-12-15 15:59",
   "officialUpdate": "",
   "inSale": 6,
   "list": [
