@@ -1,42 +1,8 @@
 {
- "updated": "2026-12-14 19:09",
+ "updated": "2026-12-15 15:43",
  "red": 0,
  "black": 0,
  "rate": "—",
- "unfinished": 1,
- "history": [
-  {
-   "dateStr": "2026-12-14 19:09",
-   "finishTime": 1797246540000,
-   "verdict": "",
-   "matches": [
-    {
-     "matchNo": "周一002",
-     "teams": "尤文图斯 vs 蒙扎",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 73.1,
-     "status": "pending",
-     "finishTime": 1797246540000,
-     "league": "意甲",
-     "odds": 1.36,
-     "time": "2026-12-15 03:45"
-    },
-    {
-     "matchNo": "周一006",
-     "teams": "本菲卡 vs 布拉加",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 66.8,
-     "status": "pending",
-     "finishTime": 1797246540000,
-     "league": "葡超",
-     "odds": 1.42,
-     "time": "2026-12-15 04:15"
-    }
-   ]
-  }
- ]
+ "unfinished": 0,
+ "history": []
 }
