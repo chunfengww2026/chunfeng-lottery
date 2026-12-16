@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 · 2026-12-16 09:04 */
+/* 自动生成，请勿手动编辑 · 2026-12-16 09:17 */
 const JC_DATA = {
- "updated": "2026-12-16 09:04",
+ "updated": "2026-12-16 09:17",
  "stat": {
   "total": 6,
   "upcoming": 5,
@@ -785,185 +785,131 @@ const JC_DATA = {
   }
  ],
  "sp": {
-  "source": "official",
-  "from": "体彩官网 webapi.sporttery.cn（getMatchCalculatorV1）· 官方 SP 原值",
-  "updated": "2026-12-16 09:04",
-  "officialUpdate": "2026-12-15 21:16:04",
+  "source": "official-mirror",
+  "from": "公开竞彩奖金页同步的SP原值",
+  "sourceUrl": "https://trade.500.com/jczq/?playid=269&g=2",
+  "updated": "2026-12-16 09:17",
+  "officialUpdate": "",
   "inSale": 5,
   "list": [
    {
     "code": "周三001",
-    "matchNum": "3001",
-    "league": "日职",
-    "time": "2026-12-16 18:00:00",
+    "time": "2026-12-16 18:00",
     "home": "大阪钢巴",
     "away": "柏太阳神",
+    "league": "日职",
+    "matchNum": "3001",
     "had": {
      "h": 3.6,
      "d": 3.7,
-     "a": 1.69,
-     "update": "2026-12-15 19:15:57"
+     "a": 1.69
     },
     "hhad": {
-     "line": "+1",
      "h": 1.86,
      "d": 3.45,
      "a": 3.22,
-     "update": "2026-12-15 19:16:04"
+     "line": "1"
     },
+    "saleEnd": "2026-12-16 18:00:00",
     "parlay": {
      "HAD": true,
      "HHAD": true
-    },
-    "single": {
-     "HAD": {
-      "single": 0,
-      "betSingle": 0
-     },
-     "HHAD": {
-      "single": 0,
-      "betSingle": 0
-     }
     }
    },
    {
     "code": "周三002",
-    "matchNum": "3002",
-    "league": "日职",
-    "time": "2026-12-16 18:00:00",
+    "time": "2026-12-16 18:00",
     "home": "鹿岛鹿角",
     "away": "町田泽维",
+    "league": "日职",
+    "matchNum": "3002",
     "had": {
      "h": 2.31,
      "d": 3.05,
-     "a": 2.64,
-     "update": "2026-12-15 14:31:31"
+     "a": 2.64
     },
     "hhad": {
-     "line": "-1",
      "h": 5.4,
      "d": 3.85,
      "a": 1.44,
-     "update": "2026-12-15 14:31:35"
+     "line": "-1"
     },
+    "saleEnd": "2026-12-16 18:00:00",
     "parlay": {
      "HAD": true,
      "HHAD": true
-    },
-    "single": {
-     "HAD": {
-      "single": 0,
-      "betSingle": 0
-     },
-     "HHAD": {
-      "single": 0,
-      "betSingle": 0
-     }
     }
    },
    {
     "code": "周三004",
-    "matchNum": "3004",
-    "league": "英联赛杯",
-    "time": "2026-12-17 03:30:00",
+    "time": "2026-12-17 03:30",
     "home": "水晶宫",
     "away": "桑德兰",
+    "league": "英联赛杯",
+    "matchNum": "3004",
     "had": {
      "h": 1.9,
      "d": 3.1,
-     "a": 3.45,
-     "update": "2026-12-15 09:17:14"
+     "a": 3.45
     },
     "hhad": {
-     "line": "-1",
      "h": 3.93,
      "d": 3.5,
      "a": 1.67,
-     "update": "2026-12-15 09:17:14"
+     "line": "-1"
     },
+    "saleEnd": "2026-12-16 22:00:00",
     "parlay": {
      "HAD": true,
      "HHAD": true
-    },
-    "single": {
-     "HAD": {
-      "single": 0,
-      "betSingle": 0
-     },
-     "HHAD": {
-      "single": 0,
-      "betSingle": 0
-     }
     }
    },
    {
     "code": "周三005",
-    "matchNum": "3005",
-    "league": "英联赛杯",
-    "time": "2026-12-17 04:00:00",
+    "time": "2026-12-17 04:00",
     "home": "利物浦",
     "away": "伯恩茅斯",
+    "league": "英联赛杯",
+    "matchNum": "3005",
     "had": {
      "h": 1.68,
      "d": 3.58,
-     "a": 3.77,
-     "update": "2026-12-15 21:16:04"
+     "a": 3.77
     },
     "hhad": {
-     "line": "-1",
      "h": 3.1,
      "d": 3.55,
      "a": 1.87,
-     "update": "2026-12-15 16:05:32"
+     "line": "-1"
     },
+    "saleEnd": "2026-12-16 22:00:00",
     "parlay": {
      "HAD": true,
      "HHAD": true
-    },
-    "single": {
-     "HAD": {
-      "single": 0,
-      "betSingle": 0
-     },
-     "HHAD": {
-      "single": 0,
-      "betSingle": 0
-     }
     }
    },
    {
     "code": "周三006",
-    "matchNum": "3006",
-    "league": "意大利杯",
-    "time": "2026-12-17 04:00:00",
+    "time": "2026-12-17 04:00",
     "home": "那不勒斯",
     "away": "佛罗伦萨",
+    "league": "意大利杯",
+    "matchNum": "3006",
     "had": {
      "h": 1.58,
      "d": 3.6,
-     "a": 4.37,
-     "update": "2026-12-15 18:37:32"
+     "a": 4.37
     },
     "hhad": {
-     "line": "-1",
      "h": 2.9,
      "d": 3.28,
      "a": 2.04,
-     "update": "2026-12-15 18:37:37"
+     "line": "-1"
     },
+    "saleEnd": "2026-12-16 22:00:00",
     "parlay": {
      "HAD": true,
      "HHAD": true
-    },
-    "single": {
-     "HAD": {
-      "single": 0,
-      "betSingle": 0
-     },
-     "HHAD": {
-      "single": 0,
-      "betSingle": 0
-     }
     }
    }
   ]
