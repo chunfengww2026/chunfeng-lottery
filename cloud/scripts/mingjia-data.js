@@ -140,24 +140,6 @@ const MINGJIA_DATA = {
    "stale": true
   },
   {
-   "name": "3D字谜",
-   "cat": "3D",
-   "kw": "3D字谜 3D 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/3D/3D字谜/1.png",
-     "size": 34854,
-     "src": "https://img.cpzj.com/sd/thds/2026171.png",
-     "page": "https://www.3d178.cn/zimi/thzm/222678.shtml",
-     "title": "3d第2026171期太湖字谜：三少爷，喝醉酒，那一剑，无敌手_太湖钓叟字谜_3D字谜_3D之家",
-     "issue": "2026171",
-     "verified": false,
-     "fetchedAt": "2026-12-15T11:04:45.044Z"
-    }
-   ],
-   "stale": true
-  },
-  {
    "name": "迟丽颖",
    "cat": "大乐透",
    "kw": "迟丽颖 大乐透 字谜 参考图",
