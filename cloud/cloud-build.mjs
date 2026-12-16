@@ -976,18 +976,22 @@ function coverageOf(ctx) {
   Object.keys(ctx.__T).forEach((gid) => {
     let ok = false;
     let issue = '';
+    let nd = '', ni = '';
     try {
-      const nd = ctx.__nextDate ? ctx.__nextDate(gid) : '';
-      const ni = ctx.__nextIssue ? ctx.__nextIssue(gid) : '';
+      nd = ctx.__nextDate ? ctx.__nextDate(gid) : '';
+      ni = ctx.__nextIssue ? ctx.__nextIssue(gid) : '';
       const rec = (nd && ctx.__get) ? ctx.__get(gid, nd) : null;
       if (rec && rec.images && Object.keys(rec.images).length) {
-        if (!ni || !rec.issue || String(rec.issue) === String(ni)) { ok = true; issue = rec.issue || ni; }
+        if (!ni || String(rec.issue || '') === String(ni)) { ok = true; issue = rec.issue || ni; }
       }
     } catch (e) { /* 忽略 */ }
     if (!ok) {
       try {
         const periods = ctx.__all(gid);
-        const cur = periods.filter((p) => !p.draw && p.images && Object.keys(p.images).length)[0];
+        // 历史开奖漏抓也会令旧记录没有 draw；不能据此认定本期已出号。
+        const today = beijingNow().date;
+        const cur = periods.find((p) => !p.draw && p.images && Object.keys(p.images).length &&
+          (ni ? String(p.issue || '') === String(ni) : p.date && p.date >= (nd || today)));
         if (cur) { ok = true; issue = cur.issue || cur.date || ''; }
       } catch (e) { /* 忽略 */ }
     }
