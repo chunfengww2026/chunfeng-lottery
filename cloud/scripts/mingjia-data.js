@@ -45,6 +45,35 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
+   "name": "闪享",
+   "cat": "大乐透",
+   "kw": "闪享 大乐透 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "幸丹丹",
+   "cat": "大乐透",
+   "kw": "幸丹丹 大乐透 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "3D字谜",
+   "cat": "3D",
+   "kw": "3D字谜 3D 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/3D/3D字谜/1.jpg",
+     "size": 703462,
+     "src": "https://tuku.cz89.com/ftp/yuwang/2024030/D40.jpg",
+     "page": "https://www.cz89.com/tuku/D40-2024030.htm",
+     "title": "030期3D字谜打印版_天牛3D图库",
+     "issue": "",
+     "verified": false,
+     "fetchedAt": "2026-12-16T06:48:23.499Z"
+    }
+   ]
+  },
+  {
    "name": "太湖字谜",
    "cat": "大乐透",
    "kw": "太湖字谜 大乐透 字谜 参考图",
@@ -112,24 +141,6 @@ const MINGJIA_DATA = {
      "issue": "",
      "verified": false,
      "fetchedAt": "2026-12-15T11:04:38.232Z"
-    }
-   ],
-   "stale": true
-  },
-  {
-   "name": "3D字谜",
-   "cat": "3D",
-   "kw": "3D字谜 3D 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/3D/3D字谜/1.png",
-     "size": 34854,
-     "src": "https://img.cpzj.com/sd/thds/2026171.png",
-     "page": "https://www.3d178.cn/zimi/thzm/222678.shtml",
-     "title": "3d第2026171期太湖字谜：三少爷，喝醉酒，那一剑，无敌手_太湖钓叟字谜_3D字谜_3D之家",
-     "issue": "2026171",
-     "verified": false,
-     "fetchedAt": "2026-12-15T11:04:45.044Z"
     }
    ],
    "stale": true
