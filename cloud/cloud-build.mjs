@@ -1889,6 +1889,12 @@ function finishOutput(freshRows) {
     const recoMissing = [];
     RECO_FILES.forEach((f) => {
       const sp = path.join(MOD, f);
+      if (f === 'jc-reco-view.js' && (!fs.existsSync(sp) || fs.statSync(sp).mtimeMs < RUN_START_MS || !fs.existsSync(path.join(OUT, 'football.html')))) {
+        const stale = path.join(OUT, f);
+        if (fs.existsSync(stale)) fs.unlinkSync(stale);
+        log('  ⏭ 推荐刷新文件本班未生成，保留线上版本，禁止发布仓库旧快照');
+        return;
+      }
       if (!fs.existsSync(sp)) { recoMissing.push(f); return; }
       fs.copyFileSync(sp, path.join(OUT, f));
       recoCopied.push(f);
