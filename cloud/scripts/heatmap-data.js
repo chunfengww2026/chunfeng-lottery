@@ -1,10 +1,10 @@
 /* ============================================================
    heatmap-data.js —— 实票统计热力图数据（程序生成，勿手改）
 
-   生成时间：2026-12-16 00:50
+   生成时间：2026-12-16 12:56
    生成脚本：build-heatmap.mjs
    本次彩种：ssq、dlt
-   数据来源：history-fallback
+   数据来源：mixed
 
    口径说明：
      · ocr-xysp          = 一起彩「幸运晒票」页当期【票面照片 OCR】识别出的号码占比
@@ -14,8 +14,8 @@
    ============================================================ */
 
 const HEATMAP_DATA = {
-  updated: '2026-12-16 00:50',
-  source: 'history-fallback',
+  updated: '2026-12-16 12:56',
+  source: 'mixed',
   games: {
     ssq: {
       name: '双色球',
@@ -35,15 +35,15 @@ const HEATMAP_DATA = {
       name: '大乐透',
       issue: '26144',
       drawDate: '2026-12-16',
-      madeAt: '2026-12-16 00:41',
-      source: 'history-fallback',
-      sourceLabel: '近 30 期开奖频率',
-      sampleCount: 30,
-      numberPosts: 0,
-      note: '晒票样本不足，改用近 30 期开奖号码频率（26114~26143）（当期晒票 9 篇 / 候选票面 12 张，能确认期号的只有 0 张）',
-      ocr: { posts: 9, urls: 12, downloaded: 12, downloadFailed: 0, cacheHits: 0, recognized: 1, tickets: 0, secs: 261.5, err: '期号确认的有效票只有 0 张（需 ≥2）；另有 1 张号码读出来了但票面期号认不出/不是当期，已丢弃' },
-      front: { label: '前区', color: 'red', total: 150, items: [{ num: 1, pct: 4.67, count: 7 }, { num: 2, pct: 4.67, count: 7 }, { num: 6, pct: 4.67, count: 7 }, { num: 12, pct: 4.67, count: 7 }, { num: 17, pct: 4.67, count: 7 }, { num: 18, pct: 4.67, count: 7 }, { num: 25, pct: 4.67, count: 7 }, { num: 32, pct: 4.67, count: 7 }, { num: 13, pct: 4, count: 6 }, { num: 24, pct: 4, count: 6 }, { num: 29, pct: 4, count: 6 }, { num: 19, pct: 3.33, count: 5 }, { num: 20, pct: 3.33, count: 5 }, { num: 4, pct: 2.67, count: 4 }, { num: 8, pct: 2.67, count: 4 }, { num: 11, pct: 2.67, count: 4 }, { num: 27, pct: 2.67, count: 4 }, { num: 28, pct: 2.67, count: 4 }, { num: 35, pct: 2.67, count: 4 }, { num: 3, pct: 2, count: 3 }, { num: 5, pct: 2, count: 3 }, { num: 9, pct: 2, count: 3 }, { num: 10, pct: 2, count: 3 }, { num: 14, pct: 2, count: 3 }, { num: 15, pct: 2, count: 3 }, { num: 21, pct: 2, count: 3 }, { num: 22, pct: 2, count: 3 }, { num: 26, pct: 2, count: 3 }, { num: 31, pct: 2, count: 3 }, { num: 33, pct: 2, count: 3 }, { num: 34, pct: 2, count: 3 }, { num: 23, pct: 1.33, count: 2 }, { num: 30, pct: 1.33, count: 2 }, { num: 7, pct: 0.67, count: 1 }, { num: 16, pct: 0.67, count: 1 }] },
-      back: { label: '后区', color: 'blue', total: 60, items: [{ num: 6, pct: 13.33, count: 8 }, { num: 9, pct: 11.67, count: 7 }, { num: 12, pct: 11.67, count: 7 }, { num: 4, pct: 10, count: 6 }, { num: 7, pct: 8.33, count: 5 }, { num: 8, pct: 8.33, count: 5 }, { num: 1, pct: 6.67, count: 4 }, { num: 2, pct: 6.67, count: 4 }, { num: 3, pct: 6.67, count: 4 }, { num: 10, pct: 6.67, count: 4 }, { num: 5, pct: 5, count: 3 }, { num: 11, pct: 5, count: 3 }] }
+      madeAt: '2026-12-16 12:47',
+      source: 'ocr-xysp',
+      sourceLabel: '晒票 3 张 + 近 30 期开奖频率补齐',
+      sampleCount: 3,
+      numberPosts: 3,
+      note: '识别自一起彩幸运晒票页第 26144 期公开票面照片（翻 2 页）（有效票 3 张：复式 3 张）　仅 3 张票样本 · 样本偏少，仅供参照；因晒票样本仅 3 张，已叠加近 30 期开奖号码频率，保证每个号都有数据',
+      ocr: { posts: 10, urls: 24, downloaded: 24, downloadFailed: 0, cacheHits: 0, recognized: 6, tickets: 3, secs: 538.6, err: '' },
+      front: { label: '前区', color: 'red', total: 35, items: [{ num: 7, pct: 8.57, count: 3 }, { num: 15, pct: 8.57, count: 3 }, { num: 20, pct: 8.57, count: 3 }, { num: 3, pct: 5.71, count: 2 }, { num: 9, pct: 5.71, count: 2 }, { num: 14, pct: 5.71, count: 2 }, { num: 16, pct: 5.71, count: 2 }, { num: 19, pct: 5.71, count: 2 }, { num: 25, pct: 5.71, count: 2 }, { num: 33, pct: 5.71, count: 2 }, { num: 2, pct: 2.86, count: 1 }, { num: 5, pct: 2.86, count: 1 }, { num: 8, pct: 2.86, count: 1 }, { num: 10, pct: 2.86, count: 1 }, { num: 11, pct: 2.86, count: 1 }, { num: 17, pct: 2.86, count: 1 }, { num: 18, pct: 2.86, count: 1 }, { num: 24, pct: 2.86, count: 1 }, { num: 26, pct: 2.86, count: 1 }, { num: 27, pct: 2.86, count: 1 }, { num: 32, pct: 2.86, count: 1 }, { num: 35, pct: 2.86, count: 1 }, { num: 1, pct: 0, count: 0 }, { num: 4, pct: 0, count: 0 }, { num: 6, pct: 0, count: 0 }, { num: 12, pct: 0, count: 0 }, { num: 13, pct: 0, count: 0 }, { num: 21, pct: 0, count: 0 }, { num: 22, pct: 0, count: 0 }, { num: 23, pct: 0, count: 0 }, { num: 28, pct: 0, count: 0 }, { num: 29, pct: 0, count: 0 }, { num: 30, pct: 0, count: 0 }, { num: 31, pct: 0, count: 0 }, { num: 34, pct: 0, count: 0 }] },
+      back: { label: '后区', color: 'blue', total: 9, items: [{ num: 7, pct: 22.22, count: 2 }, { num: 1, pct: 11.11, count: 1 }, { num: 2, pct: 11.11, count: 1 }, { num: 3, pct: 11.11, count: 1 }, { num: 4, pct: 11.11, count: 1 }, { num: 8, pct: 11.11, count: 1 }, { num: 11, pct: 11.11, count: 1 }, { num: 12, pct: 11.11, count: 1 }, { num: 5, pct: 0, count: 0 }, { num: 6, pct: 0, count: 0 }, { num: 9, pct: 0, count: 0 }, { num: 10, pct: 0, count: 0 }] }
     }
   }
 };
