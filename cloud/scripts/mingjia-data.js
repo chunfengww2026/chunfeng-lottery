@@ -1,42 +1,7 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/17 05:59:50） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/17 06:42:16） */
 const MINGJIA_DATA = {
- "updated": "2026-12-17 05:59:50",
+ "updated": "2026-12-17 06:42:16",
  "list": [
-  {
-   "name": "金手指",
-   "cat": "大乐透",
-   "kw": "金手指 大乐透 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "太湖字谜",
-   "cat": "3D",
-   "kw": "太湖字谜 3D 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/3D/太湖字谜/1.png",
-     "size": 425419,
-     "src": "https://www.17500.cn/Public/Upload/art/202303/1677933668931255.png",
-     "page": "https://www.17500.cn/arts/detail-1262024.html",
-     "title": "福彩3D第2023054期太湖钓叟三字诀_太湖字谜|乐彩网",
-     "issue": "2023054",
-     "verified": false,
-     "fetchedAt": "2026-12-16T21:58:40.982Z"
-    }
-   ]
-  },
-  {
-   "name": "迷公",
-   "cat": "3D",
-   "kw": "迷公 3D 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "桃子姐",
-   "cat": "3D",
-   "kw": "桃子姐 3D 字谜 参考图",
-   "imgs": []
-  },
   {
    "name": "貂蝉杀",
    "cat": "3D",
@@ -60,23 +25,6 @@ const MINGJIA_DATA = {
    "cat": "3D",
    "kw": "百合花 3D 字谜 参考图",
    "imgs": []
-  },
-  {
-   "name": "太湖字谜",
-   "cat": "排列三",
-   "kw": "太湖字谜 排列三 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/排列三/太湖字谜/1.jpg",
-     "size": 146502,
-     "src": "https://pic1.zhimg.com/v2-bec1f6db540eb96f44dfb287083effbe_r.jpg",
-     "page": "https://zhuanlan.zhihu.com/p/585047952",
-     "title": "体彩排列三第2022310期太湖字谜解析 - 知乎",
-     "issue": "2022310",
-     "verified": false,
-     "fetchedAt": "2026-12-16T21:59:16.590Z"
-    }
-   ]
   },
   {
    "name": "迷公",
@@ -113,6 +61,66 @@ const MINGJIA_DATA = {
    "cat": "排列三",
    "kw": "万里挑一 排列三 字谜 参考图",
    "imgs": []
+  },
+  {
+   "name": "太湖字谜",
+   "cat": "快乐8",
+   "kw": "太湖字谜 快乐8 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "迷公",
+   "cat": "快乐8",
+   "kw": "迷公 快乐8 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "排三字谜",
+   "cat": "快乐8",
+   "kw": "排三字谜 快乐8 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "名家精",
+   "cat": "快乐8",
+   "kw": "名家精 快乐8 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "太湖字谜",
+   "cat": "3D",
+   "kw": "太湖字谜 3D 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/3D/太湖字谜/1.png",
+     "size": 425419,
+     "src": "https://www.17500.cn/Public/Upload/art/202303/1677933668931255.png",
+     "page": "https://www.17500.cn/arts/detail-1262024.html",
+     "title": "福彩3D第2023054期太湖钓叟三字诀_太湖字谜|乐彩网",
+     "issue": "2023054",
+     "verified": false,
+     "fetchedAt": "2026-12-16T21:58:40.982Z"
+    }
+   ],
+   "stale": true
+  },
+  {
+   "name": "太湖字谜",
+   "cat": "排列三",
+   "kw": "太湖字谜 排列三 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/排列三/太湖字谜/1.jpg",
+     "size": 146502,
+     "src": "https://pic1.zhimg.com/v2-bec1f6db540eb96f44dfb287083effbe_r.jpg",
+     "page": "https://zhuanlan.zhihu.com/p/585047952",
+     "title": "体彩排列三第2022310期太湖字谜解析 - 知乎",
+     "issue": "2022310",
+     "verified": false,
+     "fetchedAt": "2026-12-16T21:59:16.590Z"
+    }
+   ],
+   "stale": true
   },
   {
    "name": "司马迁",
@@ -481,27 +489,21 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "太湖字谜",
-   "cat": "快乐8",
-   "kw": "太湖字谜 快乐8 字谜 参考图",
+   "name": "金手指",
+   "cat": "大乐透",
+   "kw": "金手指 大乐透 字谜 参考图",
    "imgs": []
   },
   {
    "name": "迷公",
-   "cat": "快乐8",
-   "kw": "迷公 快乐8 字谜 参考图",
+   "cat": "3D",
+   "kw": "迷公 3D 字谜 参考图",
    "imgs": []
   },
   {
-   "name": "排三字谜",
-   "cat": "快乐8",
-   "kw": "排三字谜 快乐8 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "名家精",
-   "cat": "快乐8",
-   "kw": "名家精 快乐8 字谜 参考图",
+   "name": "桃子姐",
+   "cat": "3D",
+   "kw": "桃子姐 3D 字谜 参考图",
    "imgs": []
   },
   {
@@ -524,11 +526,6 @@ const MINGJIA_DATA = {
   }
  ],
  "history": [
-  {
-   "at": "2026-12-13 13:28:15",
-   "names": 71,
-   "imgs": 11
-  },
   {
    "at": "2026-12-13 13:50:24",
    "names": 71,
@@ -641,6 +638,11 @@ const MINGJIA_DATA = {
   },
   {
    "at": "2026-12-17 05:59:50",
+   "names": 71,
+   "imgs": 8
+  },
+  {
+   "at": "2026-12-17 06:42:16",
    "names": 71,
    "imgs": 8
   }
