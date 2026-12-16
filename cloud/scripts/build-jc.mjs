@@ -821,7 +821,6 @@ async function main() {
   /* 【归档用】先把上一次的 jc-data 读出来 —— 覆盖之后就没了 */
   const oldJc = loadVar('jc-data.js', 'JC_DATA');
   const list = await fetchJcList();
-  if (!list.length) { log('  ❌ 未取到竞彩列表'); process.exit(1); }
   log(`  ✅ ${list.length} 场在售`);
 
   /* 时间戳（SP 块和文件头都用它，所以提前算） */
@@ -841,10 +840,25 @@ async function main() {
   } else {
     log(`  ⚠️ 官方 SP 抓不到（${spTry.error}）→ 保留上一次 jc-data.js 里的 SP 值`);
   }
+  const teamKey = (h, a) => `${String(h || '').trim()}|${String(a || '').trim()}`;
+  // 列表源偶尔只返回昨日比赛。用本轮官方在售名单严格确认历史中的漏场，
+  // 只补比赛身份，后面的逐场流程仍重新抓赔率，不沿用旧推荐概率。
+  if (spTry.ok) {
+    for (const old of (oldJc && oldJc.games || [])) {
+      const sale = spTry.list.find(s => s.code === old.code &&
+        String(s.time).slice(0,16) === String(old.time).slice(0,16) &&
+        teamKey(s.home,s.away) === teamKey(old.home?.name,old.away?.name));
+      const kickoff = Date.parse(String(old.time).replace(' ','T') + '+08:00');
+      if (!sale || !old.fid || !(kickoff > Date.now()) || old.status === 'finished') continue;
+      if (list.some(g => g.code === old.code && String(g.time).slice(0,16) === String(old.time).slice(0,16))) continue;
+      list.push({...old, score:null, liveScore:null, status:'upcoming', statusText:'-'});
+      log(`  ✅ 官方在售确认补回漏场 ${old.code} ${old.home.name} vs ${old.away.name}，重新抓取赔率`);
+    }
+  }
+  if (!list.length) { log('  ❌ 未取到可核实的竞彩列表'); process.exit(1); }
   /* code（竞彩编号，如 周五001）→ SP 行；对不上编号时再用队名兜底 */
   const spByCode = new Map();
   const spByTeams = new Map();
-  const teamKey = (h, a) => `${String(h || '').trim()}|${String(a || '').trim()}`;
   if (spTry.ok) {
     spTry.list.forEach((r) => {
       if (r.code) spByCode.set(r.code, r);
