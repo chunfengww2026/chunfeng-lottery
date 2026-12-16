@@ -72,6 +72,7 @@ const OUT = path.join(ROOT, '足球推荐.html');
 
 /* 代码目录：DSH_JC_ROOT 只改【数据目录】，不改代码目录 */
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
+const RECO_GENERATED_AT = Date.now();
 
 /* ---------- 亚指综合换算（算法在 asian-index.js，只有一份） ----------
    用 vm 读进来而不是 import：asian-index.js 是普通浏览器脚本
@@ -1787,7 +1788,7 @@ function confidentPairHtml(){
     '<details><summary>近30天2串1记录</summary>'+(PAIR_RECORDS.length?PAIR_RECORDS.slice().reverse().map(p=>'<div><b>'+esc(p.date)+' · '+status(p.verdict)+'</b>'+group(p,false)+'</div>').join(''):'暂无已公布组合')+'</details></div>';
 }
 
-function recoStatBarTop(){return `<section id="jcConfidentPair" style="padding:12px;margin:10px 0;border:1px solid #e4d4b8;border-radius:10px;background:#fff9ed">${confidentPairHtml()}</section>`;}
+function recoStatBarTop(){return `<section id="jcConfidentPair" data-reco-generated-at="${RECO_GENERATED_AT}" style="padding:12px;margin:10px 0;border:1px solid #e4d4b8;border-radius:10px;background:#fff9ed">${confidentPairHtml()}</section>`;}
 
 /* ============================================================
    渲染
@@ -5199,6 +5200,9 @@ ${JC_XYSP_VIEW}
   var bar = document.getElementById('recStatsBar') || document.getElementById('jcRecStat');
   var pairBox = document.getElementById('jcConfidentPair');
   var lastPair = pairBox ? pairBox.innerHTML : '';
+  var generatedAt = Number(pairBox && pairBox.getAttribute('data-reco-generated-at')) || 0;
+  var viewBusy = false;
+  var pageBusy = false;
   var recBox = document.getElementById('jcRec');
   var archBox = document.getElementById('jcRecArch');
   var last = (bar && bar.getAttribute('data-reco-updated')) || '';
@@ -5249,7 +5253,12 @@ ${JC_XYSP_VIEW}
 
   function apply() {
     var v = window.JC_RECO_VIEW;
-    if (!v || v.layout !== 'pair-only-v2') return false;
+    if (!v || v.layout !== 'pair-only-v2' || !Number.isFinite(Number(v.generatedAt)) || Number(v.generatedAt) < generatedAt) return false;
+    if (typeof v.parlay !== 'string') return false;
+    var probe = document.createElement('div');
+    probe.innerHTML = v.parlay;
+    var deadline = probe.querySelector('.pair-current [data-pair-deadline]');
+    if (deadline && Number(deadline.getAttribute('data-pair-deadline')) <= Date.now()) return false;
     if ((v.updated && v.updated !== last) || (pairBox && typeof v.parlay === 'string' && v.parlay !== lastPair)) {
       if(pairBox && typeof v.parlay === 'string') { pairBox.innerHTML=v.parlay; lastPair=v.parlay; }
       if (bar && typeof v.stat === 'string') {
@@ -5270,8 +5279,36 @@ ${JC_XYSP_VIEW}
       }
       last = v.updated;
     }
+    generatedAt = Number(v.generatedAt);
+    if (pairBox) pairBox.setAttribute('data-reco-generated-at', String(generatedAt));
     syncLine(v.updated);
     return true;
+  }
+
+  // 刷新文件落后或丢失时，从完整页面恢复同批推荐，避免静默卡在旧组合。
+  function fallbackPage() {
+    if (pageBusy || typeof fetch !== 'function' || !/^https?:$/.test(location.protocol)) return;
+    pageBusy = true;
+    var controller = typeof AbortController === 'function' ? new AbortController() : null;
+    var timer = setTimeout(function () { if (controller) controller.abort(); }, 12000);
+    fetch(location.pathname + '?reco=' + Date.now(), { cache: 'no-store', signal: controller ? controller.signal : undefined })
+      .then(function (r) { return r.ok ? r.text() : ''; })
+      .then(function (html) {
+        if (!html) return;
+        var doc = new DOMParser().parseFromString(html, 'text/html');
+        var p = doc.getElementById('jcConfidentPair');
+        var revision = Number(p && p.getAttribute('data-reco-generated-at')) || 0;
+        if (!p || revision <= generatedAt) return;
+        var b = doc.getElementById('recStatsBar') || doc.getElementById('jcRecStat');
+        var a = doc.getElementById('jcRecArch');
+        var v = { layout: 'pair-only-v2', generatedAt: revision, updated: b ? b.getAttribute('data-reco-updated') : '', parlay: p.innerHTML };
+        if (b) v.stat = b.innerHTML;
+        if (a) v.arch = a.innerHTML;
+        window.JC_RECO_VIEW = v;
+        apply();
+      })
+      .catch(function () { /* 网络失败时保留已公布的记录 */ })
+      .then(function () { clearTimeout(timer); pageBusy = false; });
   }
 
   /* ---------- 兜底渲染：只有主通道（jc-reco-view.js）取不到时才跑 ---------- */
@@ -5365,15 +5402,27 @@ ${JC_XYSP_VIEW}
   }
 
   function tick() {
+    if (viewBusy) return;
+    viewBusy = true;
     var s = document.createElement('script');
+    var done = false;
+    function finish(ok) {
+      if (done) return;
+      done = true; viewBusy = false; clearTimeout(timer);
+      s.onload = s.onerror = null;
+      if (s.parentNode) s.parentNode.removeChild(s);
+      if (!ok) fallbackPage();
+    }
+    var timer = setTimeout(function () { finish(false); }, 12000);
+    window.JC_RECO_VIEW = null;
     s.src = VIEW + '?t=' + Date.now();
     s.onload = function () {
-      try { apply(); } catch (e) { /* 数据格式不对就保持原样 */ }
-      if (s.parentNode) s.parentNode.removeChild(s);
+      var ok = false;
+      try { ok = apply(); } catch (e) { /* 数据格式不对就保持原样 */ }
+      finish(ok);
     };
     s.onerror = function () {
-      if (s.parentNode) s.parentNode.removeChild(s);
-      try { fallbackPast(); } catch (e) { /* 忽略 */ }
+      finish(false);
     };
     document.body.appendChild(s);
   }
@@ -5964,7 +6013,6 @@ function assertHeadOnce(finalHtml, label) {
 
 const finalHtml = perfify(safeHtml);
 assertHeadOnce(finalHtml, '足球推荐.html');
-fs.writeFileSync(OUT, finalHtml, 'utf8');
 saveConfidentPairs();
 
 /* 【30 秒实时刷新 · 数据文件】和页面写在同一个目录（本机 = 项目根目录）。
@@ -5976,6 +6024,7 @@ saveConfidentPairs();
 const RECO_VIEW_OUT = path.join(ROOT, 'jc-reco-view.js');
 fs.writeFileSync(RECO_VIEW_OUT, 'window.JC_RECO_VIEW = ' + JSON.stringify({
   updated: RECO_STAMP,
+  generatedAt: RECO_GENERATED_AT,
   layout: "pair-only-v2",
   /* ①推荐单战绩条（⚠️ 含「推荐单」标签 —— 换 innerHTML 用整条，别丢标签） */
   stat: recoStatBarHtml(),
@@ -5987,6 +6036,7 @@ fs.writeFileSync(RECO_VIEW_OUT, 'window.JC_RECO_VIEW = ' + JSON.stringify({
   /* 【顶部小喇叭】两组条目共用同一份内容（横向滚动的两份必须一样） */
   mq: MQ_ITEMS_HTML
 }) + ';\n', 'utf8');
+fs.writeFileSync(OUT, finalHtml, 'utf8');
 
 /* ============================================================
    【data/recommend.json】往期推荐串 · 前端拉取版（用户 2026-10-17 给的方案）
