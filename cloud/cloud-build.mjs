@@ -964,7 +964,7 @@ function writeSavedTickets(ctx) {
 /* ---------- 本期号码覆盖检查 ----------
    判断「某彩种本期有没有号码」，两个依据【取并集】：
      ① 存档里「本期开奖日」那条记录：有图 且 期号 == 下一期期号  → 算有
-     ② allPeriodsOf() 里存在「未开奖 且 有图」的期次              → 算有
+     ② allPeriodsOf() 里存在「本期号、未开奖且有图」的期次       → 算有
    为什么必须两个都看：
      · 只看 ②：开奖日当天，记录会被 hcFindDraw 按「日期相同」匹配成已开奖，
                于是明明已经摇了下一期号码，却被判成「没号码」→ 反复重摇。
@@ -1028,7 +1028,8 @@ function main() {
   const plan = planForSlot(slot.type, slot.bj);
   if (QUICK) Object.assign(plan, {
     dataFetch: false, football: false, extras: false, liveScores: false,
-    roll: 'skip', heatmap: 'skip', publishTickets: true,
+    // 只补当前缺少的期次，已有号码保持原样；同步新开奖后不能只刷新页面却漏出下一期。
+    roll: 'fill', heatmap: 'skip', publishTickets: true,
     exportStatic: true, exportFootball: true, cleanup: false
   });
 
