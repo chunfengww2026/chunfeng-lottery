@@ -1,29 +1,8 @@
 {
- "updated": "2026-12-17 03:59",
+ "updated": "2026-12-17 06:02",
  "red": 0,
  "black": 0,
  "rate": "—",
- "unfinished": 1,
- "history": [
-  {
-   "dateStr": "2026-12-17 03:59",
-   "finishTime": 1797451140000,
-   "verdict": "",
-   "matches": [
-    {
-     "matchNo": "周三007",
-     "teams": "埃因霍温 vs 维迪斯",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 87.1,
-     "status": "pending",
-     "finishTime": 1797451140000,
-     "league": "荷杯",
-     "odds": 1.1,
-     "time": "2026-12-17 04:00"
-    }
-   ]
-  }
- ]
+ "unfinished": 0,
+ "history": []
 }
