@@ -1,8 +1,42 @@
 {
- "updated": "2026-12-17 17:14",
+ "updated": "2026-12-18 00:26",
  "red": 0,
  "black": 0,
  "rate": "—",
- "unfinished": 0,
- "history": []
+ "unfinished": 1,
+ "history": [
+  {
+   "dateStr": "2026-12-18 00:26",
+   "finishTime": 1797524760000,
+   "verdict": "",
+   "matches": [
+    {
+     "matchNo": "周五006",
+     "teams": "拜仁 vs 不来梅",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 76.5,
+     "status": "pending",
+     "finishTime": 1797524760000,
+     "league": "德甲",
+     "odds": 1.36,
+     "time": "2026-12-19 03:30"
+    },
+    {
+     "matchNo": "周五008",
+     "teams": "温哥华 vs 新英格兰",
+     "pick": "主胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 61.7,
+     "status": "pending",
+     "finishTime": 1797524760000,
+     "league": "美职联",
+     "odds": 1.48,
+     "time": "2026-12-19 10:00"
+    }
+   ]
+  }
+ ]
 }
