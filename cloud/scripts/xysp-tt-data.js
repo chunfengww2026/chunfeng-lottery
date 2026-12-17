@@ -6,11 +6,11 @@
    ⚠️ 本文件【不直接】被页面读 —— build-xysp.mjs 会把它合进
       xysp-data.js 的 games.tt，页面只读 xysp-data.js。
    图片是【外链】（头条签名图没有防盗链），页面里不存图片本体。
-   更新时间：2026-12-18 02:49:19
+   更新时间：2026-12-18 03:35:33
    ============================================================ */
 
 const XYSP_TT_DATA = {
- "updated": "2026-12-18 02:49:19",
+ "updated": "2026-12-18 03:35:33",
  "items": [
   {
    "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/8178cdf79bfd46c3afe94f0e0b3bd1ff~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=QQu7Evhq040bkNAAUzrYEGF2GHw%3D",
@@ -28,7 +28,7 @@ const XYSP_TT_DATA = {
    "issue": "",
    "seen": "2026-12-17T18:49:19.992Z",
    "whenMs": 1797521454000,
-   "seenMs": 1797533036418,
+   "seenMs": 1797533359992,
    "drawMs": 1797772500000,
    "nextMs": 1797772500000,
    "atMs": 1797524706911,
@@ -88,7 +88,7 @@ const XYSP_TT_DATA = {
    "issue": "",
    "seen": "2026-12-17T18:49:19.992Z",
    "whenMs": 1797508872000,
-   "seenMs": 1797524706911,
+   "seenMs": 1797533359992,
    "drawMs": 1797513300000,
    "nextMs": 1797513300000,
    "atMs": 1797522498278,
@@ -118,7 +118,7 @@ const XYSP_TT_DATA = {
    "issue": "",
    "seen": "2026-12-17T18:49:19.992Z",
    "whenMs": 1797508872000,
-   "seenMs": 1797524706911,
+   "seenMs": 1797533359992,
    "drawMs": 1797513300000,
    "nextMs": 1797513300000,
    "atMs": 1797522498278,
@@ -178,7 +178,7 @@ const XYSP_TT_DATA = {
    "issue": "26337",
    "seen": "2026-12-17T18:49:19.992Z",
    "whenMs": 1797508342000,
-   "seenMs": 1797533036418,
+   "seenMs": 1797533359992,
    "drawMs": 1797513300000,
    "nextMs": 1797513300000,
    "atMs": 1797522498278,
@@ -238,7 +238,7 @@ const XYSP_TT_DATA = {
    "issue": "",
    "seen": "2026-12-17T18:49:19.992Z",
    "whenMs": 1797503851000,
-   "seenMs": 1797522498278,
+   "seenMs": 1797533359992,
    "drawMs": 1797514200000,
    "nextMs": 1797514200000,
    "atMs": 1797522498278,
@@ -298,7 +298,7 @@ const XYSP_TT_DATA = {
    "issue": "",
    "seen": "2026-12-17T18:49:19.992Z",
    "whenMs": 1797503851000,
-   "seenMs": 1797524706911,
+   "seenMs": 1797533359992,
    "drawMs": 1797514200000,
    "nextMs": 1797514200000,
    "atMs": 1797522498278,
@@ -313,8 +313,8 @@ const XYSP_TT_DATA = {
    "px": 132300
   },
   {
-   "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f56fdb463c1240dd98b72fa3bfdd192e~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=JWaWp1yQijGRdw92feuAlqUQ9kc%3D",
-   "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f56fdb463c1240dd98b72fa3bfdd192e~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=JWaWp1yQijGRdw92feuAlqUQ9kc%3D",
+   "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f56fdb463c1240dd98b72fa3bfdd192e~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=9F1%2FxYXjUFQpfoY2e%2BejHEw7WuY%3D",
+   "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f56fdb463c1240dd98b72fa3bfdd192e~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=9F1%2FxYXjUFQpfoY2e%2BejHEw7WuY%3D",
    "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f56fdb463c1240dd98b72fa3bfdd192e~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=msgds0ev0xf4eb99Hz%2BEXyJgJjc%3D",
    "title": "5倍胆拖票追逐幸运梦想，10倍单挑票期待收获满满！双色球26144期晒票",
    "url": "http://toutiao.com/item/7720209360885907977/",
@@ -326,9 +326,9 @@ const XYSP_TT_DATA = {
     "ssq"
    ],
    "issue": "26144",
-   "seen": "2026-12-17T18:49:19.992Z",
+   "seen": "2026-12-17T19:35:33.160Z",
    "whenMs": 1797501314000,
-   "seenMs": 1797533359992,
+   "seenMs": 1797536133160,
    "drawMs": 1797513300000,
    "nextMs": 1797513300000,
    "atMs": 1797522498278,
@@ -343,8 +343,8 @@ const XYSP_TT_DATA = {
    "px": 132300
   },
   {
-   "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/0679d37bfac04cee82ea022e132c130e~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=6WCGrY5eOl2ObZcN%2B%2BB%2FJQihcw8%3D",
-   "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/0679d37bfac04cee82ea022e132c130e~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=6WCGrY5eOl2ObZcN%2B%2BB%2FJQihcw8%3D",
+   "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/0679d37bfac04cee82ea022e132c130e~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=7SSH%2F3aOIddSGrU8BZQ7hxWYtKA%3D",
+   "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/0679d37bfac04cee82ea022e132c130e~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=7SSH%2F3aOIddSGrU8BZQ7hxWYtKA%3D",
    "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f56fdb463c1240dd98b72fa3bfdd192e~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=msgds0ev0xf4eb99Hz%2BEXyJgJjc%3D",
    "title": "5倍胆拖票追逐幸运梦想，10倍单挑票期待收获满满！双色球26144期晒票",
    "url": "http://toutiao.com/item/7720209360885907977/",
@@ -356,9 +356,9 @@ const XYSP_TT_DATA = {
     "ssq"
    ],
    "issue": "26144",
-   "seen": "2026-12-17T18:49:19.992Z",
+   "seen": "2026-12-17T19:35:33.160Z",
    "whenMs": 1797501314000,
-   "seenMs": 1797532951660,
+   "seenMs": 1797536133160,
    "drawMs": 1797513300000,
    "nextMs": 1797513300000,
    "atMs": 1797522498278,
@@ -452,7 +452,7 @@ const XYSP_TT_DATA = {
    "issue": "26337",
    "seen": "2026-12-17T18:49:19.992Z",
    "whenMs": 1797496144000,
-   "seenMs": 1797532951660,
+   "seenMs": 1797533359992,
    "drawMs": 1797513300000,
    "nextMs": 1797513300000,
    "atMs": 1797498683624,
@@ -666,7 +666,7 @@ const XYSP_TT_DATA = {
    "issue": "",
    "seen": "2026-12-17T18:49:19.992Z",
    "whenMs": 1797495493000,
-   "seenMs": 1797533036418,
+   "seenMs": 1797533359992,
    "drawMs": 1797683400000,
    "nextMs": 1797683400000,
    "atMs": 1797522498278,
@@ -696,7 +696,7 @@ const XYSP_TT_DATA = {
    "issue": "",
    "seen": "2026-12-17T18:49:19.992Z",
    "whenMs": 1797495493000,
-   "seenMs": 1797524706911,
+   "seenMs": 1797533359992,
    "drawMs": 1797683400000,
    "nextMs": 1797683400000,
    "atMs": 1797522498278,
@@ -5006,6 +5006,9 @@ const XYSP_TT_DATA = {
   "/tos-cn-i-6w9my0ksvp/27ac6ab1bae5438cb31a7569ec84e254~tplv-26tn0yjwph-cspd-v1.jpg": 1797522498278,
   "/tos-cn-i-ezhpy3drpa/f4a1e29c18344acd820a461420b7b6e5~tplv-26tn0yjwph-cspd-v1.jpg": 1797522498278,
   "/tos-cn-i-6w9my0ksvp/66a7fbeecded4782b1783db388c45dab~tplv-26tn0yjwph-cspd-v1.jpg": 1797522498278,
-  "/tos-cn-i-ezhpy3drpa/8178cdf79bfd46c3afe94f0e0b3bd1ff~tplv-26tn0yjwph-cspd-v1.jpg": 1797524706911
+  "/tos-cn-i-ezhpy3drpa/8178cdf79bfd46c3afe94f0e0b3bd1ff~tplv-26tn0yjwph-cspd-v1.jpg": 1797524706911,
+  "/tos-cn-i-6w9my0ksvp/6c01c05ce68845a6928db86883c16b01~tplv-26tn0yjwph-cspd-v1.jpg": 1797536133160,
+  "/tos-cn-i-6w9my0ksvp/a5a0644d2dc54c35920eaa4e694930b5~tplv-26tn0yjwph-cspd-v1.jpg": 1797536133160,
+  "/tos-cn-i-6w9my0ksvp/5aab616827ff4545baae34a2d7f1c046~tplv-26tn0yjwph-cspd-v1.jpg": 1797536133160
  }
 };

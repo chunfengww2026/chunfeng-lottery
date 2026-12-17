@@ -1,42 +1,7 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/18 02:46:37） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/18 03:31:38） */
 const MINGJIA_DATA = {
- "updated": "2026-12-18 02:46:37",
+ "updated": "2026-12-18 03:31:38",
  "list": [
-  {
-   "name": "明哥看彩",
-   "cat": "双色球",
-   "kw": "明哥看彩 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "岳阳飞飞",
-   "cat": "双色球",
-   "kw": "岳阳飞飞 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "金手指",
-   "cat": "双色球",
-   "kw": "金手指 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/金手指/1.jpg",
-     "size": 63857,
-     "src": "https://pic.16788.cn/SFVzNGw1WUtjRlhiSkhndnZMTnpHdDFJZkFLb1Frdzd4UitBN2l4aDdXRDNRVkNpZ3M4YnloVWJ5K1B3bGtBSS9keDhZQ1A5RlNzM21kd3NMYVpJNHV0YkViWUg5dDQw.jpg",
-     "page": "https://www.16788.cn/tj_498672741118.html",
-     "title": "天吉网金手指2026073期双色球图谜 - 双色球图谜 - 天吉网",
-     "issue": "2026073",
-     "verified": false,
-     "fetchedAt": "2026-12-17T18:45:34.826Z"
-    }
-   ]
-  },
-  {
-   "name": "九头鸟",
-   "cat": "双色球",
-   "kw": "九头鸟 双色球 字谜 参考图",
-   "imgs": []
-  },
   {
    "name": "武汉华哥",
    "cat": "双色球",
@@ -50,13 +15,13 @@ const MINGJIA_DATA = {
    "imgs": [
     {
      "file": "imgs/mingjia/双色球/貂蝉杀/1.webp",
-     "size": 85666,
-     "src": "https://pic1.800820.net/tumi/20260626/8d529a35982b441597d811a0dd91c754.webp",
-     "page": "https://www.800820.cn/tuku/tkpic_419281.html",
+     "size": 85820,
+     "src": "https://pic1.800820.net/tumi/20260424/bc06b5f4c4ab4ca8aa9c79f0c45fb0f6.webp",
+     "page": "https://www.800820.cn/tuku/tkpic_402651.html",
      "title": "貂蝉杀三蓝预测图 _双色球图库_天齐图库_天齐网",
      "issue": "",
      "verified": false,
-     "fetchedAt": "2026-12-17T18:45:52.145Z"
+     "fetchedAt": "2026-12-17T19:30:32.026Z"
     }
    ]
   },
@@ -113,13 +78,13 @@ const MINGJIA_DATA = {
    "imgs": [
     {
      "file": "imgs/mingjia/双色球/峨眉道姑/1.webp",
-     "size": 47800,
-     "src": "https://pic2.800820.net/tumi/20260415/656c8e563620492180c27b2073a8da23.webp",
-     "page": "https://www.800820.net/p/10957080.html",
-     "title": "双色球2026042期峨眉道姑杀蓝图迷_天齐网",
-     "issue": "2026042",
+     "size": 47442,
+     "src": "https://pic2.800820.net/tumi/20260316/144c7c9b3e1c4fc1b09f7d8c12bf3ed5.webp",
+     "page": "https://www.800820.cn/p/10865943.html",
+     "title": "双色球2026029期峨眉道姑杀蓝图迷_天齐网",
+     "issue": "2026029",
      "verified": false,
-     "fetchedAt": "2026-12-17T18:46:16.502Z"
+     "fetchedAt": "2026-12-17T19:30:58.027Z"
     }
    ]
   },
@@ -136,13 +101,13 @@ const MINGJIA_DATA = {
    "imgs": [
     {
      "file": "imgs/mingjia/双色球/林黛玉/1.webp",
-     "size": 49624,
-     "src": "https://pic2.800820.net/tumi/20260324/a90dddb0cdfc4e53a83d9068cff59566.webp",
-     "page": "https://www.800820.net/p/10891942.html",
-     "title": "林黛玉26年033期双色球杀蓝号图迷_天齐网",
+     "size": 48820,
+     "src": "https://pic2.800820.net/tumi/20260205/2a16a1a9b6d1482a874eeceaa3a61614.webp",
+     "page": "https://www.800820.net/p/10779750.html",
+     "title": "林黛玉26年017期双色球杀蓝号图迷_天齐网",
      "issue": "",
      "verified": false,
-     "fetchedAt": "2026-12-17T18:46:26.510Z"
+     "fetchedAt": "2026-12-17T19:31:08.060Z"
     }
    ]
   },
@@ -179,6 +144,48 @@ const MINGJIA_DATA = {
      "fetchedAt": "2026-12-17T18:46:34.774Z"
     }
    ]
+  },
+  {
+   "name": "枣庄红人",
+   "cat": "双色球",
+   "kw": "枣庄红人 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "一品红",
+   "cat": "双色球",
+   "kw": "一品红 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "万万没想到",
+   "cat": "双色球",
+   "kw": "万万没想到 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "夏天",
+   "cat": "双色球",
+   "kw": "夏天 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "金手指",
+   "cat": "双色球",
+   "kw": "金手指 双色球 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/双色球/金手指/1.jpg",
+     "size": 63857,
+     "src": "https://pic.16788.cn/SFVzNGw1WUtjRlhiSkhndnZMTnpHdDFJZkFLb1Frdzd4UitBN2l4aDdXRDNRVkNpZ3M4YnloVWJ5K1B3bGtBSS9keDhZQ1A5RlNzM21kd3NMYVpJNHV0YkViWUg5dDQw.jpg",
+     "page": "https://www.16788.cn/tj_498672741118.html",
+     "title": "天吉网金手指2026073期双色球图谜 - 双色球图谜 - 天吉网",
+     "issue": "2026073",
+     "verified": false,
+     "fetchedAt": "2026-12-17T18:45:34.826Z"
+    }
+   ],
+   "stale": true
   },
   {
    "name": "太湖字谜",
@@ -253,27 +260,21 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "枣庄红人",
+   "name": "明哥看彩",
    "cat": "双色球",
-   "kw": "枣庄红人 双色球 字谜 参考图",
+   "kw": "明哥看彩 双色球 字谜 参考图",
    "imgs": []
   },
   {
-   "name": "一品红",
+   "name": "岳阳飞飞",
    "cat": "双色球",
-   "kw": "一品红 双色球 字谜 参考图",
+   "kw": "岳阳飞飞 双色球 字谜 参考图",
    "imgs": []
   },
   {
-   "name": "万万没想到",
+   "name": "九头鸟",
    "cat": "双色球",
-   "kw": "万万没想到 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "夏天",
-   "cat": "双色球",
-   "kw": "夏天 双色球 字谜 参考图",
+   "kw": "九头鸟 双色球 字谜 参考图",
    "imgs": []
   },
   {
@@ -543,11 +544,6 @@ const MINGJIA_DATA = {
  ],
  "history": [
   {
-   "at": "2026-12-14 13:27:45",
-   "names": 71,
-   "imgs": 9
-  },
-  {
    "at": "2026-12-14 15:56:34",
    "names": 71,
    "imgs": 9
@@ -659,6 +655,11 @@ const MINGJIA_DATA = {
   },
   {
    "at": "2026-12-18 02:46:37",
+   "names": 71,
+   "imgs": 10
+  },
+  {
+   "at": "2026-12-18 03:31:38",
    "names": 71,
    "imgs": 10
   }
