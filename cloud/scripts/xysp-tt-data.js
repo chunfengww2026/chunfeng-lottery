@@ -6,11 +6,11 @@
    ⚠️ 本文件【不直接】被页面读 —— build-xysp.mjs 会把它合进
       xysp-data.js 的 games.tt，页面只读 xysp-data.js。
    图片是【外链】（头条签名图没有防盗链），页面里不存图片本体。
-   更新时间：2026-12-18 03:35:33
+   更新时间：2026-12-18 04:12:31
    ============================================================ */
 
 const XYSP_TT_DATA = {
- "updated": "2026-12-18 03:35:33",
+ "updated": "2026-12-18 04:12:31",
  "items": [
   {
    "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/8178cdf79bfd46c3afe94f0e0b3bd1ff~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=QQu7Evhq040bkNAAUzrYEGF2GHw%3D",
@@ -313,9 +313,9 @@ const XYSP_TT_DATA = {
    "px": 132300
   },
   {
-   "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f56fdb463c1240dd98b72fa3bfdd192e~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=9F1%2FxYXjUFQpfoY2e%2BejHEw7WuY%3D",
-   "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f56fdb463c1240dd98b72fa3bfdd192e~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=9F1%2FxYXjUFQpfoY2e%2BejHEw7WuY%3D",
-   "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f56fdb463c1240dd98b72fa3bfdd192e~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=msgds0ev0xf4eb99Hz%2BEXyJgJjc%3D",
+   "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f56fdb463c1240dd98b72fa3bfdd192e~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=JWaWp1yQijGRdw92feuAlqUQ9kc%3D",
+   "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f56fdb463c1240dd98b72fa3bfdd192e~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=JWaWp1yQijGRdw92feuAlqUQ9kc%3D",
+   "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f56fdb463c1240dd98b72fa3bfdd192e~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=z9VJT9G4eYddcHYOMJs7eZie8%2BY%3D",
    "title": "5倍胆拖票追逐幸运梦想，10倍单挑票期待收获满满！双色球26144期晒票",
    "url": "http://toutiao.com/item/7720209360885907977/",
    "at": "2026-12-17T15:48:18.278Z",
@@ -326,9 +326,9 @@ const XYSP_TT_DATA = {
     "ssq"
    ],
    "issue": "26144",
-   "seen": "2026-12-17T19:35:33.160Z",
+   "seen": "2026-12-17T20:12:31.525Z",
    "whenMs": 1797501314000,
-   "seenMs": 1797536133160,
+   "seenMs": 1797538351525,
    "drawMs": 1797513300000,
    "nextMs": 1797513300000,
    "atMs": 1797522498278,
@@ -345,7 +345,7 @@ const XYSP_TT_DATA = {
   {
    "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/0679d37bfac04cee82ea022e132c130e~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=7SSH%2F3aOIddSGrU8BZQ7hxWYtKA%3D",
    "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/0679d37bfac04cee82ea022e132c130e~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=7SSH%2F3aOIddSGrU8BZQ7hxWYtKA%3D",
-   "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f56fdb463c1240dd98b72fa3bfdd192e~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=msgds0ev0xf4eb99Hz%2BEXyJgJjc%3D",
+   "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f56fdb463c1240dd98b72fa3bfdd192e~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=z9VJT9G4eYddcHYOMJs7eZie8%2BY%3D",
    "title": "5倍胆拖票追逐幸运梦想，10倍单挑票期待收获满满！双色球26144期晒票",
    "url": "http://toutiao.com/item/7720209360885907977/",
    "at": "2026-12-17T15:48:18.278Z",
@@ -356,7 +356,7 @@ const XYSP_TT_DATA = {
     "ssq"
    ],
    "issue": "26144",
-   "seen": "2026-12-17T19:35:33.160Z",
+   "seen": "2026-12-17T20:12:31.525Z",
    "whenMs": 1797501314000,
    "seenMs": 1797536133160,
    "drawMs": 1797513300000,
@@ -1398,156 +1398,6 @@ const XYSP_TT_DATA = {
    "author": "娟姐看3D",
    "when": "2026-12-16 20:13:58",
    "postId": "1884734869600267",
-   "px": 132300
-  },
-  {
-   "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/e82e4ab6fb4845678cbc3aea20dcd60a~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=yYYvJ%2BxqeemcrLCrULBzfVzR1Fs%3D",
-   "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/e82e4ab6fb4845678cbc3aea20dcd60a~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=yYYvJ%2BxqeemcrLCrULBzfVzR1Fs%3D",
-   "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/e82e4ab6fb4845678cbc3aea20dcd60a~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=MX1IB%2FbPZtiFmkx0BHs50zRsX9Y%3D",
-   "title": "大乐透26144期实票：十倍连号、五倍双组、小额复式，彩民盼啥？",
-   "url": "https://toutiao.com/group/7719842609761354290/",
-   "at": "2026-12-16T19:53:30.787Z",
-   "src": "tt",
-   "cat": "tt",
-   "game": "大乐透",
-   "games": [
-    "dlt"
-   ],
-   "issue": "26144",
-   "seen": "2026-12-17T09:11:23.624Z",
-   "whenMs": 1797416678000,
-   "seenMs": 1797498683624,
-   "drawMs": 1797424200000,
-   "nextMs": 1797424200000,
-   "atMs": 1797450810787,
-   "drawAt": "2026-12-16T12:30:00.000Z",
-   "nextAt": 1797424200000,
-   "drawGid": "dlt",
-   "expireAt": "2026-12-17T19:53:30.787Z",
-   "rule": "first-capture-24h",
-   "author": "「IT前线」",
-   "when": "2026-12-16 18:24:38",
-   "postId": "7719842609761354290",
-   "px": 132300
-  },
-  {
-   "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/b55e89f9bde347aca2691f13ffdb3aaf~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=qopQnyVw65%2BqAIEJ97GTRjjbTWY%3D",
-   "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/b55e89f9bde347aca2691f13ffdb3aaf~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=qopQnyVw65%2BqAIEJ97GTRjjbTWY%3D",
-   "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/e82e4ab6fb4845678cbc3aea20dcd60a~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=MX1IB%2FbPZtiFmkx0BHs50zRsX9Y%3D",
-   "title": "大乐透26144期实票：十倍连号、五倍双组、小额复式，彩民盼啥？",
-   "url": "https://toutiao.com/group/7719842609761354290/",
-   "at": "2026-12-16T19:53:30.787Z",
-   "src": "tt",
-   "cat": "tt",
-   "game": "大乐透",
-   "games": [
-    "dlt"
-   ],
-   "issue": "26144",
-   "seen": "2026-12-17T09:11:23.624Z",
-   "whenMs": 1797416678000,
-   "seenMs": 1797498683624,
-   "drawMs": 1797424200000,
-   "nextMs": 1797424200000,
-   "atMs": 1797450810787,
-   "drawAt": "2026-12-16T12:30:00.000Z",
-   "nextAt": 1797424200000,
-   "drawGid": "dlt",
-   "expireAt": "2026-12-17T19:53:30.787Z",
-   "rule": "first-capture-24h",
-   "author": "「IT前线」",
-   "when": "2026-12-16 18:24:38",
-   "postId": "7719842609761354290",
-   "px": 132300
-  },
-  {
-   "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/463a28ed50b84690aa8e82afbc440429~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=ll61jNkLvukstlQiOSToyK46MeI%3D",
-   "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/463a28ed50b84690aa8e82afbc440429~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=ll61jNkLvukstlQiOSToyK46MeI%3D",
-   "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/e82e4ab6fb4845678cbc3aea20dcd60a~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=vrPUnVDWMUSOlPkga4pu6jLT3FA%3D",
-   "title": "大乐透26144期实票：十倍连号、五倍双组、小额复式，彩民盼啥？",
-   "url": "https://toutiao.com/group/7719842609761354290/",
-   "at": "2026-12-16T19:53:30.787Z",
-   "src": "tt",
-   "cat": "tt",
-   "game": "大乐透",
-   "games": [
-    "dlt"
-   ],
-   "issue": "26144",
-   "seen": "2026-12-17T09:11:23.624Z",
-   "whenMs": 1797416678000,
-   "seenMs": 1797498683624,
-   "drawMs": 1797424200000,
-   "nextMs": 1797424200000,
-   "atMs": 1797450810787,
-   "drawAt": "2026-12-16T12:30:00.000Z",
-   "nextAt": 1797424200000,
-   "drawGid": "dlt",
-   "expireAt": "2026-12-17T19:53:30.787Z",
-   "rule": "first-capture-24h",
-   "author": "「IT前线」",
-   "when": "2026-12-16 18:24:38",
-   "postId": "7719842609761354290",
-   "px": 132300
-  },
-  {
-   "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-tjoges91tu/6b8df4924dcd8d3d186e9600ee444630~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=oQZbCoHVf5PosRxT1V0K1DONSsE%3D",
-   "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-tjoges91tu/6b8df4924dcd8d3d186e9600ee444630~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=oQZbCoHVf5PosRxT1V0K1DONSsE%3D",
-   "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-tjoges91tu/6b8df4924dcd8d3d186e9600ee444630~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=%2Falb4T0iEhhOIecG67BVKXKc2Iw%3D",
-   "title": "徐汇购彩者凭6+3复式票中得大乐透第26143期一等奖",
-   "url": "https://m.thepaper.cn/newsDetail_forward_34712771?from=toutiao",
-   "at": "2026-12-16T19:53:30.787Z",
-   "src": "tt",
-   "cat": "tt",
-   "game": "大乐透",
-   "games": [
-    "dlt"
-   ],
-   "issue": "26143",
-   "seen": "2026-12-17T02:58:44.334Z",
-   "whenMs": 1797409990000,
-   "seenMs": 1797476324334,
-   "drawMs": 1797424200000,
-   "nextMs": 1797424200000,
-   "atMs": 1797450810787,
-   "drawAt": "2026-12-16T12:30:00.000Z",
-   "nextAt": 1797424200000,
-   "drawGid": "dlt",
-   "expireAt": "2026-12-17T19:53:30.787Z",
-   "rule": "first-capture-24h",
-   "author": "澎湃新闻",
-   "when": "2026-12-16 16:33:10",
-   "postId": "7719817103582986762",
-   "px": 132300
-  },
-  {
-   "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-tjoges91tu/466c9ce541c76d52d612dbc1c0032989~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=rcVst3JPp80pknOhY9ZLMxN70sU%3D",
-   "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-tjoges91tu/466c9ce541c76d52d612dbc1c0032989~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=rcVst3JPp80pknOhY9ZLMxN70sU%3D",
-   "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-tjoges91tu/6b8df4924dcd8d3d186e9600ee444630~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806192000&x-signature=%2Falb4T0iEhhOIecG67BVKXKc2Iw%3D",
-   "title": "徐汇购彩者凭6+3复式票中得大乐透第26143期一等奖",
-   "url": "https://m.thepaper.cn/newsDetail_forward_34712771?from=toutiao",
-   "at": "2026-12-16T19:53:30.787Z",
-   "src": "tt",
-   "cat": "tt",
-   "game": "大乐透",
-   "games": [
-    "dlt"
-   ],
-   "issue": "26143",
-   "seen": "2026-12-17T02:58:44.334Z",
-   "whenMs": 1797409990000,
-   "seenMs": 1797476324334,
-   "drawMs": 1797424200000,
-   "nextMs": 1797424200000,
-   "atMs": 1797450810787,
-   "drawAt": "2026-12-16T12:30:00.000Z",
-   "nextAt": 1797424200000,
-   "drawGid": "dlt",
-   "expireAt": "2026-12-17T19:53:30.787Z",
-   "rule": "first-capture-24h",
-   "author": "澎湃新闻",
-   "when": "2026-12-16 16:33:10",
-   "postId": "7719817103582986762",
    "px": 132300
   }
  ],
