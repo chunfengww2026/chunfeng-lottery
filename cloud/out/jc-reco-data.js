@@ -5,7 +5,48 @@
    rows[] 字段：code,time,league,home,away,pick,label,type,odds,conf,score,hit,result
    batches[].verdict：红 / 黑 / （空 = 还有比赛没打完） */
 const JC_RECO_DATA = {
- "updated": "2026-12-18 02:09",
+ "updated": "2026-12-18 02:45",
  "note": "竞彩推荐串存档（程序生成，勿手改）",
- "batches": []
+ "batches": [
+  {
+   "at": "2026-12-18 02:45",
+   "min": 58,
+   "rows": [
+    {
+     "code": "周五006",
+     "time": "2026-12-19 03:30",
+     "league": "德甲",
+     "home": "拜仁",
+     "away": "不来梅",
+     "pick": "home",
+     "label": "主胜",
+     "type": "three",
+     "odds": 1.36,
+     "conf": 76.5,
+     "score": "",
+     "hit": null,
+     "result": ""
+    },
+    {
+     "code": "周五008",
+     "time": "2026-12-19 10:00",
+     "league": "美职联",
+     "home": "温哥华",
+     "away": "新英格兰",
+     "pick": "home",
+     "label": "主胜",
+     "type": "three",
+     "odds": 1.48,
+     "conf": 61.7,
+     "score": "",
+     "hit": null,
+     "result": ""
+    }
+   ],
+   "hit": null,
+   "miss": null,
+   "pending": 2,
+   "verdict": ""
+  }
+ ]
 };
