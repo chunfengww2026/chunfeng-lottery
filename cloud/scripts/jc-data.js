@@ -1,11 +1,11 @@
-/* 自动生成，请勿手动编辑 · 2026-12-17 06:24 */
+/* 自动生成，请勿手动编辑 · 2026-12-17 08:00 */
 const JC_DATA = {
- "updated": "2026-12-17 06:24",
+ "updated": "2026-12-17 08:00",
  "stat": {
   "total": 7,
   "upcoming": 0,
-  "live": 3,
-  "finished": 4,
+  "live": 0,
+  "finished": 7,
   "withScore": 7,
   "droppedNotOnSale": 0,
   "droppedOldFinished": 0
@@ -549,7 +549,7 @@ const JC_DATA = {
     "fundUpSource": null,
     "analysis": null
    },
-   "status": "live",
+   "status": "finished",
    "minute": 0,
    "liveScore": {
     "home": 4,
@@ -658,7 +658,7 @@ const JC_DATA = {
     "fundUpSource": null,
     "analysis": null
    },
-   "status": "live",
+   "status": "finished",
    "minute": 0,
    "liveScore": {
     "home": 1,
@@ -767,7 +767,7 @@ const JC_DATA = {
     "fundUpSource": null,
     "analysis": null
    },
-   "status": "live",
+   "status": "finished",
    "minute": 0,
    "liveScore": {
     "home": 3,
