@@ -1,15 +1,15 @@
-/* 自动生成，请勿手动编辑 · 2026-12-18 06:02 */
+/* 自动生成，请勿手动编辑 · 2026-12-18 07:15 */
 const FOOTBALL_DATA = {
- "updated": "2026-12-18 06:02",
+ "updated": "2026-12-18 07:15",
  "stat": {
   "upcoming": 2,
-  "live": 2,
+  "live": 0,
   "finished": 32,
-  "total": 36,
+  "total": 34,
   "settled": true,
-  "hit": 12,
-  "miss": 20,
-  "rate": 37.5
+  "hit": 13,
+  "miss": 19,
+  "rate": 40.6
  },
  "lists": {
   "upcoming": [
@@ -50,39 +50,39 @@ const FOOTBALL_DATA = {
      "overunder": {
       "open": {
        "line": "3",
-       "over": 0.92,
-       "under": 0.78
+       "over": 0.87,
+       "under": 0.83
       },
       "live": {
        "line": "1.25",
-       "over": 0.93,
-       "under": 0.77
+       "over": 0.89,
+       "under": 0.81
       }
      },
      "europe": {
       "open": {
-       "home": 2.33,
-       "draw": 2.33,
-       "away": 3.4
+       "home": 2.32,
+       "draw": 2.32,
+       "away": 3.45
       },
       "live": {
-       "home": 2.82,
-       "draw": 2.82,
-       "away": 2.26
+       "home": 2.81,
+       "draw": 2.81,
+       "away": 2.29
       }
      }
     },
     "reco": {
      "pick": "away",
      "label": "客胜",
-     "confidence": 38.4,
+     "confidence": 38,
      "prob": {
-      "home": 30.8,
-      "draw": 30.8,
-      "away": 38.4
+      "home": 31,
+      "draw": 31,
+      "away": 38
      },
      "clear": false,
-     "margin": 15.2
+     "margin": 14.8
     },
     "result": null
    },
@@ -123,334 +123,45 @@ const FOOTBALL_DATA = {
      "overunder": {
       "open": {
        "line": "3",
-       "over": 0.8,
-       "under": 0.9
+       "over": 0.96,
+       "under": 0.74
       },
       "live": {
        "line": "1.25",
-       "over": 0.88,
-       "under": 0.82
+       "over": 0.97,
+       "under": 0.73
       }
      },
      "europe": {
       "open": {
-       "home": 2,
-       "draw": 2.71,
-       "away": 3.55
+       "home": 2.01,
+       "draw": 2.74,
+       "away": 3.45
       },
       "live": {
-       "home": 2.48,
-       "draw": 3.2,
-       "away": 2.31
+       "home": 2.51,
+       "draw": 3.25,
+       "away": 2.24
       }
      }
     },
     "reco": {
      "pick": "away",
      "label": "客胜",
-     "confidence": 37.7,
+     "confidence": 38.7,
      "prob": {
-      "home": 35.1,
-      "draw": 27.2,
-      "away": 37.7
+      "home": 34.6,
+      "draw": 26.7,
+      "away": 38.7
      },
      "clear": false,
-     "margin": 14.9
+     "margin": 15.3
     },
     "result": null
    }
   ],
-  "live": [
-   {
-    "gid": 627244,
-    "kind": "live",
-    "league": {
-     "name": "葡杯",
-     "color": "009966"
-    },
-    "time": "2026-12-18 04:45:00",
-    "minute": 56,
-    "home": {
-     "name": "本菲卡",
-     "score": 1,
-     "red": 0,
-     "rank": 2
-    },
-    "away": {
-     "name": "唐迪拉",
-     "score": 1,
-     "red": 0,
-     "rank": 6
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": -1.25,
-       "line": "1.08",
-       "away": 0.8
-      },
-      "live": null
-     },
-     "overunder": {
-      "open": {
-       "line": "3.5",
-       "over": 0.96,
-       "under": 0.9
-      },
-      "live": null
-     },
-     "europe": {
-      "open": {
-       "home": 1.31,
-       "draw": 14,
-       "away": 3.8
-      },
-      "live": null
-     }
-    },
-    "reco": {
-     "pick": "home",
-     "label": "主胜",
-     "confidence": 69.5,
-     "prob": {
-      "home": 69.5,
-      "draw": 6.5,
-      "away": 24
-     },
-     "clear": true,
-     "margin": 9.8
-    },
-    "result": {
-     "actual": "draw",
-     "actualLabel": "平局",
-     "hit": false,
-     "score": "1 - 1"
-    }
-   },
-   {
-    "gid": 627389,
-    "kind": "live",
-    "league": {
-     "name": "危地甲",
-     "color": "55c22f"
-    },
-    "time": "2026-12-18 05:00:00",
-    "minute": 0,
-    "home": {
-     "name": "夏拉祖",
-     "score": 0,
-     "red": 0,
-     "rank": 3
-    },
-    "away": {
-     "name": "慕尼崎柏尔",
-     "score": 1,
-     "red": 0,
-     "rank": 2
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": -0.25,
-       "line": "0.88",
-       "away": 0.82
-      },
-      "live": null
-     },
-     "overunder": {
-      "open": {
-       "line": "2",
-       "over": 0.66,
-       "under": 1.04
-      },
-      "live": null
-     },
-     "europe": {
-      "open": {
-       "home": 5.8,
-       "draw": 1.52,
-       "away": 3.15
-      },
-      "live": null
-     }
-    },
-    "reco": {
-     "pick": "draw",
-     "label": "平局",
-     "confidence": 57.3,
-     "prob": {
-      "home": 15,
-      "draw": 57.3,
-      "away": 27.7
-     },
-     "clear": true,
-     "margin": 14.8
-    },
-    "result": {
-     "actual": "away",
-     "actualLabel": "客胜",
-     "hit": false,
-     "score": "0 - 1"
-    }
-   }
-  ],
+  "live": [],
   "finished": [
-   {
-    "gid": 626923,
-    "kind": "finished",
-    "league": {
-     "name": "挪甲",
-     "color": "666699"
-    },
-    "time": "2026-12-18 01:00:00",
-    "minute": 0,
-    "home": {
-     "name": "康斯文格",
-     "score": 1,
-     "red": 0,
-     "rank": 3
-    },
-    "away": {
-     "name": "汉坎",
-     "score": 1,
-     "red": 0,
-     "rank": 14
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": 0.25,
-       "line": "0.93",
-       "away": 0.95
-      },
-      "live": {
-       "home": 0.25,
-       "line": "0.75",
-       "away": 1.14
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "3",
-       "over": 0.96,
-       "under": 0.9
-      },
-      "live": {
-       "line": "1.25",
-       "over": 0.91,
-       "under": 0.95
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 2.87,
-       "draw": 2.17,
-       "away": 3.45
-      },
-      "live": {
-       "home": 3.3,
-       "draw": 2.66,
-       "away": 2.27
-      }
-     }
-    },
-    "reco": {
-     "pick": "away",
-     "label": "客胜",
-     "confidence": 39.4,
-     "prob": {
-      "home": 27.1,
-      "draw": 33.6,
-      "away": 39.4
-     },
-     "clear": false,
-     "margin": 11.9
-    },
-    "result": {
-     "actual": "draw",
-     "actualLabel": "平局",
-     "hit": false,
-     "score": "1 - 1"
-    }
-   },
-   {
-    "gid": 627464,
-    "kind": "finished",
-    "league": {
-     "name": "以丙",
-     "color": "0779BC"
-    },
-    "time": "2026-12-18 01:15:00",
-    "minute": 0,
-    "home": {
-     "name": "比泰爾梅瓦謝雷特西奧恩",
-     "score": 0,
-     "red": 0,
-     "rank": 0
-    },
-    "away": {
-     "name": "石库哈米扎哈",
-     "score": 3,
-     "red": 0,
-     "rank": 0
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": 1.75,
-       "line": "0.65",
-       "away": 1.05
-      },
-      "live": {
-       "home": 0.75,
-       "line": "0.86",
-       "away": 0.84
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "3.25",
-       "over": 0.95,
-       "under": 0.75
-      },
-      "live": {
-       "line": "1.25",
-       "over": 0.82,
-       "under": 0.88
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 6.8,
-       "draw": 1.25,
-       "away": 4.9
-      },
-      "live": {
-       "home": 6.2,
-       "draw": 1.65,
-       "away": 2.6
-      }
-     }
-    },
-    "reco": {
-     "pick": "draw",
-     "label": "平局",
-     "confidence": 52.6,
-     "prob": {
-      "home": 14,
-      "draw": 52.6,
-      "away": 33.4
-     },
-     "clear": true,
-     "margin": 15.2
-    },
-    "result": {
-     "actual": "away",
-     "actualLabel": "客胜",
-     "hit": false,
-     "score": "0 - 3"
-    }
-   },
    {
     "gid": 626893,
     "kind": "finished",
@@ -2789,6 +2500,162 @@ const FOOTBALL_DATA = {
      "actualLabel": "客胜",
      "hit": false,
      "score": "1 - 3"
+    }
+   },
+   {
+    "gid": 627244,
+    "kind": "finished",
+    "league": {
+     "name": "葡杯",
+     "color": "009966"
+    },
+    "time": "2026-12-18 04:45:00",
+    "minute": 0,
+    "home": {
+     "name": "本菲卡",
+     "score": 3,
+     "red": 0,
+     "rank": 2
+    },
+    "away": {
+     "name": "唐迪拉",
+     "score": 1,
+     "red": 0,
+     "rank": 6
+    },
+    "odds": {
+     "asian": {
+      "open": {
+       "home": -2.75,
+       "line": "0.95",
+       "away": 0.87
+      },
+      "live": {
+       "home": -1.25,
+       "line": "1.02",
+       "away": 0.8
+      }
+     },
+     "overunder": {
+      "open": {
+       "line": "3.75",
+       "over": 0.88,
+       "under": 0.92
+      },
+      "live": {
+       "line": "1.75",
+       "over": 1.02,
+       "under": 0.78
+      }
+     },
+     "europe": {
+      "open": {
+       "home": 1.07,
+       "draw": 17,
+       "away": 9.4
+      },
+      "live": {
+       "home": 1.32,
+       "draw": 11.5,
+       "away": 3.65
+      }
+     }
+    },
+    "reco": {
+     "pick": "home",
+     "label": "主胜",
+     "confidence": 67.7,
+     "prob": {
+      "home": 67.7,
+      "draw": 7.8,
+      "away": 24.5
+     },
+     "clear": true,
+     "margin": 11.9
+    },
+    "result": {
+     "actual": "home",
+     "actualLabel": "主胜",
+     "hit": true,
+     "score": "3 - 1"
+    }
+   },
+   {
+    "gid": 627389,
+    "kind": "finished",
+    "league": {
+     "name": "危地甲",
+     "color": "55c22f"
+    },
+    "time": "2026-12-18 05:00:00",
+    "minute": 0,
+    "home": {
+     "name": "夏拉祖",
+     "score": 2,
+     "red": 0,
+     "rank": 3
+    },
+    "away": {
+     "name": "慕尼崎柏尔",
+     "score": 1,
+     "red": 0,
+     "rank": 2
+    },
+    "odds": {
+     "asian": {
+      "open": {
+       "home": -0.5,
+       "line": "0.97",
+       "away": 0.73
+      },
+      "live": {
+       "home": -0.25,
+       "line": "1.08",
+       "away": 0.62
+      }
+     },
+     "overunder": {
+      "open": {
+       "line": "2",
+       "over": 0.84,
+       "under": 0.86
+      },
+      "live": {
+       "line": "0.75",
+       "over": 0.77,
+       "under": 0.93
+      }
+     },
+     "europe": {
+      "open": {
+       "home": 1.97,
+       "draw": 3.3,
+       "away": 2.94
+      },
+      "live": {
+       "home": 2.67,
+       "draw": 4.15,
+       "away": 1.88
+      }
+     }
+    },
+    "reco": {
+     "pick": "away",
+     "label": "客胜",
+     "confidence": 46.4,
+     "prob": {
+      "home": 32.6,
+      "draw": 21,
+      "away": 46.4
+     },
+     "clear": true,
+     "margin": 14.7
+    },
+    "result": {
+     "actual": "home",
+     "actualLabel": "主胜",
+     "hit": false,
+     "score": "2 - 1"
     }
    }
   ]
