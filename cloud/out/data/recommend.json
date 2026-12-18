@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18 07:37",
+ "updated": "2026-12-18 10:44",
  "red": 0,
  "black": 0,
  "rate": "—",
  "unfinished": 1,
  "history": [
   {
-   "dateStr": "2026-12-18 07:37",
-   "finishTime": 1797550620000,
+   "dateStr": "2026-12-18 10:44",
+   "finishTime": 1797561840000,
    "verdict": "",
    "matches": [
     {
@@ -18,7 +18,7 @@
      "result": "pending",
      "confidence": 77.1,
      "status": "pending",
-     "finishTime": 1797550620000,
+     "finishTime": 1797561840000,
      "league": "德甲",
      "odds": 1.33,
      "time": "2026-12-19 03:30"
@@ -29,11 +29,11 @@
      "pick": "主胜",
      "score": "—",
      "result": "pending",
-     "confidence": 61.7,
+     "confidence": 60.9,
      "status": "pending",
-     "finishTime": 1797550620000,
+     "finishTime": 1797561840000,
      "league": "美职联",
-     "odds": 1.48,
+     "odds": 1.53,
      "time": "2026-12-19 10:00"
     }
    ]
