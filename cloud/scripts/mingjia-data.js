@@ -135,13 +135,13 @@ const MINGJIA_DATA = {
    "imgs": [
     {
      "file": "imgs/mingjia/双色球/东北人杀/1.jpg",
-     "size": 97769,
-     "src": "https://pic.cz89.com/upload/20221108/7270ab0e7c9948df9c05924c72a88c0d.jpg",
-     "page": "https://www.cz89.com/read_7269009.htm",
-     "title": "东北人杀蓝球129期双色球图谜_牛彩网",
+     "size": 104137,
+     "src": "https://pic.cz89.com/upload/20250518/8415a4161481420dbeec66435e515d88.jpg",
+     "page": "https://www.cz89.com/read_9355375.htm",
+     "title": "东北人杀蓝球056期双色球图谜_牛彩网",
      "issue": "",
      "verified": false,
-     "fetchedAt": "2026-12-18T02:38:59.638Z"
+     "fetchedAt": "2026-12-18T18:25:01.829Z"
     }
    ],
    "stale": true
@@ -153,13 +153,13 @@ const MINGJIA_DATA = {
    "imgs": [
     {
      "file": "imgs/mingjia/双色球/峨眉道姑/1.webp",
-     "size": 47442,
-     "src": "https://pic2.800820.net/tumi/20260316/144c7c9b3e1c4fc1b09f7d8c12bf3ed5.webp",
-     "page": "https://www.800820.cn/p/10865943.html",
-     "title": "双色球2026029期峨眉道姑杀蓝图迷_天齐网",
-     "issue": "2026029",
+     "size": 52796,
+     "src": "https://pic2.800820.net/tumi/20260429/2051247a35104e63ab7eac1709ad4e16.webp",
+     "page": "https://www.800820.cn/p/10999595.html",
+     "title": "双色球2026048期峨眉道姑杀蓝图迷_天齐网",
+     "issue": "2026048",
      "verified": false,
-     "fetchedAt": "2026-12-18T08:51:35.068Z"
+     "fetchedAt": "2026-12-18T18:25:07.214Z"
     }
    ],
    "stale": true
@@ -188,14 +188,14 @@ const MINGJIA_DATA = {
    "kw": "贾宝玉 双色球 字谜 参考图",
    "imgs": [
     {
-     "file": "imgs/mingjia/双色球/贾宝玉/1.png",
-     "size": 120928,
-     "src": "https://pic.cz89.com/upload/20231207/b181cc02ebdb4f3b998f63514077d8d2.png",
-     "page": "https://www.cz89.com/read_8181446.htm",
-     "title": "贾宝玉杀蓝号142期双色球图谜_牛彩网",
+     "file": "imgs/mingjia/双色球/贾宝玉/1.webp",
+     "size": 51252,
+     "src": "https://pic2.800820.net/tumi/20260323/d104f7b2984840d4b0698d2751aab423.webp",
+     "page": "https://www.800820.net/p/10887106.html",
+     "title": "贾宝玉26年032期双色球杀蓝号图迷_天齐网",
      "issue": "",
      "verified": false,
-     "fetchedAt": "2026-12-18T16:06:59.537Z"
+     "fetchedAt": "2026-12-18T18:25:20.738Z"
     }
    ],
    "stale": true
@@ -215,8 +215,7 @@ const MINGJIA_DATA = {
      "verified": false,
      "fetchedAt": "2026-12-18T16:07:07.375Z"
     }
-   ],
-   "stale": true
+   ]
   },
   {
    "name": "南山大师",
@@ -327,24 +326,6 @@ const MINGJIA_DATA = {
    "stale": true
   },
   {
-   "name": "金手指",
-   "cat": "双色球",
-   "kw": "金手指 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/金手指/1.jpg",
-     "size": 63026,
-     "src": "https://pic.16788.cn/SFVzNGw1WUtjRlhiSkhndnZMTnpHdDFJZkFLb1Frdzd4UitBN2l4aDdXRDNRVkNpZ3M4YnludFB1NTFNMERSaS9keDhZQ1A5RlNzcmlhR3RneThVSSt0YkViWUg5dDQw.jpg",
-     "page": "https://www.16788.cn/tj_bac972705431.html",
-     "title": "天吉网金手指2026033期双色球图谜 - 双色球图谜 - 天吉网",
-     "issue": "2026033",
-     "verified": false,
-     "fetchedAt": "2026-12-18T02:38:18.892Z"
-    }
-   ],
-   "stale": true
-  },
-  {
    "name": "太湖字谜",
    "cat": "排列三",
    "kw": "太湖字谜 排列三 字谜 参考图",
@@ -401,13 +382,55 @@ const MINGJIA_DATA = {
   {
    "name": "明哥看彩",
    "cat": "双色球",
-   "kw": "明哥看彩 双色球 字谜 参考图",
+   "kw": "太湖字谜 双色球 字谜 参考图",
    "imgs": []
   },
   {
-   "name": "岳阳飞飞",
+   "name": "迷公",
    "cat": "双色球",
-   "kw": "岳阳飞飞 双色球 字谜 参考图",
+   "kw": "迷公 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "桃子姐",
+   "cat": "双色球",
+   "kw": "桃子姐 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "迟丽颖",
+   "cat": "双色球",
+   "kw": "迟丽颖 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "万里挑一",
+   "cat": "双色球",
+   "kw": "万里挑一 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "青岛大磊",
+   "cat": "双色球",
+   "kw": "青岛大磊 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "枣庄红人",
+   "cat": "双色球",
+   "kw": "枣庄红人 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "一品红",
+   "cat": "双色球",
+   "kw": "一品红 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "万万没想到",
+   "cat": "双色球",
+   "kw": "万万没想到 双色球 字谜 参考图",
    "imgs": []
   },
   {
@@ -721,7 +744,7 @@ const MINGJIA_DATA = {
    "imgs": 15
   },
   {
-   "at": "2026-12-19 02:20:56",
+   "at": "2026-12-19 02:25:28",
    "names": 71,
    "imgs": 15
   },
