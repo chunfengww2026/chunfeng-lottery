@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-19 02:26",
+ "updated": "2026-12-19 02:34",
  "red": 0,
  "black": 0,
  "rate": "—",
  "unfinished": 1,
  "history": [
   {
-   "dateStr": "2026-12-19 02:26",
-   "finishTime": 1797618360000,
+   "dateStr": "2026-12-19 02:34",
+   "finishTime": 1797618840000,
    "verdict": "",
    "matches": [
     {
@@ -18,7 +18,7 @@
      "result": "pending",
      "confidence": 65.1,
      "status": "pending",
-     "finishTime": 1797618360000,
+     "finishTime": 1797618840000,
      "league": "日职",
      "odds": 1.44,
      "time": "2026-12-19 13:00"
@@ -31,7 +31,7 @@
      "result": "pending",
      "confidence": 61.8,
      "status": "pending",
-     "finishTime": 1797618360000,
+     "finishTime": 1797618840000,
      "league": "西甲",
      "odds": 1.55,
      "time": "2026-12-19 21:00"
@@ -44,7 +44,7 @@
      "result": "pending",
      "confidence": 76.4,
      "status": "pending",
-     "finishTime": 1797618360000,
+     "finishTime": 1797618840000,
      "league": "英超",
      "odds": 1.25,
      "time": "2026-12-19 23:00"
@@ -57,7 +57,7 @@
      "result": "pending",
      "confidence": 65.7,
      "status": "pending",
-     "finishTime": 1797618360000,
+     "finishTime": 1797618840000,
      "league": "英超",
      "odds": 1.4,
      "time": "2026-12-19 23:00"
@@ -70,7 +70,7 @@
      "result": "pending",
      "confidence": 62.6,
      "status": "pending",
-     "finishTime": 1797618360000,
+     "finishTime": 1797618840000,
      "league": "荷甲",
      "odds": 1.45,
      "time": "2026-12-20 19:15"
@@ -83,7 +83,7 @@
      "result": "pending",
      "confidence": 59.1,
      "status": "pending",
-     "finishTime": 1797618360000,
+     "finishTime": 1797618840000,
      "league": "西甲",
      "odds": 1.57,
      "time": "2026-12-20 21:00"
@@ -96,7 +96,7 @@
      "result": "pending",
      "confidence": 73.9,
      "status": "pending",
-     "finishTime": 1797618360000,
+     "finishTime": 1797618840000,
      "league": "法国杯",
      "odds": 1.33,
      "time": "2026-12-20 21:45"
@@ -109,7 +109,7 @@
      "result": "pending",
      "confidence": 65.2,
      "status": "pending",
-     "finishTime": 1797618360000,
+     "finishTime": 1797618840000,
      "league": "英超",
      "odds": 1.38,
      "time": "2026-12-21 00:30"
