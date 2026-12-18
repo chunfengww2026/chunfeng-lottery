@@ -1,19 +1,7 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/18 10:39:02） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/18 16:51:42） */
 const MINGJIA_DATA = {
- "updated": "2026-12-18 10:39:02",
+ "updated": "2026-12-18 16:51:42",
  "list": [
-  {
-   "name": "迷公",
-   "cat": "双色球",
-   "kw": "迷公 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "桃子姐",
-   "cat": "双色球",
-   "kw": "桃子姐 双色球 字谜 参考图",
-   "imgs": []
-  },
   {
    "name": "迟丽颖",
    "cat": "双色球",
@@ -45,23 +33,6 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "金手指",
-   "cat": "双色球",
-   "kw": "金手指 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/金手指/1.jpg",
-     "size": 63026,
-     "src": "https://pic.16788.cn/SFVzNGw1WUtjRlhiSkhndnZMTnpHdDFJZkFLb1Frdzd4UitBN2l4aDdXRDNRVkNpZ3M4YnludFB1NTFNMERSaS9keDhZQ1A5RlNzcmlhR3RneThVSSt0YkViWUg5dDQw.jpg",
-     "page": "https://www.16788.cn/tj_bac972705431.html",
-     "title": "天吉网金手指2026033期双色球图谜 - 双色球图谜 - 天吉网",
-     "issue": "2026033",
-     "verified": false,
-     "fetchedAt": "2026-12-18T02:38:18.892Z"
-    }
-   ]
-  },
-  {
    "name": "九头鸟",
    "cat": "双色球",
    "kw": "九头鸟 双色球 字谜 参考图",
@@ -80,13 +51,13 @@ const MINGJIA_DATA = {
    "imgs": [
     {
      "file": "imgs/mingjia/双色球/貂蝉杀/1.webp",
-     "size": 85666,
-     "src": "https://pic1.800820.net/tumi/20260626/8d529a35982b441597d811a0dd91c754.webp",
-     "page": "https://www.800820.cn/tuku/tkpic_419281.html",
+     "size": 85820,
+     "src": "https://pic1.800820.net/tumi/20260424/bc06b5f4c4ab4ca8aa9c79f0c45fb0f6.webp",
+     "page": "https://www.800820.cn/tuku/tkpic_402651.html",
      "title": "貂蝉杀三蓝预测图 _双色球图库_天齐图库_天齐网",
      "issue": "",
      "verified": false,
-     "fetchedAt": "2026-12-18T02:38:40.344Z"
+     "fetchedAt": "2026-12-18T08:51:10.526Z"
     }
    ]
   },
@@ -120,6 +91,47 @@ const MINGJIA_DATA = {
    ]
   },
   {
+   "name": "峨眉道姑",
+   "cat": "双色球",
+   "kw": "峨眉道姑 双色球 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/双色球/峨眉道姑/1.webp",
+     "size": 47442,
+     "src": "https://pic2.800820.net/tumi/20260316/144c7c9b3e1c4fc1b09f7d8c12bf3ed5.webp",
+     "page": "https://www.800820.cn/p/10865943.html",
+     "title": "双色球2026029期峨眉道姑杀蓝图迷_天齐网",
+     "issue": "2026029",
+     "verified": false,
+     "fetchedAt": "2026-12-18T08:51:35.068Z"
+    }
+   ]
+  },
+  {
+   "name": "蓝号迷",
+   "cat": "双色球",
+   "kw": "蓝号迷 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "金手指",
+   "cat": "双色球",
+   "kw": "金手指 双色球 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/双色球/金手指/1.jpg",
+     "size": 63026,
+     "src": "https://pic.16788.cn/SFVzNGw1WUtjRlhiSkhndnZMTnpHdDFJZkFLb1Frdzd4UitBN2l4aDdXRDNRVkNpZ3M4YnludFB1NTFNMERSaS9keDhZQ1A5RlNzcmlhR3RneThVSSt0YkViWUg5dDQw.jpg",
+     "page": "https://www.16788.cn/tj_bac972705431.html",
+     "title": "天吉网金手指2026033期双色球图谜 - 双色球图谜 - 天吉网",
+     "issue": "2026033",
+     "verified": false,
+     "fetchedAt": "2026-12-18T02:38:18.892Z"
+    }
+   ],
+   "stale": true
+  },
+  {
    "name": "东北人杀",
    "cat": "双色球",
    "kw": "东北人杀 双色球 字谜 参考图",
@@ -133,23 +145,6 @@ const MINGJIA_DATA = {
      "issue": "",
      "verified": false,
      "fetchedAt": "2026-12-18T02:38:59.638Z"
-    }
-   ]
-  },
-  {
-   "name": "峨眉道姑",
-   "cat": "双色球",
-   "kw": "峨眉道姑 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/峨眉道姑/1.webp",
-     "size": 47800,
-     "src": "https://pic2.800820.net/tumi/20260415/656c8e563620492180c27b2073a8da23.webp",
-     "page": "https://www.800820.net/p/10957080.html",
-     "title": "双色球2026042期峨眉道姑杀蓝图迷_天齐网",
-     "issue": "2026042",
-     "verified": false,
-     "fetchedAt": "2026-12-17T23:32:14.072Z"
     }
    ],
    "stale": true
@@ -251,9 +246,15 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "蓝号迷",
+   "name": "迷公",
    "cat": "双色球",
-   "kw": "蓝号迷 双色球 字谜 参考图",
+   "kw": "迷公 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "桃子姐",
+   "cat": "双色球",
+   "kw": "桃子姐 双色球 字谜 参考图",
    "imgs": []
   },
   {
@@ -547,11 +548,6 @@ const MINGJIA_DATA = {
  ],
  "history": [
   {
-   "at": "2026-12-15 19:05:36",
-   "names": 71,
-   "imgs": 6
-  },
-  {
    "at": "2026-12-15 19:50:59",
    "names": 71,
    "imgs": 6
@@ -663,6 +659,11 @@ const MINGJIA_DATA = {
   },
   {
    "at": "2026-12-18 10:39:02",
+   "names": 71,
+   "imgs": 10
+  },
+  {
+   "at": "2026-12-18 16:51:42",
    "names": 71,
    "imgs": 10
   }

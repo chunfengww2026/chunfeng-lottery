@@ -2,7 +2,7 @@
    为什么需要：体彩「在售」列表只含还能买的比赛，一开完就消失，
    所以必须自己把打完的比赛存下来，已完场才不会永远是 0。 */
 const JC_HISTORY = {
- "updated": "2026-12-18 10:21",
+ "updated": "2026-12-18 16:33",
  "note": "竞彩已完场累积记录 —— 由 build-jc.mjs 自动维护，勿手改",
  "list": [
   {
@@ -821,61 +821,6 @@ const JC_HISTORY = {
    "hit": false,
    "matched": false,
    "at": "2026-12-16 22:48"
-  },
-  {
-   "code": "周二001",
-   "league": "澳超",
-   "home": "阿德莱德",
-   "away": "布里斯班",
-   "time": "2026-12-15 16:30",
-   "score": "0:1",
-   "hc": "-1",
-   "asianIndex": {
-    "line": "平手/半球",
-    "from": "live",
-    "handicap": -0.25,
-    "upSide": "home",
-    "upWater": 1.02,
-    "downWater": 0.77,
-    "openHandicap": -0.5,
-    "openUpWater": 1,
-    "openDownWater": 0.8,
-    "totalWater": 1.79,
-    "theoryUpPercent": "43.02",
-    "theoryDownPercent": "56.98",
-    "canWater": true,
-    "handicapChange": {
-     "type": "升盘升水",
-     "initHandicap": -0.5,
-     "nowHandicap": -0.25,
-     "initUpWater": 1,
-     "nowUpWater": 1.02,
-     "initLine": "半球",
-     "nowLine": "平手/半球"
-    },
-    "handicapChangeWhy": "",
-    "fundUp": null,
-    "fundUpSource": null,
-    "analysis": null
-   },
-   "odds": {
-    "home": 2.25,
-    "draw": 3.7,
-    "away": 2.88
-   },
-   "prob": {
-    "home": 41.9,
-    "draw": 25.5,
-    "away": 32.7
-   },
-   "pick": "home",
-   "pickLabel": "主胜",
-   "conf": 41.9,
-   "type": "unbeaten",
-   "result": "lose",
-   "hit": false,
-   "matched": false,
-   "at": "2026-12-15 21:54"
   }
  ]
 };
