@@ -2,9 +2,64 @@
    为什么需要：体彩「在售」列表只含还能买的比赛，一开完就消失，
    所以必须自己把打完的比赛存下来，已完场才不会永远是 0。 */
 const JC_HISTORY = {
- "updated": "2026-12-18 16:33",
+ "updated": "2026-12-18 23:17",
  "note": "竞彩已完场累积记录 —— 由 build-jc.mjs 自动维护，勿手改",
  "list": [
+  {
+   "code": "周五001",
+   "league": "澳超",
+   "home": "悉尼FC",
+   "away": "珀斯",
+   "time": "2026-12-18 16:40",
+   "score": "2:1",
+   "hc": "-1",
+   "asianIndex": {
+    "line": "一球",
+    "from": "live",
+    "handicap": -1,
+    "upSide": "home",
+    "upWater": 0.85,
+    "downWater": 0.95,
+    "openHandicap": -0.75,
+    "openUpWater": 0.98,
+    "openDownWater": 0.83,
+    "totalWater": 1.7999999999999998,
+    "theoryUpPercent": "52.78",
+    "theoryDownPercent": "47.22",
+    "canWater": true,
+    "handicapChange": {
+     "type": "降盘降水",
+     "initHandicap": -0.75,
+     "nowHandicap": -1,
+     "initUpWater": 0.98,
+     "nowUpWater": 0.85,
+     "initLine": "半球/一球",
+     "nowLine": "一球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "odds": {
+    "home": 1.53,
+    "draw": 4.2,
+    "away": 5.75
+   },
+   "prob": {
+    "home": 61.3,
+    "draw": 22.3,
+    "away": 16.3
+   },
+   "pick": "home",
+   "pickLabel": "主胜",
+   "conf": 61.3,
+   "type": "three",
+   "result": "win",
+   "hit": true,
+   "matched": false,
+   "at": "2026-12-18 23:17"
+  },
   {
    "code": "周四001",
    "league": "欧协联",
