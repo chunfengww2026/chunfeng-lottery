@@ -8,11 +8,11 @@
    每个彩种最多 1000 条
    （头条晒票最多 1000 条、竞彩晒票最多 1000 条，都来自 build-xysp-tt.mjs）。
    图片是【外链】（图床没有防盗链），页面里不存图片本体。
-   更新时间：2026-12-20 02:13
+   更新时间：2026-12-20 03:05
    ============================================================ */
 
 const XYSP_DATA = {
- "updated": "2026-12-20 02:13",
+ "updated": "2026-12-20 03:05",
  "games": {
   "ssq": {
    "name": "双色球",
@@ -1235,9 +1235,9 @@ const XYSP_DATA = {
      "px": 132300
     },
     {
-     "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/93a15b91c4124d28bcbd14ea6c03224f~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=2dw%2B0NS9So0ypyEv6jh%2FkNuhR9A%3D",
-     "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/93a15b91c4124d28bcbd14ea6c03224f~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=2dw%2B0NS9So0ypyEv6jh%2FkNuhR9A%3D",
-     "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/93a15b91c4124d28bcbd14ea6c03224f~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=HCKqSfByCcvabxxQcYLcwwGIWpU%3D",
+     "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/93a15b91c4124d28bcbd14ea6c03224f~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=54yF4iI9JRjvWF7AxFyjL8F9r%2B0%3D",
+     "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/93a15b91c4124d28bcbd14ea6c03224f~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=54yF4iI9JRjvWF7AxFyjL8F9r%2B0%3D",
+     "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/93a15b91c4124d28bcbd14ea6c03224f~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=yx2WuS5hqL4TLeCL5w%2BF4UmbTFc%3D",
      "title": "全包前区分兵后区！两张9920元胆拖票默契十足，大乐透26145期晒票",
      "url": "http://toutiao.com/item/7720953018115424794/",
      "at": "2026-12-19T13:58:56.258Z",
@@ -1248,9 +1248,9 @@ const XYSP_DATA = {
       "dlt"
      ],
      "issue": "26145",
-     "seen": "2026-12-19T18:13:05.502Z",
+     "seen": "2026-12-19T19:04:52.431Z",
      "whenMs": 1797674460000,
-     "seenMs": 1797702863495,
+     "seenMs": 1797707092431,
      "drawMs": 1797683400000,
      "nextMs": 1797683400000,
      "atMs": 1797688736258,
@@ -1278,7 +1278,7 @@ const XYSP_DATA = {
       "dlt"
      ],
      "issue": "26145",
-     "seen": "2026-12-19T18:13:05.502Z",
+     "seen": "2026-12-19T19:04:52.431Z",
      "whenMs": 1797674460000,
      "seenMs": 1797703985502,
      "drawMs": 1797683400000,
@@ -1308,7 +1308,7 @@ const XYSP_DATA = {
       "dlt"
      ],
      "issue": "26145",
-     "seen": "2026-12-19T18:13:05.502Z",
+     "seen": "2026-12-19T19:04:52.431Z",
      "whenMs": 1797666247000,
      "seenMs": 1797703985502,
      "drawMs": 1797683400000,
@@ -1338,9 +1338,9 @@ const XYSP_DATA = {
       "dlt"
      ],
      "issue": "26145",
-     "seen": "2026-12-19T18:13:05.502Z",
+     "seen": "2026-12-19T19:04:52.431Z",
      "whenMs": 1797666247000,
-     "seenMs": 1797694142406,
+     "seenMs": 1797703985502,
      "drawMs": 1797683400000,
      "nextMs": 1797683400000,
      "atMs": 1797688736258,
