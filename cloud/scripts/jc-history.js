@@ -2,9 +2,339 @@
    为什么需要：体彩「在售」列表只含还能买的比赛，一开完就消失，
    所以必须自己把打完的比赛存下来，已完场才不会永远是 0。 */
 const JC_HISTORY = {
- "updated": "2026-12-19 23:23",
+ "updated": "2026-12-20 01:51",
  "note": "竞彩已完场累积记录 —— 由 build-jc.mjs 自动维护，勿手改",
  "list": [
+  {
+   "code": "周六011",
+   "league": "英超",
+   "home": "伯恩茅斯",
+   "away": "考文垂",
+   "time": "2026-12-19 23:00",
+   "score": "1:1",
+   "hc": "-1",
+   "asianIndex": {
+    "line": "一球/球半",
+    "from": "live",
+    "handicap": -1.25,
+    "upSide": "home",
+    "upWater": 0.83,
+    "downWater": 1.03,
+    "openHandicap": -1.25,
+    "openUpWater": 1,
+    "openDownWater": 0.85,
+    "totalWater": 1.8599999999999999,
+    "theoryUpPercent": "55.38",
+    "theoryDownPercent": "44.62",
+    "canWater": true,
+    "handicapChange": {
+     "type": "盘口水位无明显变化",
+     "initHandicap": -1.25,
+     "nowHandicap": -1.25,
+     "initUpWater": 1,
+     "nowUpWater": 0.83,
+     "initLine": "一球/球半",
+     "nowLine": "一球/球半"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "odds": {
+    "home": 1.38,
+    "draw": 5,
+    "away": 7.5
+   },
+   "prob": {
+    "home": 68.5,
+    "draw": 18.9,
+    "away": 12.6
+   },
+   "pick": "home",
+   "pickLabel": "主胜",
+   "conf": 68.5,
+   "type": "three",
+   "result": "lose",
+   "hit": false,
+   "matched": true,
+   "at": "2026-12-20 01:51"
+  },
+  {
+   "code": "周六012",
+   "league": "英超",
+   "home": "利兹联",
+   "away": "富勒姆",
+   "time": "2026-12-19 23:00",
+   "score": "3:0",
+   "hc": "-1",
+   "asianIndex": {
+    "line": "半球",
+    "from": "live",
+    "handicap": -0.5,
+    "upSide": "home",
+    "upWater": 0.9,
+    "downWater": 0.95,
+    "openHandicap": -0.75,
+    "openUpWater": 0.98,
+    "openDownWater": 0.88,
+    "totalWater": 1.85,
+    "theoryUpPercent": "51.35",
+    "theoryDownPercent": "48.65",
+    "canWater": false,
+    "handicapChange": {
+     "type": "升盘降水",
+     "initHandicap": -0.75,
+     "nowHandicap": -0.5,
+     "initUpWater": 0.98,
+     "nowUpWater": 0.9,
+     "initLine": "半球/一球",
+     "nowLine": "半球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "odds": {
+    "home": 1.9,
+    "draw": 3.25,
+    "away": 4.33
+   },
+   "prob": {
+    "home": 49.4,
+    "draw": 28.9,
+    "away": 21.7
+   },
+   "pick": "home",
+   "pickLabel": "主胜",
+   "conf": 49.4,
+   "type": "unbeaten",
+   "result": "win",
+   "hit": true,
+   "matched": true,
+   "at": "2026-12-20 01:51"
+  },
+  {
+   "code": "周六013",
+   "league": "英超",
+   "home": "曼城",
+   "away": "赫尔城",
+   "time": "2026-12-19 23:00",
+   "score": "2:1",
+   "hc": "-2",
+   "asianIndex": {
+    "line": "两球",
+    "from": "live",
+    "handicap": -2,
+    "upSide": "home",
+    "upWater": 0.9,
+    "downWater": 0.95,
+    "openHandicap": -2,
+    "openUpWater": 1.03,
+    "openDownWater": 0.83,
+    "totalWater": 1.85,
+    "theoryUpPercent": "51.35",
+    "theoryDownPercent": "48.65",
+    "canWater": true,
+    "handicapChange": {
+     "type": "盘口水位无明显变化",
+     "initHandicap": -2,
+     "nowHandicap": -2,
+     "initUpWater": 1.03,
+     "nowUpWater": 0.9,
+     "initLine": "两球",
+     "nowLine": "两球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "odds": {
+    "home": 1.2,
+    "draw": 7.5,
+    "away": 10
+   },
+   "prob": {
+    "home": 78.1,
+    "draw": 12.5,
+    "away": 9.4
+   },
+   "pick": "home",
+   "pickLabel": "主胜",
+   "conf": 78.1,
+   "type": "three",
+   "result": "win",
+   "hit": true,
+   "matched": false,
+   "at": "2026-12-20 01:51"
+  },
+  {
+   "code": "周六009",
+   "league": "德甲",
+   "home": "美因茨",
+   "away": "科隆",
+   "time": "2026-12-19 22:30",
+   "score": "2:2",
+   "hc": "-1",
+   "asianIndex": {
+    "line": "平手/半球",
+    "from": "live",
+    "handicap": -0.25,
+    "upSide": "home",
+    "upWater": 0.95,
+    "downWater": 0.9,
+    "openHandicap": -0.75,
+    "openUpWater": 0.93,
+    "openDownWater": 0.93,
+    "totalWater": 1.85,
+    "theoryUpPercent": "48.65",
+    "theoryDownPercent": "51.35",
+    "canWater": true,
+    "handicapChange": {
+     "type": "升盘升水",
+     "initHandicap": -0.75,
+     "nowHandicap": -0.25,
+     "initUpWater": 0.93,
+     "nowUpWater": 0.95,
+     "initLine": "半球/一球",
+     "nowLine": "平手/半球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "odds": {
+    "home": 2.15,
+    "draw": 3.75,
+    "away": 3
+   },
+   "prob": {
+    "home": 43.7,
+    "draw": 25,
+    "away": 31.3
+   },
+   "pick": "home",
+   "pickLabel": "主胜",
+   "conf": 43.7,
+   "type": "unbeaten",
+   "result": "win",
+   "hit": true,
+   "matched": true,
+   "at": "2026-12-20 01:51"
+  },
+  {
+   "code": "周六010",
+   "league": "德甲",
+   "home": "埃沃斯堡",
+   "away": "汉堡",
+   "time": "2026-12-19 22:30",
+   "score": "1:1",
+   "hc": "-1",
+   "asianIndex": {
+    "line": "一球",
+    "from": "live",
+    "handicap": -1,
+    "upSide": "home",
+    "upWater": 1.05,
+    "downWater": 0.75,
+    "openHandicap": -0.25,
+    "openUpWater": 0.8,
+    "openDownWater": 1.05,
+    "totalWater": 1.8,
+    "theoryUpPercent": "41.67",
+    "theoryDownPercent": "58.33",
+    "canWater": true,
+    "handicapChange": {
+     "type": "降盘升水",
+     "initHandicap": -0.25,
+     "nowHandicap": -1,
+     "initUpWater": 0.8,
+     "nowUpWater": 1.05,
+     "initLine": "平手/半球",
+     "nowLine": "一球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "odds": {
+    "home": 1.65,
+    "draw": 4.2,
+    "away": 4.5
+   },
+   "prob": {
+    "home": 56.8,
+    "draw": 22.3,
+    "away": 20.8
+   },
+   "pick": "home",
+   "pickLabel": "主胜",
+   "conf": 56.8,
+   "type": "three",
+   "result": "lose",
+   "hit": false,
+   "matched": false,
+   "at": "2026-12-20 01:51"
+  },
+  {
+   "code": "周六008",
+   "league": "西甲",
+   "home": "塞维利亚",
+   "away": "桑坦德",
+   "time": "2026-12-19 21:00",
+   "score": "4:0",
+   "hc": "-1",
+   "asianIndex": {
+    "line": "球半",
+    "from": "live",
+    "handicap": -1.5,
+    "upSide": "home",
+    "upWater": 1.1,
+    "downWater": 0.7,
+    "openHandicap": -1.25,
+    "openUpWater": 1.03,
+    "openDownWater": 0.83,
+    "totalWater": 1.8,
+    "theoryUpPercent": "38.89",
+    "theoryDownPercent": "61.11",
+    "canWater": false,
+    "handicapChange": {
+     "type": "降盘升水",
+     "initHandicap": -1.25,
+     "nowHandicap": -1.5,
+     "initUpWater": 1.03,
+     "nowUpWater": 1.1,
+     "initLine": "一球/球半",
+     "nowLine": "球半"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "odds": {
+    "home": 1.48,
+    "draw": 4.75,
+    "away": 6
+   },
+   "prob": {
+    "home": 64.2,
+    "draw": 20,
+    "away": 15.8
+   },
+   "pick": "home",
+   "pickLabel": "主胜",
+   "conf": 64.2,
+   "type": "three",
+   "result": "win",
+   "hit": true,
+   "matched": true,
+   "at": "2026-12-20 01:51"
+  },
   {
    "code": "周六006",
    "league": "英超",
@@ -1426,61 +1756,6 @@ const JC_HISTORY = {
    "hit": true,
    "matched": false,
    "at": "2026-12-17 06:24"
-  },
-  {
-   "code": "周三003",
-   "league": "世洲际杯",
-   "home": "巴黎圣曼",
-   "away": "马姆洛迪",
-   "time": "2026-12-17 00:00",
-   "score": "2:0",
-   "hc": "-2",
-   "asianIndex": {
-    "line": "三球",
-    "from": "live",
-    "handicap": -3,
-    "upSide": "home",
-    "upWater": 1,
-    "downWater": 0.8,
-    "openHandicap": -2.25,
-    "openUpWater": 1,
-    "openDownWater": 0.8,
-    "totalWater": 1.8,
-    "theoryUpPercent": "44.44",
-    "theoryDownPercent": "55.56",
-    "canWater": false,
-    "handicapChange": {
-     "type": "盘口水位无明显变化",
-     "initHandicap": -2.25,
-     "nowHandicap": -3,
-     "initUpWater": 1,
-     "nowUpWater": 1,
-     "initLine": "两球/两球半",
-     "nowLine": "三球"
-    },
-    "handicapChangeWhy": "",
-    "fundUp": null,
-    "fundUpSource": null,
-    "analysis": null
-   },
-   "odds": {
-    "home": 1.07,
-    "draw": 10,
-    "away": 23
-   },
-   "prob": {
-    "home": 86.7,
-    "draw": 9.3,
-    "away": 4
-   },
-   "pick": "home",
-   "pickLabel": "主胜",
-   "conf": 86.7,
-   "type": "three",
-   "result": "win",
-   "hit": true,
-   "matched": false,
-   "at": "2026-12-17 03:48"
   }
  ]
 };
