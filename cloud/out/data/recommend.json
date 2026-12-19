@@ -1,67 +1,15 @@
 {
- "updated": "2026-12-19 10:24",
+ "updated": "2026-12-19 23:33",
  "red": 0,
  "black": 0,
  "rate": "—",
  "unfinished": 1,
  "history": [
   {
-   "dateStr": "2026-12-19 10:24",
-   "finishTime": 1797647040000,
+   "dateStr": "2026-12-19 23:33",
+   "finishTime": 1797694380000,
    "verdict": "",
    "matches": [
-    {
-     "matchNo": "周六001",
-     "teams": "水户蜀葵 vs 东京FC",
-     "pick": "客胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 65.1,
-     "status": "pending",
-     "finishTime": 1797647040000,
-     "league": "日职",
-     "odds": 1.44,
-     "time": "2026-12-19 13:00"
-    },
-    {
-     "matchNo": "周六008",
-     "teams": "塞维利亚 vs 桑坦德",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 62.4,
-     "status": "pending",
-     "finishTime": 1797647040000,
-     "league": "西甲",
-     "odds": 1.5,
-     "time": "2026-12-19 21:00"
-    },
-    {
-     "matchNo": "周六013",
-     "teams": "曼城 vs 赫尔城",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 76.1,
-     "status": "pending",
-     "finishTime": 1797647040000,
-     "league": "英超",
-     "odds": 1.27,
-     "time": "2026-12-19 23:00"
-    },
-    {
-     "matchNo": "周六011",
-     "teams": "伯恩茅斯 vs 考文垂",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 65.8,
-     "status": "pending",
-     "finishTime": 1797647040000,
-     "league": "英超",
-     "odds": 1.38,
-     "time": "2026-12-19 23:00"
-    },
     {
      "matchNo": "周日002",
      "teams": "奈梅亨 vs 海牙",
@@ -70,7 +18,7 @@
      "result": "pending",
      "confidence": 62.6,
      "status": "pending",
-     "finishTime": 1797647040000,
+     "finishTime": 1797694380000,
      "league": "荷甲",
      "odds": 1.45,
      "time": "2026-12-20 19:15"
@@ -83,7 +31,7 @@
      "result": "pending",
      "confidence": 59.1,
      "status": "pending",
-     "finishTime": 1797647040000,
+     "finishTime": 1797694380000,
      "league": "西甲",
      "odds": 1.57,
      "time": "2026-12-20 21:00"
@@ -96,7 +44,7 @@
      "result": "pending",
      "confidence": 73.9,
      "status": "pending",
-     "finishTime": 1797647040000,
+     "finishTime": 1797694380000,
      "league": "法国杯",
      "odds": 1.33,
      "time": "2026-12-20 21:45"
@@ -109,10 +57,36 @@
      "result": "pending",
      "confidence": 65,
      "status": "pending",
-     "finishTime": 1797647040000,
+     "finishTime": 1797694380000,
      "league": "英超",
      "odds": 1.38,
      "time": "2026-12-21 00:30"
+    },
+    {
+     "matchNo": "周一002",
+     "teams": "里奥阿维 vs 本菲卡",
+     "pick": "客胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 82.8,
+     "status": "pending",
+     "finishTime": 1797694380000,
+     "league": "葡超",
+     "odds": 1.1,
+     "time": "2026-12-22 02:45"
+    },
+    {
+     "matchNo": "周一005",
+     "teams": "法马利康 vs 波尔图",
+     "pick": "客胜",
+     "score": "—",
+     "result": "pending",
+     "confidence": 62.3,
+     "status": "pending",
+     "finishTime": 1797694380000,
+     "league": "葡超",
+     "odds": 1.41,
+     "time": "2026-12-22 04:45"
     }
    ]
   }
