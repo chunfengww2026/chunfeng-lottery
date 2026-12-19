@@ -8,11 +8,11 @@
    每个彩种最多 1000 条
    （头条晒票最多 1000 条、竞彩晒票最多 1000 条，都来自 build-xysp-tt.mjs）。
    图片是【外链】（图床没有防盗链），页面里不存图片本体。
-   更新时间：2026-12-20 03:05
+   更新时间：2026-12-20 05:03
    ============================================================ */
 
 const XYSP_DATA = {
- "updated": "2026-12-20 03:05",
+ "updated": "2026-12-20 05:03",
  "games": {
   "ssq": {
    "name": "双色球",
@@ -1248,7 +1248,7 @@ const XYSP_DATA = {
       "dlt"
      ],
      "issue": "26145",
-     "seen": "2026-12-19T19:04:52.431Z",
+     "seen": "2026-12-19T21:03:13.441Z",
      "whenMs": 1797674460000,
      "seenMs": 1797707092431,
      "drawMs": 1797683400000,
@@ -1278,9 +1278,9 @@ const XYSP_DATA = {
       "dlt"
      ],
      "issue": "26145",
-     "seen": "2026-12-19T19:04:52.431Z",
+     "seen": "2026-12-19T21:03:13.441Z",
      "whenMs": 1797674460000,
-     "seenMs": 1797703985502,
+     "seenMs": 1797707092431,
      "drawMs": 1797683400000,
      "nextMs": 1797683400000,
      "atMs": 1797688736258,
@@ -1308,9 +1308,9 @@ const XYSP_DATA = {
       "dlt"
      ],
      "issue": "26145",
-     "seen": "2026-12-19T19:04:52.431Z",
+     "seen": "2026-12-19T21:03:13.441Z",
      "whenMs": 1797666247000,
-     "seenMs": 1797703985502,
+     "seenMs": 1797707092431,
      "drawMs": 1797683400000,
      "nextMs": 1797683400000,
      "atMs": 1797688736258,
@@ -1325,8 +1325,8 @@ const XYSP_DATA = {
      "px": 132300
     },
     {
-     "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/9b066ae2dc4a4be587a72854b2a83554~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=NVsxpEM5ZOXpNddaRhKpiH0LGZg%3D",
-     "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/9b066ae2dc4a4be587a72854b2a83554~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=NVsxpEM5ZOXpNddaRhKpiH0LGZg%3D",
+     "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/9b066ae2dc4a4be587a72854b2a83554~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=4mtbfiHroSRrtMl9znc9xNXNd2k%3D",
+     "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/9b066ae2dc4a4be587a72854b2a83554~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=4mtbfiHroSRrtMl9znc9xNXNd2k%3D",
      "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f8e6be786b8c4d06b9b93bdc7ea3b727~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=LKTpOtQCMecALHJTXumOR7d0Y%2F0%3D",
      "title": "4004元大单领衔！大乐透26145期晒票扎堆，大额复式、胆拖、小票齐亮相",
      "url": "http://toutiao.com/item/7720917742723564082/",
@@ -1338,9 +1338,9 @@ const XYSP_DATA = {
       "dlt"
      ],
      "issue": "26145",
-     "seen": "2026-12-19T19:04:52.431Z",
+     "seen": "2026-12-19T21:03:13.441Z",
      "whenMs": 1797666247000,
-     "seenMs": 1797703985502,
+     "seenMs": 1797714193441,
      "drawMs": 1797683400000,
      "nextMs": 1797683400000,
      "atMs": 1797688736258,
@@ -1652,66 +1652,6 @@ const XYSP_DATA = {
      "author": "优雅奶酪6hWlg9",
      "when": "2026-12-19 08:11:33",
      "postId": "7720801117235315235",
-     "px": 132300
-    },
-    {
-     "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/db245c4717de46d2ba2e16bcb1291102~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806278400&x-signature=jLlpXE2ew4DXpQU73hhtd3BxYrQ%3D",
-     "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/db245c4717de46d2ba2e16bcb1291102~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806278400&x-signature=jLlpXE2ew4DXpQU73hhtd3BxYrQ%3D",
-     "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/474412ae88bf4ba2844b64d5102ca563~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806278400&x-signature=Qhr04KcfWwGVhL%2Fxiw4ae9IFaSg%3D",
-     "title": "5注前区一字不改！大乐透26145期晒票，3元全偶单太绝",
-     "url": "http://toutiao.com/item/7720736888687952447/",
-     "at": "2026-12-18T22:11:22.609Z",
-     "src": "tt",
-     "cat": "tt",
-     "game": "大乐透",
-     "games": [
-      "dlt"
-     ],
-     "issue": "26145",
-     "seen": "2026-12-18T23:30:30.570Z",
-     "whenMs": 1797624139000,
-     "seenMs": 1797636630570,
-     "drawMs": 1797683400000,
-     "nextMs": 1797683400000,
-     "atMs": 1797631882609,
-     "drawAt": "2026-12-19T12:30:00.000Z",
-     "nextAt": 1797683400000,
-     "drawGid": "dlt",
-     "expireAt": "2026-12-19T22:11:22.609Z",
-     "rule": "first-capture-24h",
-     "author": "优雅奶酪6hWlg9",
-     "when": "2026-12-19 04:02:19",
-     "postId": "7720736888687952447",
-     "px": 132300
-    },
-    {
-     "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f33fa5a9d34c464d800ae9be3060aa7b~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806278400&x-signature=15QFgc%2ByaSxHkgyRf2kU4OGRFPw%3D",
-     "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f33fa5a9d34c464d800ae9be3060aa7b~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806278400&x-signature=15QFgc%2ByaSxHkgyRf2kU4OGRFPw%3D",
-     "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/474412ae88bf4ba2844b64d5102ca563~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806278400&x-signature=Qhr04KcfWwGVhL%2Fxiw4ae9IFaSg%3D",
-     "title": "5注前区一字不改！大乐透26145期晒票，3元全偶单太绝",
-     "url": "http://toutiao.com/item/7720736888687952447/",
-     "at": "2026-12-18T22:11:22.609Z",
-     "src": "tt",
-     "cat": "tt",
-     "game": "大乐透",
-     "games": [
-      "dlt"
-     ],
-     "issue": "26145",
-     "seen": "2026-12-18T23:30:30.570Z",
-     "whenMs": 1797624139000,
-     "seenMs": 1797636630570,
-     "drawMs": 1797683400000,
-     "nextMs": 1797683400000,
-     "atMs": 1797631882609,
-     "drawAt": "2026-12-19T12:30:00.000Z",
-     "nextAt": 1797683400000,
-     "drawGid": "dlt",
-     "expireAt": "2026-12-19T22:11:22.609Z",
-     "rule": "first-capture-24h",
-     "author": "优雅奶酪6hWlg9",
-     "when": "2026-12-19 04:02:19",
-     "postId": "7720736888687952447",
      "px": 132300
     }
    ]
@@ -10097,6 +10037,15 @@ const XYSP_DATA = {
   "/2026-12-20/76aa9efc-a682-45db-a937-d16067ce45e51797701615906.jpg": 1797704015393,
   "/2026-12-20/792922dd-4074-418a-814d-96986ae194541797701615908.jpg": 1797704015393,
   "/2026-12-20/58027d03-8b91-4796-be94-5ee73e1d9d331797700337275.jpg": 1797704015393,
-  "/2026-12-19/daddb613-8e44-4486-b4b0-a34f36f3def31797694570278.jpg": 1797704015393
+  "/2026-12-19/daddb613-8e44-4486-b4b0-a34f36f3def31797694570278.jpg": 1797704015393,
+  "/2026-12-16/185c7b79-8817-45c8-b58e-8e403c87e6081797421747518.jpg": 1797714226995,
+  "/2026-12-16/f9da1c71-ed96-4c0a-b756-6167c022d0201797419708706.jpg": 1797714226995,
+  "/2026-12-16/2b390287-bc87-4332-80bc-ab09c4a394651797419354959.jpg": 1797714226995,
+  "/2026-12-16/141e567e-5c6e-45a6-ad4c-714d603b5aed1797418851463.jpg": 1797714226995,
+  "/2026-12-16/bfac636c-fa92-4f2e-900c-7f7a154c655a1797418372386.jpg": 1797714226995,
+  "/2026-12-16/782c1886-a364-436d-a7b6-cd7aa338d6181797417664949.jpg": 1797714226995,
+  "/2026-12-16/ffb55da9-8b0c-4fcd-94d6-fcd5b82dd2c51797417498783.jpg": 1797714226995,
+  "/2026-12-16/96f43810-8721-49a7-ab01-2d21f67c0ac81797414827672.jpg": 1797714226995,
+  "/2026-12-16/9a0b57f5-434f-483d-9b9e-b46102ce7ce41797412481580.jpg": 1797714226995
  }
 };
