@@ -1,63 +1,24 @@
 {
- "updated": "2026-12-20 16:43",
+ "updated": "2026-12-20 23:04",
  "red": 0,
  "black": 0,
  "rate": "—",
  "unfinished": 1,
  "history": [
   {
-   "dateStr": "2026-12-20 16:43",
-   "finishTime": 1797756180000,
+   "dateStr": "2026-12-20 23:04",
+   "finishTime": 1797779040000,
    "verdict": "",
    "matches": [
-    {
-     "matchNo": "周日002",
-     "teams": "奈梅亨 vs 海牙",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 62.3,
-     "status": "pending",
-     "finishTime": 1797756180000,
-     "league": "荷甲",
-     "odds": 1.48,
-     "time": "2026-12-20 19:15"
-    },
-    {
-     "matchNo": "周日004",
-     "teams": "巴列卡诺 vs 马拉加",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 62,
-     "status": "pending",
-     "finishTime": 1797756180000,
-     "league": "西甲",
-     "odds": 1.5,
-     "time": "2026-12-20 21:00"
-    },
-    {
-     "matchNo": "周日005",
-     "teams": "里昂 vs 南锡",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 72.5,
-     "status": "pending",
-     "finishTime": 1797756180000,
-     "league": "法国杯",
-     "odds": 1.3,
-     "time": "2026-12-20 21:45"
-    },
     {
      "matchNo": "周日012",
      "teams": "阿森纳 vs 曼联",
      "pick": "主胜",
      "score": "—",
      "result": "pending",
-     "confidence": 65.4,
+     "confidence": 65.2,
      "status": "pending",
-     "finishTime": 1797756180000,
+     "finishTime": 1797779040000,
      "league": "英超",
      "odds": 1.38,
      "time": "2026-12-21 00:30"
@@ -70,7 +31,7 @@
      "result": "pending",
      "confidence": 82.8,
      "status": "pending",
-     "finishTime": 1797756180000,
+     "finishTime": 1797779040000,
      "league": "葡超",
      "odds": 1.1,
      "time": "2026-12-22 02:45"
@@ -83,7 +44,7 @@
      "result": "pending",
      "confidence": 62.3,
      "status": "pending",
-     "finishTime": 1797756180000,
+     "finishTime": 1797779040000,
      "league": "葡超",
      "odds": 1.41,
      "time": "2026-12-22 04:45"

@@ -1,19 +1,7 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/20 16:36:44） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/20 22:57:37） */
 const MINGJIA_DATA = {
- "updated": "2026-12-20 16:36:44",
+ "updated": "2026-12-20 22:57:37",
  "list": [
-  {
-   "name": "金枪鱼",
-   "cat": "双色球",
-   "kw": "金枪鱼 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "青云万里",
-   "cat": "双色球",
-   "kw": "青云万里 双色球 字谜 参考图",
-   "imgs": []
-  },
   {
    "name": "鲤鱼得财",
    "cat": "双色球",
@@ -27,6 +15,40 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
+   "name": "南山大师",
+   "cat": "双色球",
+   "kw": "南山大师 双色球 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/双色球/南山大师/1.jpg",
+     "size": 60014,
+     "src": "https://pic.cz89.com/upload/20230330/4bc14110616646e8b12e230c4006e05c.jpg",
+     "page": "https://www.cz89.com/read_7588481.htm",
+     "title": "南山大师杀两红036期双色球图谜 _牛彩网",
+     "issue": "",
+     "verified": false,
+     "fetchedAt": "2026-12-20T14:56:32.548Z"
+    }
+   ]
+  },
+  {
+   "name": "牛魔王",
+   "cat": "双色球",
+   "kw": "牛魔王 双色球 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/双色球/牛魔王/1.jpg",
+     "size": 93725,
+     "src": "https://pic.cz89.com/upload/20250304/7ee069d9d88141a4ac145778e3d44777.jpg",
+     "page": "https://www.cz89.com/read_9188272.htm",
+     "title": "牛魔王杀两码红球024期双色球图谜_牛彩网",
+     "issue": "",
+     "verified": false,
+     "fetchedAt": "2026-12-20T14:56:36.344Z"
+    }
+   ]
+  },
+  {
    "name": "闪享",
    "cat": "大乐透",
    "kw": "闪享 大乐透 字谜 参考图",
@@ -37,6 +59,40 @@ const MINGJIA_DATA = {
    "cat": "大乐透",
    "kw": "幸丹丹 大乐透 字谜 参考图",
    "imgs": []
+  },
+  {
+   "name": "排三字谜",
+   "cat": "排列三",
+   "kw": "排三字谜 排列三 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/排列三/排三字谜/1.jpeg",
+     "size": 69099,
+     "src": "https://www.7cxk.com/public/upload/2007/a4f39da8-3465-49e6-8b0c-ebd69b58238b.jpeg",
+     "page": "https://www.7cxk.com/p-4143465.html?__HY=3de7763951abec6bcbb91365db08dca761776873741_11347338",
+     "title": "排三字谜图谜官方下载安装-排三字谜图谜一加版下载 v80.3.90.5-七彩学科下载网",
+     "issue": "",
+     "verified": false,
+     "fetchedAt": "2026-12-18T15:34:05.030Z"
+    }
+   ]
+  },
+  {
+   "name": "3D字谜",
+   "cat": "3D",
+   "kw": "3D字谜 3D 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/3D/3D字谜/1.png",
+     "size": 34854,
+     "src": "https://img.cpzj.com/sd/thds/2026171.png",
+     "page": "https://www.3d178.cn/zimi/thzm/222678.shtml",
+     "title": "3d第2026171期太湖字谜：三少爷，喝醉酒，那一剑，无敌手_太湖钓叟字谜_3D字谜_3D之家",
+     "issue": "2026171",
+     "verified": false,
+     "fetchedAt": "2026-12-18T15:34:09.388Z"
+    }
+   ]
   },
   {
    "name": "太湖字谜",
@@ -57,84 +113,6 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "九头鸟",
-   "cat": "大乐透",
-   "kw": "九头鸟 大乐透 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "南山大师",
-   "cat": "双色球",
-   "kw": "南山大师 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/南山大师/1.webp",
-     "size": 35162,
-     "src": "https://pic1.800820.net/tumi/20260508/d9e6d39a00914655a89f84130b77c9d9.webp",
-     "page": "https://www.800820.cn/p/11026866.html",
-     "title": "双色球26年052期南山大师杀两红图谜_天齐网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-19T23:52:25.164Z"
-    }
-   ],
-   "stale": true
-  },
-  {
-   "name": "牛魔王",
-   "cat": "双色球",
-   "kw": "牛魔王 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/牛魔王/1.png",
-     "size": 104781,
-     "src": "https://pic.cz89.com/upload/20260705/114f5c0c59964c0abe57975c5f322ba8.png",
-     "page": "https://www.cz89.com/read_10551531.htm",
-     "title": "双色球077期 牛魔王杀两码红球图谜_牛彩网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-19T23:53:02.783Z"
-    }
-   ],
-   "stale": true
-  },
-  {
-   "name": "排三字谜",
-   "cat": "排列三",
-   "kw": "排三字谜 排列三 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/排列三/排三字谜/1.jpeg",
-     "size": 69099,
-     "src": "https://www.7cxk.com/public/upload/2007/a4f39da8-3465-49e6-8b0c-ebd69b58238b.jpeg",
-     "page": "https://www.7cxk.com/p-4143465.html?__HY=3de7763951abec6bcbb91365db08dca761776873741_11347338",
-     "title": "排三字谜图谜官方下载安装-排三字谜图谜一加版下载 v80.3.90.5-七彩学科下载网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-18T15:34:05.030Z"
-    }
-   ],
-   "stale": true
-  },
-  {
-   "name": "3D字谜",
-   "cat": "3D",
-   "kw": "3D字谜 3D 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/3D/3D字谜/1.png",
-     "size": 34854,
-     "src": "https://img.cpzj.com/sd/thds/2026171.png",
-     "page": "https://www.3d178.cn/zimi/thzm/222678.shtml",
-     "title": "3d第2026171期太湖字谜：三少爷，喝醉酒，那一剑，无敌手_太湖钓叟字谜_3D字谜_3D之家",
-     "issue": "2026171",
-     "verified": false,
-     "fetchedAt": "2026-12-18T15:34:09.388Z"
-    }
-   ],
-   "stale": true
-  },
-  {
    "name": "迟丽颖",
    "cat": "大乐透",
    "kw": "迟丽颖 大乐透 字谜 参考图",
@@ -149,8 +127,36 @@ const MINGJIA_DATA = {
      "verified": false,
      "fetchedAt": "2026-12-18T15:34:28.807Z"
     }
-   ],
-   "stale": true
+   ]
+  },
+  {
+   "name": "九头鸟",
+   "cat": "大乐透",
+   "kw": "九头鸟 大乐透 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "金手指",
+   "cat": "大乐透",
+   "kw": "金手指 大乐透 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "太湖字谜",
+   "cat": "3D",
+   "kw": "太湖字谜 3D 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/3D/太湖字谜/1.png",
+     "size": 425419,
+     "src": "https://www.17500.cn/Public/Upload/art/202303/1677933668931255.png",
+     "page": "https://www.17500.cn/arts/detail-1262024.html",
+     "title": "福彩3D第2023054期太湖钓叟三字诀_太湖字谜|乐彩网",
+     "issue": "2023054",
+     "verified": false,
+     "fetchedAt": "2026-12-20T14:57:34.005Z"
+    }
+   ]
   },
   {
    "name": "金手指",
@@ -423,15 +429,15 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "金手指",
-   "cat": "大乐透",
-   "kw": "金手指 大乐透 字谜 参考图",
+   "name": "金枪鱼",
+   "cat": "双色球",
+   "kw": "金枪鱼 双色球 字谜 参考图",
    "imgs": []
   },
   {
-   "name": "太湖字谜",
-   "cat": "3D",
-   "kw": "太湖字谜 3D 字谜 参考图",
+   "name": "青云万里",
+   "cat": "双色球",
+   "kw": "青云万里 双色球 字谜 参考图",
    "imgs": []
   },
   {
@@ -563,11 +569,6 @@ const MINGJIA_DATA = {
  ],
  "history": [
   {
-   "at": "2026-12-18 02:46:37",
-   "names": 71,
-   "imgs": 10
-  },
-  {
    "at": "2026-12-18 03:31:38",
    "names": 71,
    "imgs": 10
@@ -681,6 +682,11 @@ const MINGJIA_DATA = {
    "at": "2026-12-20 16:36:44",
    "names": 71,
    "imgs": 11
+  },
+  {
+   "at": "2026-12-20 22:57:37",
+   "names": 71,
+   "imgs": 12
   }
  ],
  "bootstrapExpiresAt": null,
