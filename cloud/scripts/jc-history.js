@@ -2,9 +2,64 @@
    为什么需要：体彩「在售」列表只含还能买的比赛，一开完就消失，
    所以必须自己把打完的比赛存下来，已完场才不会永远是 0。 */
 const JC_HISTORY = {
- "updated": "2026-12-20 05:09",
+ "updated": "2026-12-20 07:34",
  "note": "竞彩已完场累积记录 —— 由 build-jc.mjs 自动维护，勿手改",
  "list": [
+  {
+   "code": "周六019",
+   "league": "意甲",
+   "home": "罗马",
+   "away": "尤文图斯",
+   "time": "2026-12-20 03:45",
+   "score": "0:3",
+   "hc": "-1",
+   "asianIndex": {
+    "line": "半球",
+    "from": "live",
+    "handicap": -0.5,
+    "upSide": "home",
+    "upWater": 1.07,
+    "downWater": 0.72,
+    "openHandicap": -0.5,
+    "openUpWater": 0.98,
+    "openDownWater": 0.88,
+    "totalWater": 1.79,
+    "theoryUpPercent": "40.22",
+    "theoryDownPercent": "59.78",
+    "canWater": false,
+    "handicapChange": {
+     "type": "盘口水位无明显变化",
+     "initHandicap": -0.5,
+     "nowHandicap": -0.5,
+     "initUpWater": 0.98,
+     "nowUpWater": 1.07,
+     "initLine": "半球",
+     "nowLine": "半球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "odds": {
+    "home": 2.1,
+    "draw": 3.3,
+    "away": 3.5
+   },
+   "prob": {
+    "home": 44.7,
+    "draw": 28.5,
+    "away": 26.8
+   },
+   "pick": "home",
+   "pickLabel": "主胜",
+   "conf": 44.7,
+   "type": "unbeaten",
+   "result": "lose",
+   "hit": false,
+   "matched": true,
+   "at": "2026-12-20 07:34"
+  },
   {
    "code": "周六016",
    "league": "英超",
@@ -112,7 +167,7 @@ const JC_HISTORY = {
    "type": "three",
    "result": "win",
    "hit": true,
-   "matched": true,
+   "matched": false,
    "at": "2026-12-20 05:07"
   },
   {
@@ -167,7 +222,7 @@ const JC_HISTORY = {
    "type": "unbeaten",
    "result": "win",
    "hit": true,
-   "matched": true,
+   "matched": false,
    "at": "2026-12-20 05:07"
   },
   {
@@ -222,7 +277,7 @@ const JC_HISTORY = {
    "type": "unbeaten",
    "result": "win",
    "hit": true,
-   "matched": true,
+   "matched": false,
    "at": "2026-12-20 05:07"
   },
   {
@@ -277,7 +332,7 @@ const JC_HISTORY = {
    "type": "unbeaten",
    "result": "win",
    "hit": true,
-   "matched": true,
+   "matched": false,
    "at": "2026-12-20 05:07"
   },
   {

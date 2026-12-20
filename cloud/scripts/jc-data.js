@@ -1,19 +1,19 @@
-/* 自动生成，请勿手动编辑 · 2026-12-20 05:09 */
+/* 自动生成，请勿手动编辑 · 2026-12-20 07:34 */
 const JC_DATA = {
- "updated": "2026-12-20 05:09",
+ "updated": "2026-12-20 07:34",
  "stat": {
-  "total": 38,
+  "total": 39,
   "upcoming": 20,
   "live": 0,
-  "finished": 18,
-  "withScore": 18,
-  "droppedNotOnSale": 1,
+  "finished": 19,
+  "withScore": 19,
+  "droppedNotOnSale": 0,
   "droppedOldFinished": 0
  },
  "filter": {
   "officialGate": true,
   "officialCodes": 20,
-  "droppedNotOnSale": 1,
+  "droppedNotOnSale": 0,
   "droppedOldFinished": 0,
   "finishedKeepHours": 24,
   "matchLenHours": 2
@@ -1974,6 +1974,115 @@ const JC_DATA = {
    }
   },
   {
+   "gid": "1414350",
+   "fid": "1414350",
+   "sid": "19826",
+   "code": "周六019",
+   "league": "意甲",
+   "round": "第16轮",
+   "time": "2026-12-20 03:45",
+   "handicap": "-1",
+   "home": {
+    "name": "罗马",
+    "rank": 4
+   },
+   "away": {
+    "name": "尤文图斯",
+    "rank": 7
+   },
+   "score": {
+    "home": 0,
+    "away": 3
+   },
+   "statusText": "0 - 2 ",
+   "odds": {
+    "asian": {
+     "open": {
+      "home": 0.98,
+      "line": "半球",
+      "away": 0.88
+     },
+     "live": {
+      "home": 1.07,
+      "line": "半球",
+      "away": 0.72
+     }
+    },
+    "europe": {
+     "open": {
+      "home": 1.91,
+      "draw": 3.6,
+      "away": 3.75
+     },
+     "live": {
+      "home": 2.1,
+      "draw": 3.3,
+      "away": 3.5
+     }
+    },
+    "overunder": {
+     "open": {
+      "line": 0.93,
+      "over": 2.5,
+      "under": 0.93
+     },
+     "live": {
+      "line": 0.77,
+      "over": 2.5,
+      "under": 1.02
+     }
+    }
+   },
+   "reco": {
+    "pick": "home",
+    "label": "主胜",
+    "confidence": 44.7,
+    "prob": {
+     "home": 44.7,
+     "draw": 28.5,
+     "away": 26.8
+    },
+    "clear": false,
+    "margin": 6.5,
+    "rqLine": "半球",
+    "type": "unbeaten"
+   },
+   "asianIndex": {
+    "line": "半球",
+    "from": "live",
+    "handicap": -0.5,
+    "upSide": "home",
+    "upWater": 1.07,
+    "downWater": 0.72,
+    "openHandicap": -0.5,
+    "openUpWater": 0.98,
+    "openDownWater": 0.88,
+    "totalWater": 1.79,
+    "theoryUpPercent": "40.22",
+    "theoryDownPercent": "59.78",
+    "canWater": false,
+    "handicapChange": {
+     "type": "盘口水位无明显变化",
+     "initHandicap": -0.5,
+     "nowHandicap": -0.5,
+     "initUpWater": 0.98,
+     "nowUpWater": 1.07,
+     "initLine": "半球",
+     "nowLine": "半球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "status": "finished",
+   "minute": 0,
+   "liveScore": {
+    "home": 0,
+    "away": 3
+   }
+  },
+  {
    "gid": "1450938",
    "fid": "1450938",
    "sid": "20046",
@@ -3050,9 +3159,9 @@ const JC_DATA = {
       "away": 0.95
      },
      "live": {
-      "home": 1.03,
+      "home": 0.98,
       "line": "球半",
-      "away": 0.78
+      "away": 0.83
      }
     },
     "europe": {
@@ -3074,9 +3183,9 @@ const JC_DATA = {
       "under": 0.83
      },
      "live": {
-      "line": 0.88,
+      "line": 0.83,
       "over": 2.5,
-      "under": 0.93
+      "under": 0.98
      }
     }
    },
@@ -3129,21 +3238,21 @@ const JC_DATA = {
     "from": "live",
     "handicap": -1.5,
     "upSide": "home",
-    "upWater": 1.03,
-    "downWater": 0.78,
+    "upWater": 0.98,
+    "downWater": 0.83,
     "openHandicap": -2,
     "openUpWater": 0.85,
     "openDownWater": 0.95,
     "totalWater": 1.81,
-    "theoryUpPercent": "43.09",
-    "theoryDownPercent": "56.91",
+    "theoryUpPercent": "45.86",
+    "theoryDownPercent": "54.14",
     "canWater": false,
     "handicapChange": {
      "type": "升盘升水",
      "initHandicap": -2,
      "nowHandicap": -1.5,
      "initUpWater": 0.85,
-     "nowUpWater": 1.03,
+     "nowUpWater": 0.98,
      "initLine": "两球",
      "nowLine": "球半"
     },
@@ -3445,9 +3554,9 @@ const JC_DATA = {
       "away": 0.98
      },
      "live": {
-      "home": 0.85,
+      "home": 0.88,
       "line": "平手/半球",
-      "away": 1
+      "away": 0.98
      }
     },
     "europe": {
@@ -3457,8 +3566,8 @@ const JC_DATA = {
       "away": 3.25
      },
      "live": {
-      "home": 2.15,
-      "draw": 3.25,
+      "home": 2.1,
+      "draw": 3.3,
       "away": 3.5
      }
     },
@@ -3469,36 +3578,36 @@ const JC_DATA = {
       "under": 0.95
      },
      "live": {
-      "line": 0.85,
+      "line": 0.83,
       "over": 2,
-      "under": 1
+      "under": 1.03
      }
     }
    },
    "reco": {
     "pick": "home",
     "label": "主胜",
-    "confidence": 43.7,
+    "confidence": 44,
     "prob": {
-     "home": 43.7,
-     "draw": 28.1,
-     "away": 28.2
+     "home": 44,
+     "draw": 27.9,
+     "away": 28.1
     },
     "clear": false,
-    "margin": 5.9,
+    "margin": 6.5,
     "rqLine": "平手/半球",
     "type": "three",
     "marketAnalysis": {
      "pick": "home",
      "label": "主胜",
      "prob": {
-      "home": 43.7,
-      "draw": 28.1,
-      "away": 28.2
+      "home": 44,
+      "draw": 27.9,
+      "away": 28.1
      },
-     "confidence": 43.7,
+     "confidence": 44,
      "signals": [
-      "初盘→即时：主胜+0.3pp / 平局+1.5pp / 客胜-1.8pp",
+      "初盘→即时：主胜+1.1pp / 平局+0.9pp / 客胜-2.0pp",
       "亚盘未变盘；水位只作辅助核对"
      ],
      "missing": [
@@ -3509,9 +3618,9 @@ const JC_DATA = {
      ],
      "risk": [],
      "ev": {
-      "home": -6,
-      "draw": -8.7,
-      "away": -1.3
+      "home": -7.6,
+      "draw": -8,
+      "away": -1.5
      },
      "handicap": null,
      "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
@@ -3522,21 +3631,21 @@ const JC_DATA = {
     "from": "live",
     "handicap": -0.25,
     "upSide": "home",
-    "upWater": 0.85,
-    "downWater": 1,
+    "upWater": 0.88,
+    "downWater": 0.98,
     "openHandicap": -0.25,
     "openUpWater": 0.88,
     "openDownWater": 0.98,
-    "totalWater": 1.85,
-    "theoryUpPercent": "54.05",
-    "theoryDownPercent": "45.95",
+    "totalWater": 1.8599999999999999,
+    "theoryUpPercent": "52.69",
+    "theoryDownPercent": "47.31",
     "canWater": true,
     "handicapChange": {
      "type": "盘口水位无明显变化",
      "initHandicap": -0.25,
      "nowHandicap": -0.25,
      "initUpWater": 0.88,
-     "nowUpWater": 0.85,
+     "nowUpWater": 0.88,
      "initLine": "平手/半球",
      "nowLine": "平手/半球"
     },
@@ -3588,8 +3697,8 @@ const JC_DATA = {
       "away": 3
      },
      "live": {
-      "home": 2.25,
-      "draw": 3.4,
+      "home": 2.3,
+      "draw": 3.3,
       "away": 3.2
      }
     },
@@ -3600,36 +3709,36 @@ const JC_DATA = {
       "under": 0.85
      },
      "live": {
-      "line": 0.9,
+      "line": 0.93,
       "over": 2.5,
-      "under": 0.95
+      "under": 0.93
      }
     }
    },
    "reco": {
     "pick": "home",
     "label": "主胜",
-    "confidence": 41.8,
+    "confidence": 41.4,
     "prob": {
-     "home": 41.8,
-     "draw": 27.6,
+     "home": 41.4,
+     "draw": 27.9,
      "away": 30.6
     },
     "clear": false,
-    "margin": 5.1,
+    "margin": 5,
     "rqLine": "平手/半球",
     "type": "three",
     "marketAnalysis": {
      "pick": "home",
      "label": "主胜",
      "prob": {
-      "home": 41.8,
-      "draw": 27.6,
+      "home": 41.4,
+      "draw": 27.9,
       "away": 30.6
      },
-     "confidence": 41.8,
+     "confidence": 41.4,
      "signals": [
-      "初盘→即时：主胜+0.8pp / 平局+0.5pp / 客胜-1.4pp",
+      "初盘→即时：主胜-0.1pp / 平局+1.4pp / 客胜-1.3pp",
       "亚盘未变盘；水位只作辅助核对"
      ],
      "missing": [
@@ -3640,8 +3749,8 @@ const JC_DATA = {
      ],
      "risk": [],
      "ev": {
-      "home": -6.1,
-      "draw": -6.1,
+      "home": -4.7,
+      "draw": -7.8,
       "away": -2
      },
      "handicap": null,
@@ -4374,9 +4483,9 @@ const JC_DATA = {
       "away": 2.88
      },
      "live": {
-      "home": 2.15,
+      "home": 2.2,
       "draw": 3.75,
-      "away": 3.1
+      "away": 3
      }
     },
     "overunder": {
@@ -4395,27 +4504,27 @@ const JC_DATA = {
    "reco": {
     "pick": "home",
     "label": "主胜",
-    "confidence": 42.1,
+    "confidence": 41.8,
     "prob": {
-     "home": 42.1,
+     "home": 41.8,
      "draw": 25.9,
-     "away": 32
+     "away": 32.4
     },
     "clear": false,
-    "margin": 5.4,
+    "margin": 5.5,
     "rqLine": "平手/半球",
     "type": "three",
     "marketAnalysis": {
      "pick": "home",
      "label": "主胜",
      "prob": {
-      "home": 42.1,
+      "home": 41.8,
       "draw": 25.9,
-      "away": 32
+      "away": 32.4
      },
-     "confidence": 42.1,
+     "confidence": 41.8,
      "signals": [
-      "初盘→即时：主胜+3.1pp / 平局-0.9pp / 客胜-2.2pp",
+      "初盘→即时：主胜+2.1pp / 平局-0.9pp / 客胜-1.2pp",
       "亚盘未变盘；水位只作辅助核对"
      ],
      "missing": [
@@ -4426,9 +4535,9 @@ const JC_DATA = {
      ],
      "risk": [],
      "ev": {
-      "home": -9.5,
+      "home": -8.1,
       "draw": -2.9,
-      "away": -0.8
+      "away": -2.9
      },
      "handicap": null,
      "note": "赔率去水与规则加权的参考估计，未经独立回测校准；EV并非保证收益。未取得的数据不用于推断机构意图。"
@@ -4594,7 +4703,7 @@ const JC_DATA = {
   "source": "official-mirror",
   "from": "公开竞彩奖金页同步的SP原值",
   "sourceUrl": "https://trade.500.com/jczq/?playid=269&g=2",
-  "updated": "2026-12-20 05:09",
+  "updated": "2026-12-20 07:34",
   "officialUpdate": "",
   "inSale": 20,
   "list": [

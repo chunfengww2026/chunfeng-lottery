@@ -6,11 +6,11 @@
    ⚠️ 本文件【不直接】被页面读 —— build-xysp.mjs 会把它合进
       xysp-data.js 的 games.tt，页面只读 xysp-data.js。
    图片是【外链】（头条签名图没有防盗链），页面里不存图片本体。
-   更新时间：2026-12-20 05:28:40
+   更新时间：2026-12-20 07:57:54
    ============================================================ */
 
 const XYSP_TT_DATA = {
- "updated": "2026-12-20 05:28:40",
+ "updated": "2026-12-20 07:57:54",
  "items": [
   {
    "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/98484583ccf44a539af3605665a07a94~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=ZpOO640yKbODBMSdijrG5XL1qg4%3D",
@@ -28,7 +28,7 @@ const XYSP_TT_DATA = {
    "issue": "26145",
    "seen": "2026-12-19T21:28:40.348Z",
    "whenMs": 1797674723000,
-   "seenMs": 1797714405130,
+   "seenMs": 1797715720348,
    "drawMs": 1797683400000,
    "nextMs": 1797683400000,
    "atMs": 1797688736258,
@@ -43,9 +43,9 @@ const XYSP_TT_DATA = {
    "px": 132300
   },
   {
-   "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/93a15b91c4124d28bcbd14ea6c03224f~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=2dw%2B0NS9So0ypyEv6jh%2FkNuhR9A%3D",
-   "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/93a15b91c4124d28bcbd14ea6c03224f~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=2dw%2B0NS9So0ypyEv6jh%2FkNuhR9A%3D",
-   "big": "https://p6-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/93a15b91c4124d28bcbd14ea6c03224f~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=vDQ0IyrBdbKgnj3Z3fgRefVrLR8%3D",
+   "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/93a15b91c4124d28bcbd14ea6c03224f~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=54yF4iI9JRjvWF7AxFyjL8F9r%2B0%3D",
+   "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/93a15b91c4124d28bcbd14ea6c03224f~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=54yF4iI9JRjvWF7AxFyjL8F9r%2B0%3D",
+   "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/93a15b91c4124d28bcbd14ea6c03224f~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=yx2WuS5hqL4TLeCL5w%2BF4UmbTFc%3D",
    "title": "全包前区分兵后区！两张9920元胆拖票默契十足，大乐透26145期晒票",
    "url": "http://toutiao.com/item/7720953018115424794/",
    "at": "2026-12-19T13:58:56.258Z",
@@ -56,9 +56,9 @@ const XYSP_TT_DATA = {
     "dlt"
    ],
    "issue": "26145",
-   "seen": "2026-12-19T21:28:40.348Z",
+   "seen": "2026-12-19T23:57:54.713Z",
    "whenMs": 1797674460000,
-   "seenMs": 1797715720348,
+   "seenMs": 1797724674713,
    "drawMs": 1797683400000,
    "nextMs": 1797683400000,
    "atMs": 1797688736258,
@@ -75,7 +75,7 @@ const XYSP_TT_DATA = {
   {
    "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/a5b052cc5b514daab4d35309fbcb8d06~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=d0dV7vMvxQrVRlNcXANr3k%2FE5Ys%3D",
    "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/a5b052cc5b514daab4d35309fbcb8d06~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=d0dV7vMvxQrVRlNcXANr3k%2FE5Ys%3D",
-   "big": "https://p6-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/93a15b91c4124d28bcbd14ea6c03224f~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=vDQ0IyrBdbKgnj3Z3fgRefVrLR8%3D",
+   "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/93a15b91c4124d28bcbd14ea6c03224f~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806364800&x-signature=yx2WuS5hqL4TLeCL5w%2BF4UmbTFc%3D",
    "title": "全包前区分兵后区！两张9920元胆拖票默契十足，大乐透26145期晒票",
    "url": "http://toutiao.com/item/7720953018115424794/",
    "at": "2026-12-19T13:58:56.258Z",
@@ -86,7 +86,7 @@ const XYSP_TT_DATA = {
     "dlt"
    ],
    "issue": "26145",
-   "seen": "2026-12-19T21:28:40.348Z",
+   "seen": "2026-12-19T23:57:54.713Z",
    "whenMs": 1797674460000,
    "seenMs": 1797715720348,
    "drawMs": 1797683400000,
@@ -208,7 +208,7 @@ const XYSP_TT_DATA = {
    "issue": "26145",
    "seen": "2026-12-19T21:28:40.348Z",
    "whenMs": 1797666247000,
-   "seenMs": 1797714405130,
+   "seenMs": 1797715720348,
    "drawMs": 1797683400000,
    "nextMs": 1797683400000,
    "atMs": 1797688736258,
@@ -520,66 +520,6 @@ const XYSP_TT_DATA = {
    "author": "优雅奶酪6hWlg9",
    "when": "2026-12-19 08:11:33",
    "postId": "7720801117235315235",
-   "px": 132300
-  },
-  {
-   "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/db245c4717de46d2ba2e16bcb1291102~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806278400&x-signature=jLlpXE2ew4DXpQU73hhtd3BxYrQ%3D",
-   "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/db245c4717de46d2ba2e16bcb1291102~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806278400&x-signature=jLlpXE2ew4DXpQU73hhtd3BxYrQ%3D",
-   "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/474412ae88bf4ba2844b64d5102ca563~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806278400&x-signature=Qhr04KcfWwGVhL%2Fxiw4ae9IFaSg%3D",
-   "title": "5注前区一字不改！大乐透26145期晒票，3元全偶单太绝",
-   "url": "http://toutiao.com/item/7720736888687952447/",
-   "at": "2026-12-18T22:11:22.609Z",
-   "src": "tt",
-   "cat": "tt",
-   "game": "大乐透",
-   "games": [
-    "dlt"
-   ],
-   "issue": "26145",
-   "seen": "2026-12-18T23:30:30.570Z",
-   "whenMs": 1797624139000,
-   "seenMs": 1797636630570,
-   "drawMs": 1797683400000,
-   "nextMs": 1797683400000,
-   "atMs": 1797631882609,
-   "drawAt": "2026-12-19T12:30:00.000Z",
-   "nextAt": 1797683400000,
-   "drawGid": "dlt",
-   "expireAt": "2026-12-19T22:11:22.609Z",
-   "rule": "first-capture-24h",
-   "author": "优雅奶酪6hWlg9",
-   "when": "2026-12-19 04:02:19",
-   "postId": "7720736888687952447",
-   "px": 132300
-  },
-  {
-   "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f33fa5a9d34c464d800ae9be3060aa7b~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806278400&x-signature=15QFgc%2ByaSxHkgyRf2kU4OGRFPw%3D",
-   "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/f33fa5a9d34c464d800ae9be3060aa7b~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806278400&x-signature=15QFgc%2ByaSxHkgyRf2kU4OGRFPw%3D",
-   "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/474412ae88bf4ba2844b64d5102ca563~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806278400&x-signature=Qhr04KcfWwGVhL%2Fxiw4ae9IFaSg%3D",
-   "title": "5注前区一字不改！大乐透26145期晒票，3元全偶单太绝",
-   "url": "http://toutiao.com/item/7720736888687952447/",
-   "at": "2026-12-18T22:11:22.609Z",
-   "src": "tt",
-   "cat": "tt",
-   "game": "大乐透",
-   "games": [
-    "dlt"
-   ],
-   "issue": "26145",
-   "seen": "2026-12-18T23:30:30.570Z",
-   "whenMs": 1797624139000,
-   "seenMs": 1797636630570,
-   "drawMs": 1797683400000,
-   "nextMs": 1797683400000,
-   "atMs": 1797631882609,
-   "drawAt": "2026-12-19T12:30:00.000Z",
-   "nextAt": 1797683400000,
-   "drawGid": "dlt",
-   "expireAt": "2026-12-19T22:11:22.609Z",
-   "rule": "first-capture-24h",
-   "author": "优雅奶酪6hWlg9",
-   "when": "2026-12-19 04:02:19",
-   "postId": "7720736888687952447",
    "px": 132300
   }
  ],

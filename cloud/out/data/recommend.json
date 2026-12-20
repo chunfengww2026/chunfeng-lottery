@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20 05:04",
+ "updated": "2026-12-20 07:59",
  "red": 0,
  "black": 0,
  "rate": "—",
  "unfinished": 1,
  "history": [
   {
-   "dateStr": "2026-12-20 05:04",
-   "finishTime": 1797714240000,
+   "dateStr": "2026-12-20 07:59",
+   "finishTime": 1797724740000,
    "verdict": "",
    "matches": [
     {
@@ -18,7 +18,7 @@
      "result": "pending",
      "confidence": 62.6,
      "status": "pending",
-     "finishTime": 1797714240000,
+     "finishTime": 1797724740000,
      "league": "荷甲",
      "odds": 1.45,
      "time": "2026-12-20 19:15"
@@ -31,7 +31,7 @@
      "result": "pending",
      "confidence": 59.2,
      "status": "pending",
-     "finishTime": 1797714240000,
+     "finishTime": 1797724740000,
      "league": "西甲",
      "odds": 1.57,
      "time": "2026-12-20 21:00"
@@ -42,9 +42,9 @@
      "pick": "主胜",
      "score": "—",
      "result": "pending",
-     "confidence": 73.9,
+     "confidence": 71.9,
      "status": "pending",
-     "finishTime": 1797714240000,
+     "finishTime": 1797724740000,
      "league": "法国杯",
      "odds": 1.33,
      "time": "2026-12-20 21:45"
@@ -57,7 +57,7 @@
      "result": "pending",
      "confidence": 65,
      "status": "pending",
-     "finishTime": 1797714240000,
+     "finishTime": 1797724740000,
      "league": "英超",
      "odds": 1.38,
      "time": "2026-12-21 00:30"
@@ -70,7 +70,7 @@
      "result": "pending",
      "confidence": 82.8,
      "status": "pending",
-     "finishTime": 1797714240000,
+     "finishTime": 1797724740000,
      "league": "葡超",
      "odds": 1.1,
      "time": "2026-12-22 02:45"
@@ -83,7 +83,7 @@
      "result": "pending",
      "confidence": 62.3,
      "status": "pending",
-     "finishTime": 1797714240000,
+     "finishTime": 1797724740000,
      "league": "葡超",
      "odds": 1.41,
      "time": "2026-12-22 04:45"
