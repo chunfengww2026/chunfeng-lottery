@@ -1,7 +1,25 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/20 23:36:35） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/21 01:55:45） */
 const MINGJIA_DATA = {
- "updated": "2026-12-20 23:36:35",
+ "updated": "2026-12-21 01:55:45",
  "list": [
+  {
+   "name": "枣庄红人",
+   "cat": "双色球",
+   "kw": "枣庄红人 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "一品红",
+   "cat": "双色球",
+   "kw": "一品红 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "万万没想到",
+   "cat": "双色球",
+   "kw": "万万没想到 双色球 字谜 参考图",
+   "imgs": []
+  },
   {
    "name": "夏天",
    "cat": "双色球",
@@ -75,12 +93,6 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "朱大姐",
-   "cat": "双色球",
-   "kw": "朱大姐 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
    "name": "南山大师",
    "cat": "双色球",
    "kw": "南山大师 双色球 字谜 参考图",
@@ -95,7 +107,8 @@ const MINGJIA_DATA = {
      "verified": false,
      "fetchedAt": "2026-12-20T14:56:32.548Z"
     }
-   ]
+   ],
+   "stale": true
   },
   {
    "name": "牛魔王",
@@ -112,27 +125,7 @@ const MINGJIA_DATA = {
      "verified": false,
      "fetchedAt": "2026-12-20T15:36:32.522Z"
     }
-   ]
-  },
-  {
-   "name": "排三字谜",
-   "cat": "排列三",
-   "kw": "排三字谜 排列三 字谜 参考图",
-   "imgs": [],
-   "stale": true
-  },
-  {
-   "name": "3D字谜",
-   "cat": "3D",
-   "kw": "3D字谜 3D 字谜 参考图",
-   "imgs": [],
-   "stale": true
-  },
-  {
-   "name": "迟丽颖",
-   "cat": "大乐透",
-   "kw": "迟丽颖 大乐透 字谜 参考图",
-   "imgs": [],
+   ],
    "stale": true
   },
   {
@@ -175,18 +168,7 @@ const MINGJIA_DATA = {
    "name": "貂蝉杀",
    "cat": "双色球",
    "kw": "貂蝉杀 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/貂蝉杀/1.webp",
-     "size": 85666,
-     "src": "https://pic1.800820.net/tumi/20260626/8d529a35982b441597d811a0dd91c754.webp",
-     "page": "https://www.800820.cn/tuku/tkpic_419281.html",
-     "title": "貂蝉杀三蓝预测图 _双色球图库_天齐图库_天齐网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-18T16:06:18.656Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
@@ -247,18 +229,7 @@ const MINGJIA_DATA = {
    "name": "司马迁",
    "cat": "双色球",
    "kw": "司马迁 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/司马迁/1.webp",
-     "size": 51216,
-     "src": "https://pic1.800820.net/tumi/20260121/af92e6ac1c3a4aa1b63e85ee24eace1d.webp",
-     "page": "https://www.800820.net/p/10732793.html",
-     "title": "司马迁26年010期双色球杀蓝球图谜_天齐网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-18T16:07:07.375Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
@@ -352,21 +323,9 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "枣庄红人",
+   "name": "朱大姐",
    "cat": "双色球",
-   "kw": "枣庄红人 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "一品红",
-   "cat": "双色球",
-   "kw": "一品红 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "万万没想到",
-   "cat": "双色球",
-   "kw": "万万没想到 双色球 字谜 参考图",
+   "kw": "朱大姐 双色球 字谜 参考图",
    "imgs": []
   },
   {
@@ -379,6 +338,18 @@ const MINGJIA_DATA = {
    "name": "幸丹丹",
    "cat": "大乐透",
    "kw": "幸丹丹 大乐透 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "排三字谜",
+   "cat": "排列三",
+   "kw": "排三字谜 排列三 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "3D字谜",
+   "cat": "3D",
+   "kw": "3D字谜 3D 字谜 参考图",
    "imgs": []
   },
   {
@@ -397,6 +368,12 @@ const MINGJIA_DATA = {
    "name": "桃子姐",
    "cat": "大乐透",
    "kw": "桃子姐 大乐透 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "迟丽颖",
+   "cat": "大乐透",
+   "kw": "迟丽颖 大乐透 字谜 参考图",
    "imgs": []
   },
   {
@@ -540,11 +517,6 @@ const MINGJIA_DATA = {
  ],
  "history": [
   {
-   "at": "2026-12-18 04:09:02",
-   "names": 71,
-   "imgs": 10
-  },
-  {
    "at": "2026-12-18 06:19:15",
    "names": 71,
    "imgs": 10
@@ -658,6 +630,11 @@ const MINGJIA_DATA = {
    "at": "2026-12-20 23:36:35",
    "names": 71,
    "imgs": 9
+  },
+  {
+   "at": "2026-12-21 01:55:45",
+   "names": 71,
+   "imgs": 7
   }
  ],
  "bootstrapExpiresAt": null,
