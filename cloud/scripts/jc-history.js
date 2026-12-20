@@ -2,9 +2,64 @@
    为什么需要：体彩「在售」列表只含还能买的比赛，一开完就消失，
    所以必须自己把打完的比赛存下来，已完场才不会永远是 0。 */
 const JC_HISTORY = {
- "updated": "2026-12-20 22:39",
+ "updated": "2026-12-20 23:35",
  "note": "竞彩已完场累积记录 —— 由 build-jc.mjs 自动维护，勿手改",
  "list": [
+  {
+   "code": "周日004",
+   "league": "西甲",
+   "home": "巴列卡诺",
+   "away": "马拉加",
+   "time": "2026-12-20 21:00",
+   "score": "3:2",
+   "hc": "-1",
+   "asianIndex": {
+    "line": "一球",
+    "from": "live",
+    "handicap": -1,
+    "upSide": "home",
+    "upWater": 0.88,
+    "downWater": 0.98,
+    "openHandicap": -0.75,
+    "openUpWater": 0.83,
+    "openDownWater": 1.03,
+    "totalWater": 1.8599999999999999,
+    "theoryUpPercent": "52.69",
+    "theoryDownPercent": "47.31",
+    "canWater": true,
+    "handicapChange": {
+     "type": "降盘升水",
+     "initHandicap": -0.75,
+     "nowHandicap": -1,
+     "initUpWater": 0.83,
+     "nowUpWater": 0.88,
+     "initLine": "半球/一球",
+     "nowLine": "一球"
+    },
+    "handicapChangeWhy": "",
+    "fundUp": null,
+    "fundUpSource": null,
+    "analysis": null
+   },
+   "odds": {
+    "home": 1.53,
+    "draw": 4.33,
+    "away": 5.75
+   },
+   "prob": {
+    "home": 61.7,
+    "draw": 21.8,
+    "away": 16.4
+   },
+   "pick": "home",
+   "pickLabel": "主胜",
+   "conf": 61.7,
+   "type": "three",
+   "result": "win",
+   "hit": true,
+   "matched": true,
+   "at": "2026-12-20 23:35"
+  },
   {
    "code": "周日003",
    "league": "意甲",

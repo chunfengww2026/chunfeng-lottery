@@ -1,28 +1,15 @@
 {
- "updated": "2026-12-20 23:04",
+ "updated": "2026-12-20 23:44",
  "red": 0,
  "black": 0,
  "rate": "—",
  "unfinished": 1,
  "history": [
   {
-   "dateStr": "2026-12-20 23:04",
-   "finishTime": 1797779040000,
+   "dateStr": "2026-12-20 23:44",
+   "finishTime": 1797781440000,
    "verdict": "",
    "matches": [
-    {
-     "matchNo": "周日012",
-     "teams": "阿森纳 vs 曼联",
-     "pick": "主胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 65.2,
-     "status": "pending",
-     "finishTime": 1797779040000,
-     "league": "英超",
-     "odds": 1.38,
-     "time": "2026-12-21 00:30"
-    },
     {
      "matchNo": "周一002",
      "teams": "里奥阿维 vs 本菲卡",
@@ -31,7 +18,7 @@
      "result": "pending",
      "confidence": 82.8,
      "status": "pending",
-     "finishTime": 1797779040000,
+     "finishTime": 1797781440000,
      "league": "葡超",
      "odds": 1.1,
      "time": "2026-12-22 02:45"
@@ -44,7 +31,7 @@
      "result": "pending",
      "confidence": 62.3,
      "status": "pending",
-     "finishTime": 1797779040000,
+     "finishTime": 1797781440000,
      "league": "葡超",
      "odds": 1.41,
      "time": "2026-12-22 04:45"
