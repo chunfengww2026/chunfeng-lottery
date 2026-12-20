@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20 10:41",
+ "updated": "2026-12-20 16:43",
  "red": 0,
  "black": 0,
  "rate": "—",
  "unfinished": 1,
  "history": [
   {
-   "dateStr": "2026-12-20 10:41",
-   "finishTime": 1797734460000,
+   "dateStr": "2026-12-20 16:43",
+   "finishTime": 1797756180000,
    "verdict": "",
    "matches": [
     {
@@ -16,9 +16,9 @@
      "pick": "主胜",
      "score": "—",
      "result": "pending",
-     "confidence": 62.2,
+     "confidence": 62.3,
      "status": "pending",
-     "finishTime": 1797734460000,
+     "finishTime": 1797756180000,
      "league": "荷甲",
      "odds": 1.48,
      "time": "2026-12-20 19:15"
@@ -29,11 +29,11 @@
      "pick": "主胜",
      "score": "—",
      "result": "pending",
-     "confidence": 59.2,
+     "confidence": 62,
      "status": "pending",
-     "finishTime": 1797734460000,
+     "finishTime": 1797756180000,
      "league": "西甲",
-     "odds": 1.57,
+     "odds": 1.5,
      "time": "2026-12-20 21:00"
     },
     {
@@ -42,11 +42,11 @@
      "pick": "主胜",
      "score": "—",
      "result": "pending",
-     "confidence": 71.9,
+     "confidence": 72.5,
      "status": "pending",
-     "finishTime": 1797734460000,
+     "finishTime": 1797756180000,
      "league": "法国杯",
-     "odds": 1.33,
+     "odds": 1.3,
      "time": "2026-12-20 21:45"
     },
     {
@@ -55,11 +55,11 @@
      "pick": "主胜",
      "score": "—",
      "result": "pending",
-     "confidence": 65.1,
+     "confidence": 65.4,
      "status": "pending",
-     "finishTime": 1797734460000,
+     "finishTime": 1797756180000,
      "league": "英超",
-     "odds": 1.4,
+     "odds": 1.38,
      "time": "2026-12-21 00:30"
     },
     {
@@ -70,7 +70,7 @@
      "result": "pending",
      "confidence": 82.8,
      "status": "pending",
-     "finishTime": 1797734460000,
+     "finishTime": 1797756180000,
      "league": "葡超",
      "odds": 1.1,
      "time": "2026-12-22 02:45"
@@ -83,7 +83,7 @@
      "result": "pending",
      "confidence": 62.3,
      "status": "pending",
-     "finishTime": 1797734460000,
+     "finishTime": 1797756180000,
      "league": "葡超",
      "odds": 1.41,
      "time": "2026-12-22 04:45"
