@@ -5,11 +5,11 @@
    rows[] 字段：code,time,league,home,away,pick,label,type,odds,conf,score,hit,result
    batches[].verdict：红 / 黑 / （空 = 还有比赛没打完） */
 const JC_RECO_DATA = {
- "updated": "2026-12-21 02:08",
+ "updated": "2026-12-21 03:10",
  "note": "竞彩推荐串存档（程序生成，勿手改）",
  "batches": [
   {
-   "at": "2026-12-21 02:08",
+   "at": "2026-12-21 03:10",
    "min": 58,
    "rows": [
     {
@@ -36,8 +36,8 @@ const JC_RECO_DATA = {
      "pick": "away",
      "label": "客胜",
      "type": "three",
-     "odds": 1.41,
-     "conf": 62.3,
+     "odds": 1.39,
+     "conf": 62.5,
      "score": "",
      "hit": null,
      "result": ""
