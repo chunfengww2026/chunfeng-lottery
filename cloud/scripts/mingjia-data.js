@@ -1,7 +1,13 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/21 06:15:35） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/21 14:55:40） */
 const MINGJIA_DATA = {
- "updated": "2026-12-21 06:15:35",
+ "updated": "2026-12-21 14:55:40",
  "list": [
+  {
+   "name": "百合花",
+   "cat": "3D",
+   "kw": "百合花 3D 字谜 参考图",
+   "imgs": []
+  },
   {
    "name": "迷公",
    "cat": "排列三",
@@ -78,12 +84,6 @@ const MINGJIA_DATA = {
    "name": "桃子姐",
    "cat": "快乐8",
    "kw": "桃子姐 快乐8 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "迟丽颖",
-   "cat": "快乐8",
-   "kw": "迟丽颖 快乐8 字谜 参考图",
    "imgs": []
   },
   {
@@ -180,18 +180,7 @@ const MINGJIA_DATA = {
    "name": "金手指",
    "cat": "双色球",
    "kw": "金手指 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/金手指/1.jpg",
-     "size": 63026,
-     "src": "https://pic.16788.cn/SFVzNGw1WUtjRlhiSkhndnZMTnpHdDFJZkFLb1Frdzd4UitBN2l4aDdXRDNRVkNpZ3M4YnludFB1NTFNMERSaS9keDhZQ1A5RlNzcmlhR3RneThVSSt0YkViWUg5dDQw.jpg",
-     "page": "https://www.16788.cn/tj_bac972705431.html",
-     "title": "天吉网金手指2026033期双色球图谜 - 双色球图谜 - 天吉网",
-     "issue": "2026033",
-     "verified": false,
-     "fetchedAt": "2026-12-19T02:18:44.724Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
@@ -495,18 +484,13 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "百合花",
-   "cat": "3D",
-   "kw": "百合花 3D 字谜 参考图",
+   "name": "迟丽颖",
+   "cat": "快乐8",
+   "kw": "迟丽颖 快乐8 字谜 参考图",
    "imgs": []
   }
  ],
  "history": [
-  {
-   "at": "2026-12-18 23:34:47",
-   "names": 71,
-   "imgs": 15
-  },
   {
    "at": "2026-12-19 00:07:23",
    "names": 71,
@@ -621,6 +605,11 @@ const MINGJIA_DATA = {
    "at": "2026-12-21 06:15:35",
    "names": 71,
    "imgs": 6
+  },
+  {
+   "at": "2026-12-21 14:55:40",
+   "names": 71,
+   "imgs": 5
   }
  ],
  "bootstrapExpiresAt": null,
