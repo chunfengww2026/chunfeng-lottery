@@ -1,28 +1,15 @@
 {
- "updated": "2026-12-22 00:32",
+ "updated": "2026-12-22 03:50",
  "red": 0,
  "black": 0,
  "rate": "—",
  "unfinished": 1,
  "history": [
   {
-   "dateStr": "2026-12-22 00:32",
-   "finishTime": 1797870720000,
+   "dateStr": "2026-12-22 03:50",
+   "finishTime": 1797882600000,
    "verdict": "",
    "matches": [
-    {
-     "matchNo": "周一002",
-     "teams": "里奥阿维 vs 本菲卡",
-     "pick": "客胜",
-     "score": "—",
-     "result": "pending",
-     "confidence": 82.8,
-     "status": "pending",
-     "finishTime": 1797870720000,
-     "league": "葡超",
-     "odds": 1.11,
-     "time": "2026-12-22 02:45"
-    },
     {
      "matchNo": "周一005",
      "teams": "法马利康 vs 波尔图",
@@ -31,7 +18,7 @@
      "result": "pending",
      "confidence": 64.9,
      "status": "pending",
-     "finishTime": 1797870720000,
+     "finishTime": 1797882600000,
      "league": "葡超",
      "odds": 1.4,
      "time": "2026-12-22 04:45"
