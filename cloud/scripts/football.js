@@ -1,68 +1,18 @@
-/* 自动生成，请勿手动编辑 · 2026-12-23 01:26 */
+/* 自动生成，请勿手动编辑 · 2026-12-23 01:46 */
 const FOOTBALL_DATA = {
- "updated": "2026-12-23 01:26",
+ "updated": "2026-12-23 01:46",
  "stat": {
-  "upcoming": 22,
-  "live": 0,
-  "finished": 34,
-  "total": 56,
+  "upcoming": 21,
+  "live": 1,
+  "finished": 32,
+  "total": 54,
   "settled": true,
-  "hit": 12,
-  "miss": 22,
-  "rate": 35.3
+  "hit": 11,
+  "miss": 21,
+  "rate": 34.4
  },
  "lists": {
   "upcoming": [
-   {
-    "gid": 629498,
-    "kind": "upcoming",
-    "league": {
-     "name": "土杯",
-     "color": "99a629"
-    },
-    "time": "2026-12-23 01:30:00",
-    "minute": 0,
-    "home": {
-     "name": "费内巴切",
-     "score": null,
-     "red": null,
-     "rank": 6
-    },
-    "away": {
-     "name": "24俄辛康士邦",
-     "score": null,
-     "red": null,
-     "rank": 2
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": -3.25,
-       "line": "0.88",
-       "away": 0.82
-      },
-      "live": {
-       "home": 0,
-       "line": "",
-       "away": null
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "4.25",
-       "over": 0.77,
-       "under": 0.93
-      },
-      "live": null
-     },
-     "europe": {
-      "open": null,
-      "live": null
-     }
-    },
-    "reco": null,
-    "result": null
-   },
    {
     "gid": 627457,
     "kind": "upcoming",
@@ -88,8 +38,8 @@ const FOOTBALL_DATA = {
      "asian": {
       "open": {
        "home": 0.25,
-       "line": "0.87",
-       "away": 1.02
+       "line": "0.95",
+       "away": 0.94
       },
       "live": {
        "home": 0,
@@ -100,20 +50,20 @@ const FOOTBALL_DATA = {
      "overunder": {
       "open": {
        "line": "1.75",
-       "over": 0.86,
-       "under": 1.01
+       "over": 0.91,
+       "under": 0.96
       },
       "live": {
        "line": "0.5",
-       "over": 0.75,
-       "under": 1.13
+       "over": 0.78,
+       "under": 1.09
       }
      },
      "europe": {
       "open": {
-       "home": 3.55,
-       "draw": 2.38,
-       "away": 2.64
+       "home": 3.8,
+       "draw": 2.29,
+       "away": 2.63
       },
       "live": {
        "home": 4.65,
@@ -161,8 +111,8 @@ const FOOTBALL_DATA = {
      "asian": {
       "open": {
        "home": -0.75,
-       "line": "1",
-       "away": 0.89
+       "line": "1.02",
+       "away": 0.87
       },
       "live": {
        "home": -0.25,
@@ -173,19 +123,19 @@ const FOOTBALL_DATA = {
      "overunder": {
       "open": {
        "line": "2.25",
-       "over": 1.04,
-       "under": 0.83
+       "over": 1.07,
+       "under": 0.8
       },
       "live": {
        "line": "0.75",
-       "over": 0.7,
-       "under": 1.2
+       "over": 0.72,
+       "under": 1.17
       }
      },
      "europe": {
       "open": {
        "home": 1.74,
-       "draw": 4.9,
+       "draw": 4.8,
        "away": 3.35
       },
       "live": {
@@ -234,13 +184,13 @@ const FOOTBALL_DATA = {
      "asian": {
       "open": {
        "home": 0.5,
-       "line": "1.05",
-       "away": 0.83
+       "line": "0.95",
+       "away": 0.93
       },
       "live": {
        "home": 0.25,
-       "line": "0.93",
-       "away": 0.95
+       "line": "0.83",
+       "away": 1.05
       }
      },
      "overunder": {
@@ -251,34 +201,34 @@ const FOOTBALL_DATA = {
       },
       "live": {
        "line": "1.25",
-       "over": 1.04,
-       "under": 0.82
+       "over": 1.03,
+       "under": 0.83
       }
      },
      "europe": {
       "open": {
-       "home": 3.8,
-       "draw": 1.82,
+       "home": 3.45,
+       "draw": 1.93,
        "away": 3.45
       },
       "live": {
-       "home": 4.2,
-       "draw": 2.36,
-       "away": 2.19
+       "home": 3.8,
+       "draw": 2.49,
+       "away": 2.2
       }
      }
     },
     "reco": {
      "pick": "away",
      "label": "客胜",
-     "confidence": 40.8,
+     "confidence": 40.6,
      "prob": {
-      "home": 21.3,
-      "draw": 37.9,
-      "away": 40.8
+      "home": 23.5,
+      "draw": 35.9,
+      "away": 40.6
      },
      "clear": false,
-     "margin": 11.8
+     "margin": 11.9
     },
     "result": null
    },
@@ -307,8 +257,8 @@ const FOOTBALL_DATA = {
      "asian": {
       "open": {
        "home": -1.25,
-       "line": "1.01",
-       "away": 0.88
+       "line": "1.06",
+       "away": 0.83
       },
       "live": {
        "home": -0.5,
@@ -319,8 +269,8 @@ const FOOTBALL_DATA = {
      "overunder": {
       "open": {
        "line": "3",
-       "over": 0.85,
-       "under": 1.01
+       "over": 0.89,
+       "under": 0.97
       },
       "live": {
        "line": "1.25",
@@ -453,13 +403,13 @@ const FOOTBALL_DATA = {
      "asian": {
       "open": {
        "home": -0.75,
-       "line": "0.85",
-       "away": 0.85
+       "line": "0.8",
+       "away": 0.9
       },
       "live": {
        "home": -0.25,
-       "line": "0.75",
-       "away": 0.95
+       "line": "0.72",
+       "away": 0.98
       }
      },
      "overunder": {
@@ -470,34 +420,34 @@ const FOOTBALL_DATA = {
       },
       "live": {
        "line": "1.75",
-       "over": 0.93,
-       "under": 0.77
+       "over": 0.92,
+       "under": 0.78
       }
      },
      "europe": {
       "open": {
-       "home": 1.68,
-       "draw": 3.2,
-       "away": 4.15
+       "home": 1.61,
+       "draw": 3.4,
+       "away": 4.25
       },
       "live": {
-       "home": 2.04,
-       "draw": 3.45,
-       "away": 2.7
+       "home": 2.01,
+       "draw": 3.55,
+       "away": 2.71
       }
      }
     },
     "reco": {
      "pick": "home",
      "label": "主胜",
-     "confidence": 42.6,
+     "confidence": 43.3,
      "prob": {
-      "home": 42.6,
-      "draw": 25.2,
-      "away": 32.2
+      "home": 43.3,
+      "draw": 24.5,
+      "away": 32.1
      },
      "clear": false,
-     "margin": 15
+     "margin": 14.8
     },
     "result": null
    },
@@ -526,13 +476,13 @@ const FOOTBALL_DATA = {
      "asian": {
       "open": {
        "home": -0.5,
-       "line": "0.85",
-       "away": 0.97
+       "line": "0.82",
+       "away": 1
       },
       "live": {
        "home": -0.25,
-       "line": "0.96",
-       "away": 0.86
+       "line": "0.99",
+       "away": 0.83
       }
      },
      "overunder": {
@@ -543,19 +493,19 @@ const FOOTBALL_DATA = {
       },
       "live": {
        "line": "0.75",
-       "over": 0.96,
-       "under": 0.84
+       "over": 0.93,
+       "under": 0.87
       }
      },
      "europe": {
       "open": {
-       "home": 1.85,
-       "draw": 4.2,
-       "away": 2.94
+       "home": 1.82,
+       "draw": 4.3,
+       "away": 2.97
       },
       "live": {
-       "home": 2.54,
-       "draw": 5.2,
+       "home": 2.49,
+       "draw": 5.4,
        "away": 1.87
       }
      }
@@ -565,12 +515,12 @@ const FOOTBALL_DATA = {
      "label": "客胜",
      "confidence": 47.7,
      "prob": {
-      "home": 35.1,
-      "draw": 17.2,
+      "home": 35.8,
+      "draw": 16.5,
       "away": 47.7
      },
      "clear": true,
-     "margin": 12.1
+     "margin": 12.2
     },
     "result": null
    },
@@ -611,8 +561,8 @@ const FOOTBALL_DATA = {
      "overunder": {
       "open": {
        "line": "3",
-       "over": 0.88,
-       "under": 0.92
+       "over": 0.84,
+       "under": 0.96
       },
       "live": {
        "line": "1.25",
@@ -1248,48 +1198,48 @@ const FOOTBALL_DATA = {
      "asian": {
       "open": {
        "home": -0.25,
-       "line": "0.82",
-       "away": 1.06
+       "line": "0.83",
+       "away": 1.05
       },
       "live": {
        "home": -0.25,
-       "line": "1.09",
-       "away": 0.79
+       "line": "1.14",
+       "away": 0.75
       }
      },
      "overunder": {
       "open": {
-       "line": "2.75",
-       "over": 0.8,
-       "under": 1.06
+       "line": "3",
+       "over": 1,
+       "under": 0.86
       },
       "live": {
        "line": "1.25",
-       "over": 1.05,
-       "under": 0.81
+       "over": 1.02,
+       "under": 0.84
       }
      },
      "europe": {
       "open": {
        "home": 2.06,
-       "draw": 2.95,
+       "draw": 2.93,
        "away": 3.65
       },
       "live": {
        "home": 2.58,
-       "draw": 3.45,
-       "away": 2.27
+       "draw": 3.4,
+       "away": 2.29
       }
      }
     },
     "reco": {
      "pick": "away",
      "label": "客胜",
-     "confidence": 39.4,
+     "confidence": 39,
      "prob": {
       "home": 34.7,
-      "draw": 25.9,
-      "away": 39.4
+      "draw": 26.3,
+      "away": 39
      },
      "clear": false,
      "margin": 11.8
@@ -1321,31 +1271,31 @@ const FOOTBALL_DATA = {
      "asian": {
       "open": {
        "home": -0.5,
-       "line": "0.85",
-       "away": 1.04
+       "line": "0.86",
+       "away": 1.03
       },
       "live": {
        "home": -0.25,
-       "line": "0.97",
-       "away": 0.92
+       "line": "0.98",
+       "away": 0.91
       }
      },
      "overunder": {
       "open": {
        "line": "3.25",
-       "over": 1,
-       "under": 0.88
+       "over": 1.04,
+       "under": 0.84
       },
       "live": {
        "line": "1.25",
-       "over": 0.9,
-       "under": 0.98
+       "over": 0.92,
+       "under": 0.96
       }
      },
      "europe": {
       "open": {
-       "home": 1.85,
-       "draw": 3.9,
+       "home": 1.86,
+       "draw": 3.85,
        "away": 4.05
       },
       "live": {
@@ -1394,13 +1344,13 @@ const FOOTBALL_DATA = {
      "asian": {
       "open": {
        "home": -2,
-       "line": "0.86",
-       "away": 1.03
+       "line": "0.84",
+       "away": 1.05
       },
       "live": {
        "home": -1,
-       "line": "1",
-       "away": 0.88
+       "line": "0.94",
+       "away": 0.94
       }
      },
      "overunder": {
@@ -1589,153 +1539,74 @@ const FOOTBALL_DATA = {
     "result": null
    }
   ],
-  "live": [],
-  "finished": [
+  "live": [
    {
-    "gid": 629477,
-    "kind": "finished",
-    "league": {
-     "name": "印度超",
-     "color": "667788"
-    },
-    "time": "2026-12-22 19:30:00",
-    "minute": 0,
-    "home": {
-     "name": "班加魯魯",
-     "score": 0,
-     "red": 0,
-     "rank": 1
-    },
-    "away": {
-     "name": "普甲比",
-     "score": 0,
-     "red": 0,
-     "rank": 8
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": -0.75,
-       "line": "0.84",
-       "away": 0.98
-      },
-      "live": {
-       "home": -0.25,
-       "line": "0.78",
-       "away": 1.04
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "2.5",
-       "over": 0.82,
-       "under": 0.98
-      },
-      "live": {
-       "line": "1",
-       "over": 0.76,
-       "under": 1.04
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 1.64,
-       "draw": 4.6,
-       "away": 3.95
-      },
-      "live": {
-       "home": 2.17,
-       "draw": 5,
-       "away": 2.28
-      }
-     }
-    },
-    "reco": {
-     "pick": "home",
-     "label": "主胜",
-     "confidence": 41.9,
-     "prob": {
-      "home": 41.9,
-      "draw": 18.2,
-      "away": 39.9
-     },
-     "clear": false,
-     "margin": 9.9
-    },
-    "result": {
-     "actual": "draw",
-     "actualLabel": "平局",
-     "hit": false,
-     "score": "0 - 0"
-    }
-   },
-   {
-    "gid": 629494,
-    "kind": "finished",
+    "gid": 629498,
+    "kind": "live",
     "league": {
      "name": "土杯",
      "color": "99a629"
     },
-    "time": "2026-12-22 19:30:00",
-    "minute": 0,
+    "time": "2026-12-23 01:30:00",
+    "minute": 15,
     "home": {
-     "name": "干亚斯堡",
-     "score": 2,
-     "red": 0,
-     "rank": 12
-    },
-    "away": {
-     "name": "尤姆尼耶士邦",
+     "name": "费内巴切",
      "score": 1,
      "red": 0,
-     "rank": 11
+     "rank": 6
+    },
+    "away": {
+     "name": "24俄辛康士邦",
+     "score": 0,
+     "red": 0,
+     "rank": 2
     },
     "odds": {
      "asian": {
       "open": {
-       "home": -1.5,
-       "line": "0.85",
-       "away": 0.97
+       "home": -2.75,
+       "line": "0.99",
+       "away": 0.83
       },
       "live": {
-       "home": -0.75,
-       "line": "0.94",
-       "away": 0.88
+       "home": -1,
+       "line": "0.82",
+       "away": 1
       }
      },
      "overunder": {
       "open": {
-       "line": "3",
-       "over": 0.87,
-       "under": 0.93
+       "line": "4.75",
+       "over": 0.96,
+       "under": 0.84
       },
       "live": {
-       "line": "1.25",
-       "over": 0.8,
-       "under": 1
+       "line": "2.5",
+       "over": 0.95,
+       "under": 0.85
       }
      },
      "europe": {
       "open": {
-       "home": 1.26,
-       "draw": 7.6,
-       "away": 5.1
+       "home": 1.01,
+       "draw": 17.5,
+       "away": 13
       },
       "live": {
-       "home": 1.7,
-       "draw": 6.8,
-       "away": 2.57
+       "home": 1.01,
+       "draw": 23,
+       "away": 11
       }
      }
     },
     "reco": {
      "pick": "home",
      "label": "主胜",
-     "confidence": 52.3,
+     "confidence": 88,
      "prob": {
-      "home": 52.3,
-      "draw": 13.1,
-      "away": 34.6
+      "home": 88,
+      "draw": 3.9,
+      "away": 8.1
      },
      "clear": true,
      "margin": 12.4
@@ -1744,9 +1615,11 @@ const FOOTBALL_DATA = {
      "actual": "home",
      "actualLabel": "主胜",
      "hit": true,
-     "score": "2 - 1"
+     "score": "1 - 0"
     }
-   },
+   }
+  ],
+  "finished": [
    {
     "gid": 627928,
     "kind": "finished",
