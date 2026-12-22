@@ -8,11 +8,11 @@
    每个彩种最多 1000 条
    （头条晒票最多 1000 条、竞彩晒票最多 1000 条，都来自 build-xysp-tt.mjs）。
    图片是【外链】（图床没有防盗链），页面里不存图片本体。
-   更新时间：2026-12-22 07:20
+   更新时间：2026-12-22 08:39
    ============================================================ */
 
 const XYSP_DATA = {
- "updated": "2026-12-22 07:20",
+ "updated": "2026-12-22 08:39",
  "games": {
   "ssq": {
    "name": "双色球",
@@ -1373,7 +1373,7 @@ const XYSP_DATA = {
      "issue": "",
      "seen": "2026-12-21T23:20:23.625Z",
      "whenMs": 1797890791000,
-     "seenMs": 1797891999447,
+     "seenMs": 1797895223625,
      "drawMs": 1797945300000,
      "nextMs": 1797945300000,
      "atMs": 1797891999447,
@@ -1493,7 +1493,7 @@ const XYSP_DATA = {
      "issue": "26146",
      "seen": "2026-12-21T23:20:23.625Z",
      "whenMs": 1797868798000,
-     "seenMs": 1797891999447,
+     "seenMs": 1797895223625,
      "drawMs": 1797945300000,
      "nextMs": 1797945300000,
      "atMs": 1797870578694,
@@ -1583,7 +1583,7 @@ const XYSP_DATA = {
      "issue": "",
      "seen": "2026-12-21T23:20:23.625Z",
      "whenMs": 1797865329000,
-     "seenMs": 1797891999447,
+     "seenMs": 1797895223625,
      "drawMs": 1797946200000,
      "nextMs": 1797946200000,
      "atMs": 1797870578694,
@@ -1613,7 +1613,7 @@ const XYSP_DATA = {
      "issue": "",
      "seen": "2026-12-21T23:20:23.625Z",
      "whenMs": 1797863055000,
-     "seenMs": 1797891999447,
+     "seenMs": 1797895223625,
      "drawMs": 1797946200000,
      "nextMs": 1797946200000,
      "atMs": 1797870578694,
@@ -2093,7 +2093,7 @@ const XYSP_DATA = {
      "issue": "26341",
      "seen": "2026-12-21T23:20:23.625Z",
      "whenMs": 1797842400000,
-     "seenMs": 1797891999447,
+     "seenMs": 1797895223625,
      "drawMs": 1797859800000,
      "nextMs": 1797859800000,
      "atMs": 1797870578694,
@@ -2108,9 +2108,9 @@ const XYSP_DATA = {
      "px": 132300
     },
     {
-     "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/e59efd5124ce4c26bc7b2a08e7ac4283~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806537600&x-signature=fAabCSVSgWqsHkQ3fUZj6%2FYKiDE%3D",
-     "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/e59efd5124ce4c26bc7b2a08e7ac4283~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806537600&x-signature=fAabCSVSgWqsHkQ3fUZj6%2FYKiDE%3D",
-     "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/e59efd5124ce4c26bc7b2a08e7ac4283~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806537600&x-signature=cJHTyzRe0QrboAUbxMokJlXxmCI%3D",
+     "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/e59efd5124ce4c26bc7b2a08e7ac4283~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806624000&x-signature=%2BW5h0E7AjRCUuYyQtpec9QalGHI%3D",
+     "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/e59efd5124ce4c26bc7b2a08e7ac4283~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806624000&x-signature=%2BW5h0E7AjRCUuYyQtpec9QalGHI%3D",
+     "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/e59efd5124ce4c26bc7b2a08e7ac4283~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806624000&x-signature=VJtlB9apJIZCjdQxy2JxYSFetlY%3D",
      "title": "三张上万大票同时亮相！大乐透146期这组实票，复式胆拖全凑齐了",
      "url": "https://toutiao.com/group/7721666219383767603/",
      "at": "2026-12-21T16:29:38.694Z",
@@ -2121,9 +2121,9 @@ const XYSP_DATA = {
       "dlt"
      ],
      "issue": "",
-     "seen": "2026-12-21T22:26:39.447Z",
+     "seen": "2026-12-22T00:38:49.873Z",
      "whenMs": 1797840708000,
-     "seenMs": 1797891999447,
+     "seenMs": 1797899929873,
      "drawMs": 1797856200000,
      "nextMs": 1797856200000,
      "atMs": 1797870578694,
@@ -2138,9 +2138,9 @@ const XYSP_DATA = {
      "px": 132300
     },
     {
-     "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/41015b2087714597a0401157282e69b1~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806537600&x-signature=ddonVtM7XD5%2FrS%2BIEwpWBoCvTes%3D",
-     "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/41015b2087714597a0401157282e69b1~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806537600&x-signature=ddonVtM7XD5%2FrS%2BIEwpWBoCvTes%3D",
-     "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/e59efd5124ce4c26bc7b2a08e7ac4283~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806537600&x-signature=cJHTyzRe0QrboAUbxMokJlXxmCI%3D",
+     "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/41015b2087714597a0401157282e69b1~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806624000&x-signature=5p4AWMb%2FtNqQK3TMajf3yTAc4WY%3D",
+     "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/41015b2087714597a0401157282e69b1~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806624000&x-signature=5p4AWMb%2FtNqQK3TMajf3yTAc4WY%3D",
+     "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/e59efd5124ce4c26bc7b2a08e7ac4283~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806624000&x-signature=VJtlB9apJIZCjdQxy2JxYSFetlY%3D",
      "title": "三张上万大票同时亮相！大乐透146期这组实票，复式胆拖全凑齐了",
      "url": "https://toutiao.com/group/7721666219383767603/",
      "at": "2026-12-21T16:29:38.694Z",
@@ -2151,9 +2151,9 @@ const XYSP_DATA = {
       "dlt"
      ],
      "issue": "",
-     "seen": "2026-12-21T22:26:39.447Z",
+     "seen": "2026-12-22T00:38:49.873Z",
      "whenMs": 1797840708000,
-     "seenMs": 1797891999447,
+     "seenMs": 1797899929873,
      "drawMs": 1797856200000,
      "nextMs": 1797856200000,
      "atMs": 1797870578694,
@@ -2168,9 +2168,9 @@ const XYSP_DATA = {
      "px": 132300
     },
     {
-     "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/7fb804e585944abfb9afb59669cf48b8~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806537600&x-signature=2rOL4rITLKL8wfzt%2F6CfyXDgxJg%3D",
-     "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/7fb804e585944abfb9afb59669cf48b8~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806537600&x-signature=2rOL4rITLKL8wfzt%2F6CfyXDgxJg%3D",
-     "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/e59efd5124ce4c26bc7b2a08e7ac4283~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806537600&x-signature=cJHTyzRe0QrboAUbxMokJlXxmCI%3D",
+     "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/7fb804e585944abfb9afb59669cf48b8~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806624000&x-signature=6tK9OXkICER235EnC3OmH5Imc2Y%3D",
+     "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/7fb804e585944abfb9afb59669cf48b8~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806624000&x-signature=6tK9OXkICER235EnC3OmH5Imc2Y%3D",
+     "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/e59efd5124ce4c26bc7b2a08e7ac4283~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806624000&x-signature=VJtlB9apJIZCjdQxy2JxYSFetlY%3D",
      "title": "三张上万大票同时亮相！大乐透146期这组实票，复式胆拖全凑齐了",
      "url": "https://toutiao.com/group/7721666219383767603/",
      "at": "2026-12-21T16:29:38.694Z",
@@ -2181,9 +2181,9 @@ const XYSP_DATA = {
       "dlt"
      ],
      "issue": "",
-     "seen": "2026-12-21T22:26:39.447Z",
+     "seen": "2026-12-22T00:38:49.873Z",
      "whenMs": 1797840708000,
-     "seenMs": 1797891999447,
+     "seenMs": 1797899929873,
      "drawMs": 1797856200000,
      "nextMs": 1797856200000,
      "atMs": 1797870578694,
@@ -2428,7 +2428,7 @@ const XYSP_DATA = {
      "issue": "26340",
      "seen": "2026-12-21T23:20:23.625Z",
      "whenMs": 1797822574000,
-     "seenMs": 1797891999447,
+     "seenMs": 1797895223625,
      "drawMs": 1797858900000,
      "nextMs": 1797858900000,
      "atMs": 1797870578694,
@@ -2459,7 +2459,7 @@ const XYSP_DATA = {
      "issue": "26340",
      "seen": "2026-12-21T23:20:23.625Z",
      "whenMs": 1797822574000,
-     "seenMs": 1797891999447,
+     "seenMs": 1797895223625,
      "drawMs": 1797858900000,
      "nextMs": 1797858900000,
      "atMs": 1797870578694,
