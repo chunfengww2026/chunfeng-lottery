@@ -9,11 +9,11 @@
    ⚠️ 保留窗口是 30 天不是 72 小时 —— 竞彩实票不是每天有人晒，
       按 72 小时卡会永远是空的（见 build-xysp-tt.mjs 里的实测说明）。
    图片是【外链】（头条签名图没有防盗链），页面里不存图片本体。
-   更新时间：2026-12-24 03:48:51
+   更新时间：2026-12-24 04:31:44
    ============================================================ */
 
 const XYSP_JC_DATA = {
- "updated": "2026-12-24 03:48:51",
+ "updated": "2026-12-24 04:31:44",
  "items": [
   {
    "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/7997d7069f954e04aa67a42a5e1f503c~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806710400&x-signature=Y75S3V1ZJNQlw80MZ2uGEWKWiCg%3D",
