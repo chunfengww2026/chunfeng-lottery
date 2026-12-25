@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:33:34.845Z",
+ "updated": "2026-12-25T20:32:11.232Z",
  "entries": [
   {
    "id": "7723240093263905318",
@@ -152,7 +152,7 @@
    "excerpt": "大乐透每一期的开奖结果都是完全独立且随机的。历史数据无法预测未来结果。任何分析只能提供一种参考，不能保证中奖。购买彩票应量力而行，以娱乐心态参与，切勿沉迷。本图片来自豆包一、盘面回顾上期（26147期）开奖号码为前区“02、17、18、23",
    "images": [
     "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/197896ac5a3740d3bd4bf83e1290a05e~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806883200&x-signature=8zEJYwiCCCDrm48R5UJ%2BRfRm46U%3D",
-    "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/197896ac5a3740d3bd4bf83e1290a05e~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806883200&x-signature=XWuOUha2jDbIaJHYhL2%2BeqpgO2M%3D"
+    "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/197896ac5a3740d3bd4bf83e1290a05e~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1806883200&x-signature=9xNb%2BqyqwTVpxk2f6AkSdaaDsC8%3D"
    ],
    "publishedAt": "2026-12-25T05:51:24.000Z",
    "firstSeen": "2026-12-25T07:21:47.539Z",
@@ -773,9 +773,6 @@
   }
  ],
  "seen": {
-  "ssq|7712152677479612928": "2026-11-25T19:52:26.448Z",
-  "ssq|7711919419080983066": "2026-11-25T19:52:26.448Z",
-  "fc3d|7711955488392348214": "2026-11-25T19:52:26.448Z",
   "ssq|7711914607668937270": "2026-11-25T22:52:49.036Z",
   "dlt|7712109432888443428": "2026-11-25T22:52:49.036Z",
   "dlt|7712170296166105651": "2026-11-25T22:52:49.036Z",
@@ -1369,9 +1366,9 @@
   {
    "gid": "ssq",
    "issue": "2026149",
-   "status": 200,
-   "count": 3,
-   "available": true
+   "status": 504,
+   "count": 0,
+   "available": false
   },
   {
    "gid": "dlt",
@@ -1384,7 +1381,7 @@
    "gid": "dlt",
    "issue": "26148",
    "status": 200,
-   "count": 2,
+   "count": 1,
    "available": true
   },
   {
