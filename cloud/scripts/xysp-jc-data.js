@@ -9,11 +9,40 @@
    ⚠️ 保留窗口是 30 天不是 72 小时 —— 竞彩实票不是每天有人晒，
       按 72 小时卡会永远是空的（见 build-xysp-tt.mjs 里的实测说明）。
    图片是【外链】（头条签名图没有防盗链），页面里不存图片本体。
-   更新时间：2026-12-27 02:31:15
+   更新时间：2026-12-28 02:39:31
    ============================================================ */
 
 const XYSP_JC_DATA = {
- "updated": "2026-12-27 02:31:15",
- "items": [],
+ "updated": "2026-12-28 02:39:31",
+ "items": [
+  {
+   "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/0dba885af816474f8eeb24f4f85ad840~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807056000&x-signature=aj91Oz%2B9e6q2UaS62m%2BsSl0EvR4%3D",
+   "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/0dba885af816474f8eeb24f4f85ad840~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807056000&x-signature=aj91Oz%2B9e6q2UaS62m%2BsSl0EvR4%3D",
+   "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/0dba885af816474f8eeb24f4f85ad840~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807056000&x-signature=Ck4KkfNMG%2BoZnxKe%2F1xQ87k7TfU%3D",
+   "title": "胜负彩26189期一二等双空开，1173万滚存下期",
+   "url": "https://toutiao.com/group/7723864588822888970/",
+   "at": "2026-12-27T18:39:31.694Z",
+   "src": "tt",
+   "cat": "jc",
+   "game": "胜负彩",
+   "games": [],
+   "issue": "",
+   "seen": "2026-12-27T18:39:31.694Z",
+   "whenMs": 1798352388000,
+   "seenMs": 1798396771694,
+   "drawMs": null,
+   "nextMs": null,
+   "atMs": 1798396771694,
+   "drawAt": "",
+   "nextAt": null,
+   "drawGid": "",
+   "expireAt": "2026-12-28T18:39:31.694Z",
+   "rule": "cap",
+   "author": "忘忧足球",
+   "when": "2026-12-27 14:19:48",
+   "postId": "7723864588822888970",
+   "px": 132300
+  }
+ ],
  "firstSeenRegistry": {}
 };
