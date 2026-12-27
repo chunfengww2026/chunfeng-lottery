@@ -1,7 +1,19 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/27 08:25:49） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/27 13:51:25） */
 const MINGJIA_DATA = {
- "updated": "2026-12-27 08:25:49",
+ "updated": "2026-12-27 13:51:25",
  "list": [
+  {
+   "name": "迟丽颖",
+   "cat": "双色球",
+   "kw": "迟丽颖 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "万里挑一",
+   "cat": "双色球",
+   "kw": "万里挑一 双色球 字谜 参考图",
+   "imgs": []
+  },
   {
    "name": "青岛大磊",
    "cat": "双色球",
@@ -54,12 +66,6 @@ const MINGJIA_DATA = {
    "name": "蓝号迷",
    "cat": "双色球",
    "kw": "蓝号迷 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "贾宝玉",
-   "cat": "双色球",
-   "kw": "贾宝玉 双色球 字谜 参考图",
    "imgs": []
   },
   {
@@ -210,72 +216,28 @@ const MINGJIA_DATA = {
    "name": "黄大仙",
    "cat": "双色球",
    "kw": "黄大仙 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/黄大仙/1.png",
-     "size": 80604,
-     "src": "https://pic.cz89.com/upload/20260709/9ba4fd0af7a848a2ba11805e580daa9b.png",
-     "page": "https://www.cz89.com/read_10565512.htm",
-     "title": "黄大仙杀蓝球079期双色球图谜 10中10_牛彩网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-25T01:02:07.254Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
    "name": "东北人杀",
    "cat": "双色球",
    "kw": "东北人杀 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/东北人杀/1.jpg",
-     "size": 104137,
-     "src": "https://pic.cz89.com/upload/20250518/8415a4161481420dbeec66435e515d88.jpg",
-     "page": "https://www.cz89.com/read_9355375.htm",
-     "title": "东北人杀蓝球056期双色球图谜_牛彩网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-25T01:02:11.342Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
    "name": "峨眉道姑",
    "cat": "双色球",
    "kw": "峨眉道姑 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/峨眉道姑/1.jpg",
-     "size": 75539,
-     "src": "https://pic.cz89.com/upload/20221122/0af611e297bd407b91b308828292318b.jpg",
-     "page": "https://www.cz89.com/read_7303400.htm",
-     "title": "峨眉道姑杀蓝号135期双色球图谜_牛彩网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-25T01:02:15.112Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
    "name": "林黛玉",
    "cat": "双色球",
    "kw": "林黛玉 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/林黛玉/1.png",
-     "size": 121366,
-     "src": "https://pic.cz89.com/upload/20231203/efafe47471764ca1965038ccbd9f31be.png",
-     "page": "https://www.cz89.com/read_8171661.htm",
-     "title": "林黛玉杀蓝号140期双色球图谜_牛彩网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-25T01:02:25.440Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
@@ -297,15 +259,9 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "迟丽颖",
+   "name": "贾宝玉",
    "cat": "双色球",
-   "kw": "迟丽颖 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "万里挑一",
-   "cat": "双色球",
-   "kw": "万里挑一 双色球 字谜 参考图",
+   "kw": "贾宝玉 双色球 字谜 参考图",
    "imgs": []
   },
   {
@@ -575,11 +531,6 @@ const MINGJIA_DATA = {
  ],
  "history": [
   {
-   "at": "2026-12-24 23:31:47",
-   "names": 71,
-   "imgs": 10
-  },
-  {
    "at": "2026-12-25 01:05:53",
    "names": 71,
    "imgs": 10
@@ -693,6 +644,11 @@ const MINGJIA_DATA = {
    "at": "2026-12-27 08:25:49",
    "names": 71,
    "imgs": 12
+  },
+  {
+   "at": "2026-12-27 13:51:25",
+   "names": 71,
+   "imgs": 8
   }
  ],
  "bootstrapExpiresAt": null,
