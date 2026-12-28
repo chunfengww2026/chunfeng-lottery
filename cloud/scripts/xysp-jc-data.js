@@ -9,38 +9,38 @@
    ⚠️ 保留窗口是 30 天不是 72 小时 —— 竞彩实票不是每天有人晒，
       按 72 小时卡会永远是空的（见 build-xysp-tt.mjs 里的实测说明）。
    图片是【外链】（头条签名图没有防盗链），页面里不存图片本体。
-   更新时间：2026-12-28 02:43:44
+   更新时间：2026-12-29 07:39:31
    ============================================================ */
 
 const XYSP_JC_DATA = {
- "updated": "2026-12-28 02:43:44",
+ "updated": "2026-12-29 07:39:31",
  "items": [
   {
-   "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/0dba885af816474f8eeb24f4f85ad840~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807056000&x-signature=aj91Oz%2B9e6q2UaS62m%2BsSl0EvR4%3D",
-   "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/0dba885af816474f8eeb24f4f85ad840~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807056000&x-signature=aj91Oz%2B9e6q2UaS62m%2BsSl0EvR4%3D",
-   "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/0dba885af816474f8eeb24f4f85ad840~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807056000&x-signature=%2F%2Bd6dWkQuTYAhNuKAUuKwCzAwX0%3D",
-   "title": "胜负彩26189期一二等双空开，1173万滚存下期",
-   "url": "http://toutiao.com/item/7723876030326243840/",
-   "at": "2026-12-27T18:43:44.291Z",
+   "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/ba5acc06c04345c48652f79b54ceef6b~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807142400&x-signature=jrGq3C9bjYEZW9twG8JbEVEtVRE%3D",
+   "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/ba5acc06c04345c48652f79b54ceef6b~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807142400&x-signature=jrGq3C9bjYEZW9twG8JbEVEtVRE%3D",
+   "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/ba5acc06c04345c48652f79b54ceef6b~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807142400&x-signature=DYNkKTmSQsPYXMXqoT4oat9zTkE%3D",
+   "title": "胜负彩/任九第26190期各个盘口赔率变化分析1",
+   "url": "http://toutiao.com/item/7724202745087689250/",
+   "at": "2026-12-28T23:39:31.198Z",
    "src": "tt",
    "cat": "jc",
    "game": "胜负彩",
    "games": [],
    "issue": "",
-   "seen": "2026-12-27T18:43:44.291Z",
-   "whenMs": 1798355027000,
-   "seenMs": 1798397024291,
+   "seen": "2026-12-28T23:39:31.198Z",
+   "whenMs": 1798431096000,
+   "seenMs": 1798501171198,
    "drawMs": null,
    "nextMs": null,
-   "atMs": 1798397024291,
+   "atMs": 1798501171198,
    "drawAt": "",
    "nextAt": null,
    "drawGid": "",
-   "expireAt": "2026-12-28T18:43:44.291Z",
+   "expireAt": "2026-12-29T23:39:31.198Z",
    "rule": "cap",
    "author": "优雅奶酪6hWlg9",
-   "when": "2026-12-27 15:03:47",
-   "postId": "7723876030326243840",
+   "when": "2026-12-28 12:11:36",
+   "postId": "7724202745087689250",
    "px": 132300
   }
  ],
