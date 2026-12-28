@@ -227,7 +227,7 @@ const XYSP_TT_DATA = {
    "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/19c0e8b4991847958588217b031f28a4~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807142400&x-signature=jHbfTw7oJZkG%2Fryvp1%2BcllX26kI%3D",
    "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/19c0e8b4991847958588217b031f28a4~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807142400&x-signature=aQZ2hxydzALT4T8NAcQCVgRhUcU%3D",
    "title": "大乐透晒票圈热闹了：三张复式两万多，目标一等奖真能实现吗？",
-   "url": "https://toutiao.com/group/7724323705521734159/",
+   "url": "http://toutiao.com/item/7724491370143941129/",
    "at": "2026-12-28T19:55:42.006Z",
    "src": "tt",
    "cat": "tt",
@@ -247,9 +247,9 @@ const XYSP_TT_DATA = {
    "drawGid": "dlt",
    "expireAt": "2026-12-29T19:55:42.006Z",
    "rule": "first-capture-24h",
-   "author": "菊韵漫秋光",
-   "when": "2026-12-29 00:49:10",
-   "postId": "7724323705521734159",
+   "author": "优雅奶酪6hWlg9",
+   "when": "2026-12-29 06:51:37",
+   "postId": "7724491370143941129",
    "px": 132300
   },
   {
@@ -257,7 +257,7 @@ const XYSP_TT_DATA = {
    "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/79559447c39442f7b951c8cdbd318eb8~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807142400&x-signature=gI73AR0yjVnUFwU%2BmiqpxuHhUOA%3D",
    "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/19c0e8b4991847958588217b031f28a4~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807142400&x-signature=aQZ2hxydzALT4T8NAcQCVgRhUcU%3D",
    "title": "大乐透晒票圈热闹了：三张复式两万多，目标一等奖真能实现吗？",
-   "url": "https://toutiao.com/group/7724323705521734159/",
+   "url": "http://toutiao.com/item/7724491370143941129/",
    "at": "2026-12-28T19:55:42.006Z",
    "src": "tt",
    "cat": "tt",
@@ -277,9 +277,9 @@ const XYSP_TT_DATA = {
    "drawGid": "dlt",
    "expireAt": "2026-12-29T19:55:42.006Z",
    "rule": "first-capture-24h",
-   "author": "菊韵漫秋光",
-   "when": "2026-12-29 00:49:10",
-   "postId": "7724323705521734159",
+   "author": "优雅奶酪6hWlg9",
+   "when": "2026-12-29 06:51:37",
+   "postId": "7724491370143941129",
    "px": 132300
   },
   {
