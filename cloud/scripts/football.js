@@ -1,11 +1,11 @@
-/* 自动生成，请勿手动编辑 · 2026-12-29 09:43 */
+/* 自动生成，请勿手动编辑 · 2026-12-29 10:35 */
 const FOOTBALL_DATA = {
- "updated": "2026-12-29 09:43",
+ "updated": "2026-12-29 10:35",
  "stat": {
   "upcoming": 0,
-  "live": 1,
+  "live": 0,
   "finished": 2,
-  "total": 3,
+  "total": 2,
   "settled": true,
   "hit": 2,
   "miss": 0,
@@ -13,86 +13,7 @@ const FOOTBALL_DATA = {
  },
  "lists": {
   "upcoming": [],
-  "live": [
-   {
-    "gid": 630855,
-    "kind": "live",
-    "league": {
-     "name": "牙买超",
-     "color": "394e1a"
-    },
-    "time": "2026-12-29 09:00:00",
-    "minute": 42,
-    "home": {
-     "name": "阿内特加登斯",
-     "score": 1,
-     "red": 0,
-     "rank": 6
-    },
-    "away": {
-     "name": "卡瓦立尔",
-     "score": 0,
-     "red": 0,
-     "rank": 11
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": -0.25,
-       "line": "0.91",
-       "away": 0.79
-      },
-      "live": {
-       "home": 0,
-       "line": "0.61",
-       "away": 1.09
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "2.5",
-       "over": 0.83,
-       "under": 0.87
-      },
-      "live": {
-       "line": "1.5",
-       "over": 2.7,
-       "under": 0.07
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 1.25,
-       "draw": 8.4,
-       "away": 4.35
-      },
-      "live": {
-       "home": 1.01,
-       "draw": 18,
-       "away": 9.4
-      }
-     }
-    },
-    "reco": {
-     "pick": "home",
-     "label": "主胜",
-     "confidence": 85.9,
-     "prob": {
-      "home": 85.9,
-      "draw": 4.8,
-      "away": 9.2
-     },
-     "clear": true,
-     "margin": 15.2
-    },
-    "result": {
-     "actual": "home",
-     "actualLabel": "主胜",
-     "hit": true,
-     "score": "1 - 0"
-    }
-   }
-  ],
+  "live": [],
   "finished": [
    {
     "gid": 629513,
