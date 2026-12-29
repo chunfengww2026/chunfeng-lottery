@@ -1907,7 +1907,7 @@ const FOOTBALL_DATA = {
       "away": 42.7
      },
      "clear": false,
-     "margin": 12.1
+     "margin": 12
     },
     "result": null
    },
@@ -2125,8 +2125,8 @@ const FOOTBALL_DATA = {
       "draw": 36,
       "away": 40.2
      },
-     "clear": false,
-     "margin": 12
+     "clear": true,
+     "margin": 11.9
     },
     "result": null
    },
@@ -2199,7 +2199,7 @@ const FOOTBALL_DATA = {
       "away": 37.7
      },
      "clear": false,
-     "margin": 12
+     "margin": 11.9
     },
     "result": null
    },
@@ -3367,7 +3367,7 @@ const FOOTBALL_DATA = {
       "away": 42.1
      },
      "clear": false,
-     "margin": 10
+     "margin": 10.2
     },
     "result": null
    },

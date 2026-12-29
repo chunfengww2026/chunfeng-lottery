@@ -1,7 +1,7 @@
 /* ============================================================
    heatmap-data.js —— 实票统计热力图数据（程序生成，勿手改）
 
-   生成时间：2026-12-30 00:33
+   生成时间：2026-12-30 01:54
    生成脚本：build-heatmap.mjs
    本次彩种：ssq、dlt
    数据来源：history-fallback
@@ -14,7 +14,7 @@
    ============================================================ */
 
 const HEATMAP_DATA = {
-  updated: '2026-12-30 00:33',
+  updated: '2026-12-30 01:54',
   source: 'history-fallback',
   games: {
     ssq: {
@@ -35,13 +35,13 @@ const HEATMAP_DATA = {
       name: '大乐透',
       issue: '26150',
       drawDate: '2026-12-30',
-      madeAt: '2026-12-30 00:29',
+      madeAt: '2026-12-30 01:52',
       source: 'history-fallback',
       sourceLabel: '近 30 期开奖频率',
       sampleCount: 30,
       numberPosts: 2,
-      note: '晒票样本不足，改用近 30 期开奖号码频率（26120~26149）（当期晒票 8 篇 / 候选票面 8 张，能确认期号的只有 0 张）',
-      ocr: { posts: 8, urls: 8, downloaded: 8, downloadFailed: 0, cacheHits: 0, recognized: 0, tickets: 0, secs: 184, err: '期号确认的有效票只有 0 张（需 ≥2）；本次没有任何图片通过号码识别' },
+      note: '晒票样本不足，改用近 30 期开奖号码频率（26120~26149）（当期晒票 8 篇 / 候选票面 6 张，能确认期号的只有 0 张）',
+      ocr: { posts: 8, urls: 6, downloaded: 6, downloadFailed: 0, cacheHits: 0, recognized: 0, tickets: 0, secs: 99.8, err: '期号确认的有效票只有 0 张（需 ≥2）；本次没有任何图片通过号码识别' },
       front: { label: '前区', color: 'red', total: 150, items: [{ num: 17, pct: 6, count: 9 }, { num: 1, pct: 5.33, count: 8 }, { num: 2, pct: 5.33, count: 8 }, { num: 18, pct: 5.33, count: 8 }, { num: 25, pct: 5.33, count: 8 }, { num: 6, pct: 4, count: 6 }, { num: 11, pct: 4, count: 6 }, { num: 13, pct: 4, count: 6 }, { num: 23, pct: 4, count: 6 }, { num: 24, pct: 4, count: 6 }, { num: 12, pct: 3.33, count: 5 }, { num: 28, pct: 3.33, count: 5 }, { num: 29, pct: 3.33, count: 5 }, { num: 32, pct: 3.33, count: 5 }, { num: 4, pct: 2.67, count: 4 }, { num: 10, pct: 2.67, count: 4 }, { num: 15, pct: 2.67, count: 4 }, { num: 19, pct: 2.67, count: 4 }, { num: 27, pct: 2.67, count: 4 }, { num: 33, pct: 2.67, count: 4 }, { num: 5, pct: 2, count: 3 }, { num: 8, pct: 2, count: 3 }, { num: 14, pct: 2, count: 3 }, { num: 20, pct: 2, count: 3 }, { num: 21, pct: 2, count: 3 }, { num: 26, pct: 2, count: 3 }, { num: 31, pct: 2, count: 3 }, { num: 34, pct: 2, count: 3 }, { num: 3, pct: 1.33, count: 2 }, { num: 16, pct: 1.33, count: 2 }, { num: 22, pct: 1.33, count: 2 }, { num: 35, pct: 1.33, count: 2 }, { num: 7, pct: 0.67, count: 1 }, { num: 9, pct: 0.67, count: 1 }, { num: 30, pct: 0.67, count: 1 }] },
       back: { label: '后区', color: 'blue', total: 60, items: [{ num: 6, pct: 13.33, count: 8 }, { num: 9, pct: 11.67, count: 7 }, { num: 12, pct: 11.67, count: 7 }, { num: 4, pct: 10, count: 6 }, { num: 8, pct: 8.33, count: 5 }, { num: 1, pct: 6.67, count: 4 }, { num: 2, pct: 6.67, count: 4 }, { num: 3, pct: 6.67, count: 4 }, { num: 5, pct: 6.67, count: 4 }, { num: 7, pct: 6.67, count: 4 }, { num: 10, pct: 6.67, count: 4 }, { num: 11, pct: 5, count: 3 }] }
     }
