@@ -1,13 +1,7 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/30 01:58:48） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2026/12/30 05:01:15） */
 const MINGJIA_DATA = {
- "updated": "2026-12-30 01:58:48",
+ "updated": "2026-12-30 05:01:15",
  "list": [
-  {
-   "name": "岳阳飞飞",
-   "cat": "双色球",
-   "kw": "岳阳飞飞 双色球 字谜 参考图",
-   "imgs": []
-  },
   {
    "name": "金手指",
    "cat": "双色球",
@@ -27,27 +21,52 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "貂蝉杀",
-   "cat": "双色球",
-   "kw": "貂蝉杀 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/貂蝉杀/1.webp",
-     "size": 85752,
-     "src": "https://pic1.800820.net/tumi/20260327/eef63eeacfb645a9b6983d4ba9461af6.webp",
-     "page": "https://www.800820.cn/tuku/tkpic_395266.html",
-     "title": "貂蝉杀三蓝预测图 _双色球图库_天齐图库_天齐网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-27T19:24:46.497Z"
-    }
-   ]
-  },
-  {
    "name": "鸭梨红",
    "cat": "双色球",
    "kw": "鸭梨红 双色球 字谜 参考图",
    "imgs": []
+  },
+  {
+   "name": "蓝号迷",
+   "cat": "双色球",
+   "kw": "蓝号迷 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "林黛玉",
+   "cat": "双色球",
+   "kw": "林黛玉 双色球 字谜 参考图",
+   "imgs": [
+    {
+     "file": "imgs/mingjia/双色球/林黛玉/1.png",
+     "size": 114563,
+     "src": "https://pic.cz89.com/upload/20260607/48fba8a3a2124c65b925653b39a92c07.png",
+     "page": "https://www.cz89.com/read_10454000.htm",
+     "title": "双色球065期 林黛玉杀蓝号图谜 10中10_牛彩网",
+     "issue": "",
+     "verified": false,
+     "fetchedAt": "2026-12-29T21:00:54.084Z"
+    }
+   ]
+  },
+  {
+   "name": "枣庄红人",
+   "cat": "双色球",
+   "kw": "枣庄红人 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "一品红",
+   "cat": "双色球",
+   "kw": "一品红 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "貂蝉杀",
+   "cat": "双色球",
+   "kw": "貂蝉杀 双色球 字谜 参考图",
+   "imgs": [],
+   "stale": true
   },
   {
    "name": "黄大仙",
@@ -64,7 +83,8 @@ const MINGJIA_DATA = {
      "verified": false,
      "fetchedAt": "2026-12-29T17:57:49.773Z"
     }
-   ]
+   ],
+   "stale": true
   },
   {
    "name": "东北人杀",
@@ -81,7 +101,8 @@ const MINGJIA_DATA = {
      "verified": false,
      "fetchedAt": "2026-12-29T17:58:06.282Z"
     }
-   ]
+   ],
+   "stale": true
   },
   {
    "name": "峨眉道姑",
@@ -98,70 +119,22 @@ const MINGJIA_DATA = {
      "verified": false,
      "fetchedAt": "2026-12-29T17:58:21.369Z"
     }
-   ]
-  },
-  {
-   "name": "蓝号迷",
-   "cat": "双色球",
-   "kw": "蓝号迷 双色球 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "林黛玉",
-   "cat": "双色球",
-   "kw": "林黛玉 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/林黛玉/1.png",
-     "size": 121366,
-     "src": "https://pic.cz89.com/upload/20231203/efafe47471764ca1965038ccbd9f31be.png",
-     "page": "https://www.cz89.com/read_8171661.htm",
-     "title": "林黛玉杀蓝号140期双色球图谜_牛彩网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-29T02:52:20.276Z"
-    }
-   ]
+   ],
+   "stale": true
   },
   {
    "name": "贾宝玉",
    "cat": "双色球",
    "kw": "贾宝玉 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/贾宝玉/1.webp",
-     "size": 51552,
-     "src": "https://pic2.800820.net/tumi/20260327/7eedd6a692ac4e3bbd946bcb67f4ca63.webp",
-     "page": "https://www.800820.net/p/10899057.html",
-     "title": "贾宝玉26年034期双色球杀蓝号图迷_天齐网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-27T19:25:22.332Z"
-    }
-   ]
+   "imgs": [],
+   "stale": true
   },
   {
    "name": "司马迁",
    "cat": "双色球",
    "kw": "司马迁 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/司马迁/1.webp",
-     "size": 51216,
-     "src": "https://pic1.800820.net/tumi/20260121/af92e6ac1c3a4aa1b63e85ee24eace1d.webp",
-     "page": "https://www.800820.net/p/10732793.html",
-     "title": "司马迁26年010期双色球杀蓝球图谜_天齐网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-27T19:25:26.965Z"
-    }
-   ]
-  },
-  {
-   "name": "枣庄红人",
-   "cat": "双色球",
-   "kw": "枣庄红人 双色球 字谜 参考图",
-   "imgs": []
+   "imgs": [],
+   "stale": true
   },
   {
    "name": "南山大师",
@@ -293,18 +266,7 @@ const MINGJIA_DATA = {
    "name": "名家精",
    "cat": "双色球",
    "kw": "名家精 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/名家精/1.png",
-     "size": 52640,
-     "src": "https://pic.cz89.com/upload/20261223/fbb0b7abb4264bd4a02548a1041ea7e8.png",
-     "page": "https://www.cz89.com/read_11131527.htm",
-     "title": "2026年148期 双色球名家精选号码推荐总汇_牛彩网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-27T18:39:32.785Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
@@ -350,9 +312,9 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "一品红",
+   "name": "岳阳飞飞",
    "cat": "双色球",
-   "kw": "一品红 双色球 字谜 参考图",
+   "kw": "岳阳飞飞 双色球 字谜 参考图",
    "imgs": []
   },
   {
@@ -558,14 +520,51 @@ const MINGJIA_DATA = {
    "cat": "排列三",
    "kw": "万里挑一 排列三 字谜 参考图",
    "imgs": []
+  },
+  {
+   "name": "太湖字谜",
+   "cat": "快乐8",
+   "kw": "太湖字谜 快乐8 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "迷公",
+   "cat": "快乐8",
+   "kw": "迷公 快乐8 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "排三字谜",
+   "cat": "快乐8",
+   "kw": "排三字谜 快乐8 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "名家精",
+   "cat": "快乐8",
+   "kw": "名家精 快乐8 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "万里挑一",
+   "cat": "快乐8",
+   "kw": "万里挑一 快乐8 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "桃子姐",
+   "cat": "快乐8",
+   "kw": "桃子姐 快乐8 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "迟丽颖",
+   "cat": "快乐8",
+   "kw": "迟丽颖 快乐8 字谜 参考图",
+   "imgs": []
   }
  ],
  "history": [
-  {
-   "at": "2026-12-27 00:04:57",
-   "names": 71,
-   "imgs": 15
-  },
   {
    "at": "2026-12-27 01:24:52",
    "names": 71,
@@ -680,6 +679,11 @@ const MINGJIA_DATA = {
    "at": "2026-12-30 01:58:48",
    "names": 71,
    "imgs": 15
+  },
+  {
+   "at": "2026-12-30 05:01:15",
+   "names": 71,
+   "imgs": 11
   }
  ],
  "bootstrapExpiresAt": null,
