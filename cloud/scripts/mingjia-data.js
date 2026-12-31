@@ -1,7 +1,37 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2027/1/1 01:45:08） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2027/1/1 03:16:33） */
 const MINGJIA_DATA = {
- "updated": "2027-1-1 01:45:08",
+ "updated": "2027-1-1 03:16:33",
  "list": [
+  {
+   "name": "桃子姐",
+   "cat": "大乐透",
+   "kw": "桃子姐 大乐透 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "九头鸟",
+   "cat": "大乐透",
+   "kw": "九头鸟 大乐透 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "金手指",
+   "cat": "大乐透",
+   "kw": "金手指 大乐透 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "迷公",
+   "cat": "3D",
+   "kw": "迷公 3D 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "桃子姐",
+   "cat": "3D",
+   "kw": "桃子姐 3D 字谜 参考图",
+   "imgs": []
+  },
   {
    "name": "貂蝉杀",
    "cat": "3D",
@@ -48,48 +78,6 @@ const MINGJIA_DATA = {
    "name": "迟丽颖",
    "cat": "排列三",
    "kw": "迟丽颖 排列三 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "九头鸟",
-   "cat": "排列三",
-   "kw": "九头鸟 排列三 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "金手指",
-   "cat": "排列三",
-   "kw": "金手指 排列三 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "万里挑一",
-   "cat": "排列三",
-   "kw": "万里挑一 排列三 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "太湖字谜",
-   "cat": "快乐8",
-   "kw": "太湖字谜 快乐8 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "迷公",
-   "cat": "快乐8",
-   "kw": "迷公 快乐8 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "排三字谜",
-   "cat": "快乐8",
-   "kw": "排三字谜 快乐8 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "名家精",
-   "cat": "快乐8",
-   "kw": "名家精 快乐8 字谜 参考图",
    "imgs": []
   },
   {
@@ -168,54 +156,21 @@ const MINGJIA_DATA = {
    "name": "黄大仙",
    "cat": "双色球",
    "kw": "黄大仙 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/黄大仙/1.webp",
-     "size": 21664,
-     "src": "https://pic1.800820.net/tumi/20260105/9495d84fd4ca40c5b2184a568d51d4be.webp",
-     "page": "https://www.800820.cn/p/10683877.html",
-     "title": "双色球26003期黄大仙绝杀一蓝图迷_天齐网",
-     "issue": "26003",
-     "verified": false,
-     "fetchedAt": "2026-12-29T17:57:49.773Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
    "name": "东北人杀",
    "cat": "双色球",
    "kw": "东北人杀 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/东北人杀/1.webp",
-     "size": 37192,
-     "src": "https://pic2.800820.net/tumi/20260413/01b2ce2cfe3b412fbdf6f2c2f23cdc6a.webp",
-     "page": "https://www.800820.cn/p/10950624.html",
-     "title": "双色球26041期东北人杀蓝图迷_天齐网",
-     "issue": "26041",
-     "verified": false,
-     "fetchedAt": "2026-12-29T17:58:06.282Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
    "name": "峨眉道姑",
    "cat": "双色球",
    "kw": "峨眉道姑 双色球 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/双色球/峨眉道姑/1.jpg",
-     "size": 76461,
-     "src": "https://pic.cz89.com/upload/20221110/fed8c06ba237462a9b58e455595a080e.jpg",
-     "page": "https://www.cz89.com/read_7274056.htm",
-     "title": "峨眉道姑杀蓝号130期双色球图谜_牛彩网",
-     "issue": "",
-     "verified": false,
-     "fetchedAt": "2026-12-29T17:58:21.369Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
@@ -459,33 +414,45 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "桃子姐",
-   "cat": "大乐透",
-   "kw": "桃子姐 大乐透 字谜 参考图",
-   "imgs": []
-  },
-  {
    "name": "九头鸟",
-   "cat": "大乐透",
-   "kw": "九头鸟 大乐透 字谜 参考图",
+   "cat": "排列三",
+   "kw": "九头鸟 排列三 字谜 参考图",
    "imgs": []
   },
   {
    "name": "金手指",
-   "cat": "大乐透",
-   "kw": "金手指 大乐透 字谜 参考图",
+   "cat": "排列三",
+   "kw": "金手指 排列三 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "万里挑一",
+   "cat": "排列三",
+   "kw": "万里挑一 排列三 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "太湖字谜",
+   "cat": "快乐8",
+   "kw": "太湖字谜 快乐8 字谜 参考图",
    "imgs": []
   },
   {
    "name": "迷公",
-   "cat": "3D",
-   "kw": "迷公 3D 字谜 参考图",
+   "cat": "快乐8",
+   "kw": "迷公 快乐8 字谜 参考图",
    "imgs": []
   },
   {
-   "name": "桃子姐",
-   "cat": "3D",
-   "kw": "桃子姐 3D 字谜 参考图",
+   "name": "排三字谜",
+   "cat": "快乐8",
+   "kw": "排三字谜 快乐8 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "名家精",
+   "cat": "快乐8",
+   "kw": "名家精 快乐8 字谜 参考图",
    "imgs": []
   },
   {
@@ -514,11 +481,6 @@ const MINGJIA_DATA = {
   }
  ],
  "history": [
-  {
-   "at": "2026-12-28 02:40:13",
-   "names": 71,
-   "imgs": 15
-  },
   {
    "at": "2026-12-28 03:25:53",
    "names": 71,
@@ -633,6 +595,11 @@ const MINGJIA_DATA = {
    "at": "2027-1-1 01:45:08",
    "names": 71,
    "imgs": 7
+  },
+  {
+   "at": "2027-1-1 03:16:33",
+   "names": 71,
+   "imgs": 4
   }
  ],
  "bootstrapExpiresAt": null,
