@@ -1,7 +1,7 @@
 /* ============================================================
    heatmap-data.js —— 实票统计热力图数据（程序生成，勿手改）
 
-   生成时间：2027-01-02 02:04
+   生成时间：2027-01-02 07:23
    生成脚本：build-heatmap.mjs
    本次彩种：ssq、dlt
    数据来源：history-fallback
@@ -14,7 +14,7 @@
    ============================================================ */
 
 const HEATMAP_DATA = {
-  updated: '2027-01-02 02:04',
+  updated: '2027-01-02 07:23',
   source: 'history-fallback',
   games: {
     ssq: {
@@ -35,7 +35,7 @@ const HEATMAP_DATA = {
       name: '大乐透',
       issue: '26151',
       drawDate: '2027-01-02',
-      madeAt: '2027-01-02 02:04',
+      madeAt: '2027-01-02 07:23',
       source: 'history-fallback',
       sourceLabel: '近 30 期开奖频率',
       sampleCount: 30,

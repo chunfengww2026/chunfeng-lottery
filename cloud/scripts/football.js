@@ -1,176 +1,20 @@
-/* 自动生成，请勿手动编辑 · 2027-01-02 05:43 */
+/* 自动生成，请勿手动编辑 · 2027-01-02 07:27 */
 const FOOTBALL_DATA = {
- "updated": "2027-01-02 05:43",
+ "updated": "2027-01-02 07:27",
  "stat": {
   "upcoming": 0,
   "live": 0,
-  "finished": 3,
-  "total": 3,
+  "finished": 2,
+  "total": 2,
   "settled": true,
   "hit": 0,
-  "miss": 3,
+  "miss": 2,
   "rate": 0
  },
  "lists": {
   "upcoming": [],
   "live": [],
   "finished": [
-   {
-    "gid": 631167,
-    "kind": "finished",
-    "league": {
-     "name": "沙特联",
-     "color": "007326"
-    },
-    "time": "2027-01-02 00:30:00",
-    "minute": 0,
-    "home": {
-     "name": "利雅得胜利",
-     "score": 0,
-     "red": 0,
-     "rank": 2
-    },
-    "away": {
-     "name": "利雅得希拉尔",
-     "score": 1,
-     "red": 0,
-     "rank": 1
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": 0.75,
-       "line": "0.93",
-       "away": 0.95
-      },
-      "live": {
-       "home": 0.25,
-       "line": "1.03",
-       "away": 0.85
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "3.25",
-       "over": 0.86,
-       "under": 1
-      },
-      "live": {
-       "line": "1.25",
-       "over": 0.69,
-       "under": 1.2
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 3.55,
-       "draw": 1.74,
-       "away": 4.05
-      },
-      "live": {
-       "home": 3.85,
-       "draw": 2.21,
-       "away": 2.45
-      }
-     }
-    },
-    "reco": {
-     "pick": "draw",
-     "label": "平局",
-     "confidence": 40.4,
-     "prob": {
-      "home": 23.2,
-      "draw": 40.4,
-      "away": 36.4
-     },
-     "clear": false,
-     "margin": 12
-    },
-    "result": {
-     "actual": "away",
-     "actualLabel": "客胜",
-     "hit": false,
-     "score": "0 - 1"
-    }
-   },
-   {
-    "gid": 631634,
-    "kind": "finished",
-    "league": {
-     "name": "威超",
-     "color": "57A11B"
-    },
-    "time": "2027-01-02 01:15:00",
-    "minute": 0,
-    "home": {
-     "name": "科尔温湾",
-     "score": 3,
-     "red": 0,
-     "rank": 4
-    },
-    "away": {
-     "name": "卡纳芬",
-     "score": 0,
-     "red": 0,
-     "rank": 7
-    },
-    "odds": {
-     "asian": {
-      "open": {
-       "home": -0.25,
-       "line": "1",
-       "away": 0.84
-      },
-      "live": {
-       "home": 0,
-       "line": "0.76",
-       "away": 1.08
-      }
-     },
-     "overunder": {
-      "open": {
-       "line": "2.5",
-       "over": 0.82,
-       "under": 1
-      },
-      "live": {
-       "line": "1",
-       "over": 0.8,
-       "under": 1.02
-      }
-     },
-     "europe": {
-      "open": {
-       "home": 2.21,
-       "draw": 2.75,
-       "away": 3.5
-      },
-      "live": {
-       "home": 2.8,
-       "draw": 3.3,
-       "away": 2.17
-      }
-     }
-    },
-    "reco": {
-     "pick": "away",
-     "label": "客胜",
-     "confidence": 41.1,
-     "prob": {
-      "home": 31.9,
-      "draw": 27,
-      "away": 41.1
-     },
-     "clear": false,
-     "margin": 12.1
-    },
-    "result": {
-     "actual": "home",
-     "actualLabel": "主胜",
-     "hit": false,
-     "score": "3 - 0"
-    }
-   },
    {
     "gid": 631157,
     "kind": "finished",
@@ -247,6 +91,84 @@ const FOOTBALL_DATA = {
      "actualLabel": "主胜",
      "hit": false,
      "score": "4 - 2"
+    }
+   },
+   {
+    "gid": 631158,
+    "kind": "finished",
+    "league": {
+     "name": "英超",
+     "color": "ff1111"
+    },
+    "time": "2027-01-02 04:00:00",
+    "minute": 0,
+    "home": {
+     "name": "利兹联",
+     "score": 3,
+     "red": 0,
+     "rank": 5
+    },
+    "away": {
+     "name": "埃弗顿",
+     "score": 1,
+     "red": 0,
+     "rank": 14
+    },
+    "odds": {
+     "asian": {
+      "open": {
+       "home": -0.5,
+       "line": "0.79",
+       "away": 1.11
+      },
+      "live": {
+       "home": -0.25,
+       "line": "0.97",
+       "away": 0.92
+      }
+     },
+     "overunder": {
+      "open": {
+       "line": "2.25",
+       "over": 1.13,
+       "under": 0.77
+      },
+      "live": {
+       "line": "1",
+       "over": 1.09,
+       "under": 0.79
+      }
+     },
+     "europe": {
+      "open": {
+       "home": 1.8,
+       "draw": 5.1,
+       "away": 3.45
+      },
+      "live": {
+       "home": 2.47,
+       "draw": 5,
+       "away": 2.1
+      }
+     }
+    },
+    "reco": {
+     "pick": "away",
+     "label": "客胜",
+     "confidence": 44,
+     "prob": {
+      "home": 37.5,
+      "draw": 18.5,
+      "away": 44
+     },
+     "clear": false,
+     "margin": 8.1
+    },
+    "result": {
+     "actual": "home",
+     "actualLabel": "主胜",
+     "hit": false,
+     "score": "3 - 1"
     }
    }
   ]
