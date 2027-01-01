@@ -1,7 +1,13 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2027/1/1 14:52:30） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2027/1/1 23:36:19） */
 const MINGJIA_DATA = {
- "updated": "2027-1-1 14:52:30",
+ "updated": "2027-1-1 23:36:19",
  "list": [
+  {
+   "name": "百步穿杨",
+   "cat": "双色球",
+   "kw": "百步穿杨 双色球 字谜 参考图",
+   "imgs": []
+  },
   {
    "name": "蒲公英",
    "cat": "双色球",
@@ -63,6 +69,12 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
+   "name": "太湖字谜",
+   "cat": "大乐透",
+   "kw": "太湖字谜 大乐透 字谜 参考图",
+   "imgs": []
+  },
+  {
    "name": "排三字谜",
    "cat": "排列三",
    "kw": "排三字谜 排列三 字谜 参考图",
@@ -77,7 +89,8 @@ const MINGJIA_DATA = {
      "verified": false,
      "fetchedAt": "2026-12-31T20:45:05.521Z"
     }
-   ]
+   ],
+   "stale": true
   },
   {
    "name": "3D字谜",
@@ -94,19 +107,8 @@ const MINGJIA_DATA = {
      "verified": false,
      "fetchedAt": "2026-12-30T21:02:37.299Z"
     }
-   ]
-  },
-  {
-   "name": "太湖字谜",
-   "cat": "大乐透",
-   "kw": "太湖字谜 大乐透 字谜 参考图",
-   "imgs": []
-  },
-  {
-   "name": "迷公",
-   "cat": "大乐透",
-   "kw": "迷公 大乐透 字谜 参考图",
-   "imgs": []
+   ],
+   "stale": true
   },
   {
    "name": "貂蝉杀",
@@ -433,9 +435,9 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
-   "name": "百步穿杨",
-   "cat": "双色球",
-   "kw": "百步穿杨 双色球 字谜 参考图",
+   "name": "迷公",
+   "cat": "大乐透",
+   "kw": "迷公 大乐透 字谜 参考图",
    "imgs": []
   },
   {
@@ -585,11 +587,6 @@ const MINGJIA_DATA = {
  ],
  "history": [
   {
-   "at": "2026-12-29 04:40:15",
-   "names": 71,
-   "imgs": 11
-  },
-  {
    "at": "2026-12-29 07:36:41",
    "names": 71,
    "imgs": 12
@@ -701,6 +698,11 @@ const MINGJIA_DATA = {
   },
   {
    "at": "2027-1-1 14:52:30",
+   "names": 71,
+   "imgs": 13
+  },
+  {
+   "at": "2027-1-1 23:36:19",
    "names": 71,
    "imgs": 13
   }
