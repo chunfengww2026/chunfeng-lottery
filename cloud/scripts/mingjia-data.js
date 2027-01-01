@@ -1,13 +1,7 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2027/1/2 01:59:04） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2027/1/2 05:06:40） */
 const MINGJIA_DATA = {
- "updated": "2027-1-2 01:59:04",
+ "updated": "2027-1-2 05:06:40",
  "list": [
-  {
-   "name": "奉旨发财",
-   "cat": "双色球",
-   "kw": "奉旨发财 双色球 字谜 参考图",
-   "imgs": []
-  },
   {
    "name": "白天鹅",
    "cat": "双色球",
@@ -108,18 +102,7 @@ const MINGJIA_DATA = {
    "name": "3D字谜",
    "cat": "3D",
    "kw": "3D字谜 3D 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/3D/3D字谜/1.png",
-     "size": 34799,
-     "src": "https://img.3d178.cn/remote/2026-03-08/2026030820451803902233.png",
-     "page": "https://www.3d178.cn/zimi/zmzh/217751.shtml",
-     "title": "今日3d太湖字谜总汇_2026058期解太湖字谜_3D字谜总汇_3D字谜_3D之家",
-     "issue": "2026058",
-     "verified": false,
-     "fetchedAt": "2026-12-30T21:02:37.299Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
@@ -288,18 +271,7 @@ const MINGJIA_DATA = {
    "name": "迟丽颖",
    "cat": "大乐透",
    "kw": "迟丽颖 大乐透 字谜 参考图",
-   "imgs": [
-    {
-     "file": "imgs/mingjia/大乐透/迟丽颖/1.jpg",
-     "size": 48640,
-     "src": "http://n.sinaimg.cn/sports/crawl/14/w480h334/20180415/3qn8-fzcyxmu9125618.jpg",
-     "page": "https://sports.sina.com.cn/l/2018-04-15/doc-ifzcyxmu9127672.shtml",
-     "title": "迟丽颖大乐透第18043期预测：前区胆码05 09_彩票_新浪竞技风暴_新浪网",
-     "issue": "18043",
-     "verified": false,
-     "fetchedAt": "2026-12-30T21:02:56.827Z"
-    }
-   ],
+   "imgs": [],
    "stale": true
   },
   {
@@ -426,6 +398,12 @@ const MINGJIA_DATA = {
    "name": "大招财运",
    "cat": "双色球",
    "kw": "大招财运 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
+   "name": "奉旨发财",
+   "cat": "双色球",
+   "kw": "奉旨发财 双色球 字谜 参考图",
    "imgs": []
   },
   {
@@ -587,11 +565,6 @@ const MINGJIA_DATA = {
  ],
  "history": [
   {
-   "at": "2026-12-29 08:04:42",
-   "names": 71,
-   "imgs": 12
-  },
-  {
    "at": "2026-12-29 10:00:20",
    "names": 71,
    "imgs": 12
@@ -705,6 +678,11 @@ const MINGJIA_DATA = {
    "at": "2027-1-2 01:59:04",
    "names": 71,
    "imgs": 13
+  },
+  {
+   "at": "2027-1-2 05:06:39",
+   "names": 71,
+   "imgs": 11
   }
  ],
  "bootstrapExpiresAt": null,
