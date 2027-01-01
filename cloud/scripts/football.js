@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 · 2027-01-01 07:20 */
+/* 自动生成，请勿手动编辑 · 2027-01-01 08:02 */
 const FOOTBALL_DATA = {
- "updated": "2027-01-01 07:20",
+ "updated": "2027-01-01 08:02",
  "stat": {
   "upcoming": 1,
   "live": 0,
@@ -38,13 +38,13 @@ const FOOTBALL_DATA = {
      "asian": {
       "open": {
        "home": 0,
-       "line": "1",
-       "away": 0.76
+       "line": "1.02",
+       "away": 0.74
       },
       "live": {
        "home": 0,
-       "line": "0.98",
-       "away": 0.78
+       "line": "0.99",
+       "away": 0.77
       }
      },
      "overunder": {
@@ -61,28 +61,28 @@ const FOOTBALL_DATA = {
      },
      "europe": {
       "open": {
-       "home": 2.81,
-       "draw": 2.47,
-       "away": 2.78
+       "home": 2.85,
+       "draw": 2.46,
+       "away": 2.76
       },
       "live": {
-       "home": 3.65,
-       "draw": 3.3,
-       "away": 1.84
+       "home": 3.75,
+       "draw": 3.35,
+       "away": 1.8
       }
      }
     },
     "reco": {
      "pick": "away",
      "label": "客胜",
-     "confidence": 48.5,
+     "confidence": 49.6,
      "prob": {
-      "home": 24.5,
-      "draw": 27,
-      "away": 48.5
+      "home": 23.8,
+      "draw": 26.6,
+      "away": 49.6
      },
      "clear": true,
-     "margin": 12
+     "margin": 12.1
     },
     "result": null
    }
