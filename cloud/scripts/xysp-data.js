@@ -8,11 +8,11 @@
    每个彩种最多 1000 条
    （头条晒票最多 1000 条、竞彩晒票最多 1000 条，都来自 build-xysp-tt.mjs）。
    图片是【外链】（图床没有防盗链），页面里不存图片本体。
-   更新时间：2027-01-02 05:10
+   更新时间：2027-01-02 05:38
    ============================================================ */
 
 const XYSP_DATA = {
- "updated": "2027-01-02 05:10",
+ "updated": "2027-01-02 05:38",
  "games": {
   "ssq": {
    "name": "双色球",
@@ -1151,7 +1151,7 @@ const XYSP_DATA = {
     {
      "img": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/5662ce6f0a2243ab81a883c7f4cf343b~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807488000&x-signature=zBWHd%2BTjU3WzZsYuB4F437n9u0s%3D",
      "thumb": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/5662ce6f0a2243ab81a883c7f4cf343b~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807488000&x-signature=zBWHd%2BTjU3WzZsYuB4F437n9u0s%3D",
-     "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/5662ce6f0a2243ab81a883c7f4cf343b~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807488000&x-signature=Vc%2FQchy3%2FkSPiN5c49NoHBK2xv8%3D",
+     "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/5662ce6f0a2243ab81a883c7f4cf343b~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807488000&x-signature=vVCusLvEN6bVy0C0JCrc%2FgzbwoA%3D",
      "title": "2026最后一天10元机选中双色球637万，福建彩友深夜晒票报喜",
      "url": "http://toutiao.com/item/7725947993110610447/",
      "at": "2027-01-01T21:09:22.084Z",
@@ -1162,7 +1162,7 @@ const XYSP_DATA = {
       "ssq"
      ],
      "issue": "",
-     "seen": "2027-01-01T21:09:22.084Z",
+     "seen": "2027-01-01T21:37:48.340Z",
      "whenMs": 1798837444000,
      "seenMs": 1798837762084,
      "drawMs": 1798982100000,
@@ -1181,7 +1181,7 @@ const XYSP_DATA = {
     {
      "img": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/17def003d7ef4253a612da187944e152~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807488000&x-signature=5QHVlvUwWrTgSGg20nzjlYNEeXo%3D",
      "thumb": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/17def003d7ef4253a612da187944e152~tplv-26tn0yjwph-cspd-v1:450:294.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807488000&x-signature=5QHVlvUwWrTgSGg20nzjlYNEeXo%3D",
-     "big": "https://p11-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/5662ce6f0a2243ab81a883c7f4cf343b~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807488000&x-signature=Vc%2FQchy3%2FkSPiN5c49NoHBK2xv8%3D",
+     "big": "https://p3-sign.toutiaoimg.com/tos-cn-i-ezhpy3drpa/5662ce6f0a2243ab81a883c7f4cf343b~tplv-26tn0yjwph-cspd-v1:960:0.jpg?_iz=102390&from=search&lk3s=1a023e7a&x-expires=1807488000&x-signature=vVCusLvEN6bVy0C0JCrc%2FgzbwoA%3D",
      "title": "2026最后一天10元机选中双色球637万，福建彩友深夜晒票报喜",
      "url": "http://toutiao.com/item/7725947993110610447/",
      "at": "2027-01-01T21:09:22.084Z",
@@ -1192,7 +1192,7 @@ const XYSP_DATA = {
       "ssq"
      ],
      "issue": "",
-     "seen": "2027-01-01T21:09:22.084Z",
+     "seen": "2027-01-01T21:37:48.340Z",
      "whenMs": 1798837444000,
      "seenMs": 1798837762084,
      "drawMs": 1798982100000,
@@ -1284,7 +1284,7 @@ const XYSP_DATA = {
      "issue": "2026151",
      "seen": "2027-01-01T21:09:22.084Z",
      "whenMs": 1798823720000,
-     "seenMs": 1798837415889,
+     "seenMs": 1798837762084,
      "drawMs": 1798982100000,
      "nextMs": 1798982100000,
      "atMs": 1798826569440,
@@ -1434,7 +1434,7 @@ const XYSP_DATA = {
      "issue": "26151",
      "seen": "2027-01-01T21:09:22.084Z",
      "whenMs": 1798806055000,
-     "seenMs": 1798837415889,
+     "seenMs": 1798837762084,
      "drawMs": 1798982100000,
      "nextMs": 1798982100000,
      "atMs": 1798826569440,
@@ -1524,7 +1524,7 @@ const XYSP_DATA = {
      "issue": "2026151",
      "seen": "2027-01-01T21:09:22.084Z",
      "whenMs": 1798801455000,
-     "seenMs": 1798826569440,
+     "seenMs": 1798837762084,
      "drawMs": 1798982100000,
      "nextMs": 1798982100000,
      "atMs": 1798817976023,
@@ -1552,7 +1552,7 @@ const XYSP_DATA = {
       "ssq"
      ],
      "issue": "2026151",
-     "seen": "2027-01-01T21:09:22.084Z",
+     "seen": "2027-01-01T21:37:48.340Z",
      "whenMs": 1798798725000,
      "seenMs": 1798837762084,
      "drawMs": 1798982100000,
@@ -1614,7 +1614,7 @@ const XYSP_DATA = {
      "issue": "27001",
      "seen": "2027-01-01T21:09:22.084Z",
      "whenMs": 1798796779000,
-     "seenMs": 1798837560551,
+     "seenMs": 1798837762084,
      "drawMs": 1798893000000,
      "nextMs": 1798893000000,
      "atMs": 1798826569440,
@@ -1704,7 +1704,7 @@ const XYSP_DATA = {
      "issue": "27001",
      "seen": "2027-01-01T21:09:22.084Z",
      "whenMs": 1798790343000,
-     "seenMs": 1798837415889,
+     "seenMs": 1798837762084,
      "drawMs": 1798893000000,
      "nextMs": 1798893000000,
      "atMs": 1798826569440,
@@ -1734,7 +1734,7 @@ const XYSP_DATA = {
      "issue": "27001",
      "seen": "2027-01-01T21:09:22.084Z",
      "whenMs": 1798790343000,
-     "seenMs": 1798837415889,
+     "seenMs": 1798837762084,
      "drawMs": 1798893000000,
      "nextMs": 1798893000000,
      "atMs": 1798826569440,
@@ -1824,7 +1824,7 @@ const XYSP_DATA = {
      "issue": "",
      "seen": "2027-01-01T21:09:22.084Z",
      "whenMs": 1798782614000,
-     "seenMs": 1798826569440,
+     "seenMs": 1798837762084,
      "drawMs": 1798982100000,
      "nextMs": 1798982100000,
      "atMs": 1798786511400,
@@ -1854,7 +1854,7 @@ const XYSP_DATA = {
      "issue": "",
      "seen": "2027-01-01T21:09:22.084Z",
      "whenMs": 1798782614000,
-     "seenMs": 1798826569440,
+     "seenMs": 1798837762084,
      "drawMs": 1798982100000,
      "nextMs": 1798982100000,
      "atMs": 1798786511400,
@@ -2004,7 +2004,7 @@ const XYSP_DATA = {
      "issue": "",
      "seen": "2027-01-01T21:09:22.084Z",
      "whenMs": 1798770015000,
-     "seenMs": 1798826569440,
+     "seenMs": 1798837762084,
      "drawMs": 1798893000000,
      "nextMs": 1798893000000,
      "atMs": 1798826569440,
@@ -2034,7 +2034,7 @@ const XYSP_DATA = {
      "issue": "",
      "seen": "2027-01-01T21:09:22.084Z",
      "whenMs": 1798770015000,
-     "seenMs": 1798826569440,
+     "seenMs": 1798837762084,
      "drawMs": 1798893000000,
      "nextMs": 1798893000000,
      "atMs": 1798826569440,
@@ -2064,7 +2064,7 @@ const XYSP_DATA = {
      "issue": "",
      "seen": "2027-01-01T21:09:22.084Z",
      "whenMs": 1798770015000,
-     "seenMs": 1798837415889,
+     "seenMs": 1798837762084,
      "drawMs": 1798893000000,
      "nextMs": 1798893000000,
      "atMs": 1798826569440,
@@ -2182,9 +2182,9 @@ const XYSP_DATA = {
       "pl3"
      ],
      "issue": "",
-     "seen": "2027-01-01T21:09:22.084Z",
+     "seen": "2027-01-01T21:37:48.340Z",
      "whenMs": 1798759213000,
-     "seenMs": 1798837560551,
+     "seenMs": 1798837762084,
      "drawMs": 1798806600000,
      "nextMs": 1798806600000,
      "atMs": 1798760341754,
@@ -2334,7 +2334,7 @@ const XYSP_DATA = {
      "issue": "2026151",
      "seen": "2027-01-01T21:09:22.084Z",
      "whenMs": 1798755838000,
-     "seenMs": 1798826569440,
+     "seenMs": 1798837762084,
      "drawMs": 1798982100000,
      "nextMs": 1798982100000,
      "atMs": 1798762918926,
