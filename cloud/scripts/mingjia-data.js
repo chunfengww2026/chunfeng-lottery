@@ -1,13 +1,7 @@
-/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2027/1/2 01:59:04） */
+/* mingjia-data.js —— 名家图库（build-mingjia.mjs 生成 · 2027/1/2 05:02:37） */
 const MINGJIA_DATA = {
- "updated": "2027-1-2 01:59:04",
+ "updated": "2027-1-2 05:02:37",
  "list": [
-  {
-   "name": "奉旨发财",
-   "cat": "双色球",
-   "kw": "奉旨发财 双色球 字谜 参考图",
-   "imgs": []
-  },
   {
    "name": "白天鹅",
    "cat": "双色球",
@@ -429,6 +423,12 @@ const MINGJIA_DATA = {
    "imgs": []
   },
   {
+   "name": "奉旨发财",
+   "cat": "双色球",
+   "kw": "奉旨发财 双色球 字谜 参考图",
+   "imgs": []
+  },
+  {
    "name": "太湖字谜",
    "cat": "大乐透",
    "kw": "太湖字谜 大乐透 字谜 参考图",
@@ -587,11 +587,6 @@ const MINGJIA_DATA = {
  ],
  "history": [
   {
-   "at": "2026-12-29 08:04:42",
-   "names": 71,
-   "imgs": 12
-  },
-  {
    "at": "2026-12-29 10:00:20",
    "names": 71,
    "imgs": 12
@@ -703,6 +698,11 @@ const MINGJIA_DATA = {
   },
   {
    "at": "2027-1-2 01:59:04",
+   "names": 71,
+   "imgs": 13
+  },
+  {
+   "at": "2027-1-2 05:02:37",
    "names": 71,
    "imgs": 13
   }
